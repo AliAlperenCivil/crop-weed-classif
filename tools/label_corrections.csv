@@ -1,0 +1,35 @@
+filename,dataset_final_split,dataset_final_label,verified_label,note
+agri_0_3820.jpeg,test,weed,crop,YOLO label has mixed classes '1 ...\n0 ...'
+agri_0_3669.jpeg,test,weed,crop,Visual audit confirmed sesame (crop)
+agri_0_1494.jpeg,test,weed,crop,Initial queried sample; confirmed sesame (crop)
+agri_0_4702.jpeg,test,weed,crop,Visual audit confirmed sesame (crop)
+agri_0_4016.jpeg,test,weed,crop,Visual audit confirmed sesame (crop)
+agri_0_7283.jpeg,test,crop,weed,Visual audit confirmed weed
+agri_0_6225.jpeg,test,crop,weed,Visual audit confirmed weed
+agri_0_5529.jpeg,test,crop,weed,Visual audit confirmed weed
+agri_0_4707.jpeg,train,weed,crop,Visual audit confirmed sesame (crop)
+agri_0_4687.jpeg,train,weed,crop,Visual audit confirmed sesame (crop)
+agri_0_9486.jpeg,train,weed,crop,Visual audit confirmed sesame (crop)
+agri_0_8663.jpeg,train,weed,crop,Visual audit confirmed sesame (crop)
+agri_0_6339.jpeg,train,weed,crop,Visual audit confirmed sesame (crop)
+agri_0_4793.jpeg,train,weed,crop,Visual audit confirmed sesame (crop)
+agri_0_6157.jpeg,train,weed,crop,Visual audit confirmed sesame (crop)
+agri_0_6342.jpeg,train,weed,crop,Visual audit confirmed sesame (crop)
+agri_0_3564.jpeg,train,weed,crop,Visual audit confirmed sesame (crop)
+agri_0_6312.jpeg,train,weed,crop,Visual audit confirmed sesame (crop)
+agri_0_8583.jpeg,train,crop,weed,Visual audit confirmed weed / non-sesame
+agri_0_8490.jpeg,train,crop,weed,Visual audit confirmed weed / non-sesame
+agri_0_7989.jpeg,train,crop,weed,Visual audit confirmed weed / non-sesame
+agri_0_6610.jpeg,train,crop,weed,Visual audit confirmed weed / non-sesame
+agri_0_6523.jpeg,train,crop,weed,Visual audit confirmed weed / non-sesame
+agri_0_1835.jpeg,train,crop,weed,Confirmed non-sesame with 5 weed-labeled clones
+agri_0_7574.jpeg,train,crop,weed,Visual audit confirmed weed / non-sesame
+agri_0_106.jpeg,train,crop,weed,Confirmed non-sesame with 5 weed-labeled clones
+agri_0_1619.jpeg,train,crop,weed,Visual audit confirmed weed / non-sesame
+agri_0_3260.jpeg,train,crop,weed,Visual audit confirmed weed / non-sesame
+agri_0_6354.jpeg,train,crop,weed,Visual audit confirmed weed / non-sesame
+agri_0_1858.jpeg,train,crop,weed,Visual audit confirmed weed / non-sesame
+agri_0_1849.jpeg,train,crop,weed,Visual audit confirmed weed / non-sesame
+agri_0_1168.jpeg,train,crop,weed,Confirmed non-sesame with 5 weed-labeled clones
+agri_0_7104.jpeg,train,crop,weed,Visual audit confirmed weed / non-sesame
+agri_0_5819.jpeg,train,crop,weed,Visual audit confirmed weed / non-sesame

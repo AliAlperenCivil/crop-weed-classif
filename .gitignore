@@ -2,8 +2,10 @@ venv/
 __pycache__/
 *.py[cod]
 dataset_final/
+archive/
 *.zip
 misclassified_examples/
 confusion_matrices.png
+reports/dedup_review.png
 tempCodeRunnerFile.py
 .vscode/

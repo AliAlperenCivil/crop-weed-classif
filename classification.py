@@ -4,6 +4,8 @@ import sys
 import argparse
 import numpy as np
 import math
+import matplotlib
+matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import seaborn as sns
 
@@ -41,17 +43,17 @@ def extract_features(image_path):
     contour_count = len(contours)
     area = sum(cv.contourArea(c) for c in contours)
 
-    # Texture features (GLCM)
+    # Texture features (GLCM — 4-direction average for rotation invariance)
     glcm = graycomatrix(
         gray,
         distances=[1],
-        angles=[0],
+        angles=[0, np.pi / 4, np.pi / 2, 3 * np.pi / 4],
         levels=256,
         symmetric=True,
         normed=True
     )
-    contrast = graycoprops(glcm, 'contrast')[0, 0]
-    homogeneity = graycoprops(glcm, 'homogeneity')[0, 0]
+    contrast = float(np.mean(graycoprops(glcm, "contrast")))
+    homogeneity = float(np.mean(graycoprops(glcm, "homogeneity")))
 
     # Edge/gradient features (HOG)
     hog_feat = hog(
@@ -73,7 +75,10 @@ def extract_features(image_path):
 
 # 2) Dataset loading (train/test)
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
-default_dataset = os.environ.get("DATASET_PATH", os.path.join(BASE_DIR, "dataset_final"))
+default_dataset = os.environ.get(
+    "DATASET_PATH",
+    os.path.join(BASE_DIR, "archive", "agri_data", "dataset_clean"),
+)
 
 parser = argparse.ArgumentParser(description="Crop vs Weed Classification")
 parser.add_argument(
@@ -177,7 +182,7 @@ fig, axes = plt.subplots(rows, 2, figsize=(10, 8))
 axes = axes.flatten()
 
 # Output directory for misclassified samples
-out_dir = "misclassified_examples"
+out_dir = os.path.join(BASE_DIR, "misclassified_examples")
 os.makedirs(out_dir, exist_ok=True)
 
 for idx, (model_name, model) in enumerate(models.items()):

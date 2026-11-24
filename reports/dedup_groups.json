@@ -1,0 +1,7728 @@
+[
+  {
+    "group_id": 1,
+    "size": 3,
+    "members": [
+      "agri_0_3.jpeg",
+      "agri_0_4058.jpeg",
+      "agri_0_4125.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_3.jpeg": "crop",
+      "agri_0_4058.jpeg": "crop",
+      "agri_0_4125.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_3.jpeg",
+    "rep_border_score": 15.421
+  },
+  {
+    "group_id": 2,
+    "size": 8,
+    "members": [
+      "agri_0_6.jpeg",
+      "agri_0_1610.jpeg",
+      "agri_0_2204.jpeg",
+      "agri_0_5231.jpeg",
+      "agri_0_6326.jpeg",
+      "agri_0_7219.jpeg",
+      "agri_0_8143.jpeg",
+      "agri_0_9095.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_6.jpeg": "weed",
+      "agri_0_1610.jpeg": "weed",
+      "agri_0_2204.jpeg": "weed",
+      "agri_0_5231.jpeg": "weed",
+      "agri_0_6326.jpeg": "weed",
+      "agri_0_7219.jpeg": "weed",
+      "agri_0_8143.jpeg": "weed",
+      "agri_0_9095.jpeg": "weed"
+    },
+    "votes_crop": 0,
+    "votes_weed": 8,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "weed",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_9095.jpeg",
+    "rep_border_score": 11.676
+  },
+  {
+    "group_id": 3,
+    "size": 3,
+    "members": [
+      "agri_0_14.jpeg",
+      "agri_0_2484.jpeg",
+      "agri_0_8991.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_14.jpeg": "crop",
+      "agri_0_2484.jpeg": "crop",
+      "agri_0_8991.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_2484.jpeg",
+    "rep_border_score": 13.191
+  },
+  {
+    "group_id": 4,
+    "size": 5,
+    "members": [
+      "agri_0_39.jpeg",
+      "agri_0_76.jpeg",
+      "agri_0_2158.jpeg",
+      "agri_0_4753.jpeg",
+      "agri_0_9116.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_39.jpeg": "weed",
+      "agri_0_76.jpeg": "weed",
+      "agri_0_2158.jpeg": "weed",
+      "agri_0_4753.jpeg": "weed",
+      "agri_0_9116.jpeg": "weed"
+    },
+    "votes_crop": 0,
+    "votes_weed": 5,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "weed",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_4753.jpeg",
+    "rep_border_score": 10.758
+  },
+  {
+    "group_id": 5,
+    "size": 3,
+    "members": [
+      "agri_0_57.jpeg",
+      "agri_0_838.jpeg",
+      "agri_0_5461.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_57.jpeg": "crop",
+      "agri_0_838.jpeg": "crop",
+      "agri_0_5461.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_838.jpeg",
+    "rep_border_score": 4.866
+  },
+  {
+    "group_id": 6,
+    "size": 2,
+    "members": [
+      "agri_0_60.jpeg",
+      "agri_0_2095.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_60.jpeg": "crop",
+      "agri_0_2095.jpeg": "crop"
+    },
+    "votes_crop": 2,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_2095.jpeg",
+    "rep_border_score": 5.952
+  },
+  {
+    "group_id": 7,
+    "size": 3,
+    "members": [
+      "agri_0_81.jpeg",
+      "agri_0_3577.jpeg",
+      "agri_0_9608.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_81.jpeg": "crop",
+      "agri_0_3577.jpeg": "crop",
+      "agri_0_9608.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_9608.jpeg",
+    "rep_border_score": 13.094
+  },
+  {
+    "group_id": 8,
+    "size": 6,
+    "members": [
+      "agri_0_82.jpeg",
+      "agri_0_106.jpeg",
+      "agri_0_1570.jpeg",
+      "agri_0_5362.jpeg",
+      "agri_0_6268.jpeg",
+      "agri_0_6679.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_82.jpeg": "weed",
+      "agri_0_106.jpeg": "crop",
+      "agri_0_1570.jpeg": "weed",
+      "agri_0_5362.jpeg": "weed",
+      "agri_0_6268.jpeg": "weed",
+      "agri_0_6679.jpeg": "weed"
+    },
+    "votes_crop": 1,
+    "votes_weed": 5,
+    "corrections_applied": [
+      "agri_0_106.jpeg->weed"
+    ],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "weed",
+    "decision_rule": "verified_correction",
+    "is_ambiguous": false,
+    "representative": "agri_0_82.jpeg",
+    "rep_border_score": 10.701
+  },
+  {
+    "group_id": 9,
+    "size": 8,
+    "members": [
+      "agri_0_84.jpeg",
+      "agri_0_1868.jpeg",
+      "agri_0_2326.jpeg",
+      "agri_0_4778.jpeg",
+      "agri_0_7869.jpeg",
+      "agri_0_8830.jpeg",
+      "agri_0_8904.jpeg",
+      "agri_0_9179.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_84.jpeg": "weed",
+      "agri_0_1868.jpeg": "weed",
+      "agri_0_2326.jpeg": "weed",
+      "agri_0_4778.jpeg": "weed",
+      "agri_0_7869.jpeg": "weed",
+      "agri_0_8830.jpeg": "weed",
+      "agri_0_8904.jpeg": "weed",
+      "agri_0_9179.jpeg": "weed"
+    },
+    "votes_crop": 0,
+    "votes_weed": 8,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "weed",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_7869.jpeg",
+    "rep_border_score": 9.386
+  },
+  {
+    "group_id": 10,
+    "size": 3,
+    "members": [
+      "agri_0_110.jpeg",
+      "agri_0_5794.jpeg",
+      "agri_0_7603.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_110.jpeg": "crop",
+      "agri_0_5794.jpeg": "crop",
+      "agri_0_7603.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_7603.jpeg",
+    "rep_border_score": 15.417
+  },
+  {
+    "group_id": 11,
+    "size": 7,
+    "members": [
+      "agri_0_113.jpeg",
+      "agri_0_1166.jpeg",
+      "agri_0_2465.jpeg",
+      "agri_0_6574.jpeg",
+      "agri_0_7459.jpeg",
+      "agri_0_8733.jpeg",
+      "agri_0_9264.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_113.jpeg": "weed",
+      "agri_0_1166.jpeg": "weed",
+      "agri_0_2465.jpeg": "weed",
+      "agri_0_6574.jpeg": "weed",
+      "agri_0_7459.jpeg": "weed",
+      "agri_0_8733.jpeg": "weed",
+      "agri_0_9264.jpeg": "weed"
+    },
+    "votes_crop": 0,
+    "votes_weed": 7,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "weed",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_2465.jpeg",
+    "rep_border_score": 14.876
+  },
+  {
+    "group_id": 12,
+    "size": 3,
+    "members": [
+      "agri_0_114.jpeg",
+      "agri_0_5270.jpeg",
+      "agri_0_6100.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_114.jpeg": "crop",
+      "agri_0_5270.jpeg": "crop",
+      "agri_0_6100.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_6100.jpeg",
+    "rep_border_score": 7.188
+  },
+  {
+    "group_id": 13,
+    "size": 9,
+    "members": [
+      "agri_0_122.jpeg",
+      "agri_0_567.jpeg",
+      "agri_0_1985.jpeg",
+      "agri_0_2144.jpeg",
+      "agri_0_2522.jpeg",
+      "agri_0_3842.jpeg",
+      "agri_0_5508.jpeg",
+      "agri_0_7362.jpeg",
+      "agri_0_8252.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_122.jpeg": "weed",
+      "agri_0_567.jpeg": "weed",
+      "agri_0_1985.jpeg": "weed",
+      "agri_0_2144.jpeg": "weed",
+      "agri_0_2522.jpeg": "weed",
+      "agri_0_3842.jpeg": "weed",
+      "agri_0_5508.jpeg": "weed",
+      "agri_0_7362.jpeg": "weed",
+      "agri_0_8252.jpeg": "weed"
+    },
+    "votes_crop": 0,
+    "votes_weed": 9,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "weed",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_5508.jpeg",
+    "rep_border_score": 13.475
+  },
+  {
+    "group_id": 14,
+    "size": 8,
+    "members": [
+      "agri_0_126.jpeg",
+      "agri_0_1572.jpeg",
+      "agri_0_3081.jpeg",
+      "agri_0_4335.jpeg",
+      "agri_0_4571.jpeg",
+      "agri_0_4684.jpeg",
+      "agri_0_5711.jpeg",
+      "agri_0_6034.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_126.jpeg": "weed",
+      "agri_0_1572.jpeg": "weed",
+      "agri_0_3081.jpeg": "weed",
+      "agri_0_4335.jpeg": "weed",
+      "agri_0_4571.jpeg": "weed",
+      "agri_0_4684.jpeg": "weed",
+      "agri_0_5711.jpeg": "weed",
+      "agri_0_6034.jpeg": "weed"
+    },
+    "votes_crop": 0,
+    "votes_weed": 8,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "weed",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_4684.jpeg",
+    "rep_border_score": 13.87
+  },
+  {
+    "group_id": 15,
+    "size": 3,
+    "members": [
+      "agri_0_129.jpeg",
+      "agri_0_1793.jpeg",
+      "agri_0_2077.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_129.jpeg": "crop",
+      "agri_0_1793.jpeg": "crop",
+      "agri_0_2077.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_1793.jpeg",
+    "rep_border_score": 7.439
+  },
+  {
+    "group_id": 16,
+    "size": 3,
+    "members": [
+      "agri_0_131.jpeg",
+      "agri_0_3468.jpeg",
+      "agri_0_7878.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_131.jpeg": "crop",
+      "agri_0_3468.jpeg": "crop",
+      "agri_0_7878.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_131.jpeg",
+    "rep_border_score": 7.065
+  },
+  {
+    "group_id": 17,
+    "size": 3,
+    "members": [
+      "agri_0_136.jpeg",
+      "agri_0_1129.jpeg",
+      "agri_0_5352.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_136.jpeg": "crop",
+      "agri_0_1129.jpeg": "crop",
+      "agri_0_5352.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_1129.jpeg",
+    "rep_border_score": 7.683
+  },
+  {
+    "group_id": 18,
+    "size": 8,
+    "members": [
+      "agri_0_151.jpeg",
+      "agri_0_277.jpeg",
+      "agri_0_377.jpeg",
+      "agri_0_2685.jpeg",
+      "agri_0_3213.jpeg",
+      "agri_0_3514.jpeg",
+      "agri_0_7208.jpeg",
+      "agri_0_7942.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_151.jpeg": "weed",
+      "agri_0_277.jpeg": "weed",
+      "agri_0_377.jpeg": "weed",
+      "agri_0_2685.jpeg": "weed",
+      "agri_0_3213.jpeg": "weed",
+      "agri_0_3514.jpeg": "weed",
+      "agri_0_7208.jpeg": "weed",
+      "agri_0_7942.jpeg": "weed"
+    },
+    "votes_crop": 0,
+    "votes_weed": 8,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "weed",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_7942.jpeg",
+    "rep_border_score": 8.012
+  },
+  {
+    "group_id": 19,
+    "size": 8,
+    "members": [
+      "agri_0_156.jpeg",
+      "agri_0_5239.jpeg",
+      "agri_0_5246.jpeg",
+      "agri_0_6078.jpeg",
+      "agri_0_6393.jpeg",
+      "agri_0_7340.jpeg",
+      "agri_0_8269.jpeg",
+      "agri_0_8675.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_156.jpeg": "weed",
+      "agri_0_5239.jpeg": "weed",
+      "agri_0_5246.jpeg": "weed",
+      "agri_0_6078.jpeg": "weed",
+      "agri_0_6393.jpeg": "weed",
+      "agri_0_7340.jpeg": "weed",
+      "agri_0_8269.jpeg": "weed",
+      "agri_0_8675.jpeg": "weed"
+    },
+    "votes_crop": 0,
+    "votes_weed": 8,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "weed",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_8269.jpeg",
+    "rep_border_score": 11.023
+  },
+  {
+    "group_id": 20,
+    "size": 3,
+    "members": [
+      "agri_0_164.jpeg",
+      "agri_0_6858.jpeg",
+      "agri_0_8225.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_164.jpeg": "crop",
+      "agri_0_6858.jpeg": "crop",
+      "agri_0_8225.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_164.jpeg",
+    "rep_border_score": 10.576
+  },
+  {
+    "group_id": 21,
+    "size": 8,
+    "members": [
+      "agri_0_172.jpeg",
+      "agri_0_3116.jpeg",
+      "agri_0_3260.jpeg",
+      "agri_0_5949.jpeg",
+      "agri_0_6040.jpeg",
+      "agri_0_6765.jpeg",
+      "agri_0_6827.jpeg",
+      "agri_0_8636.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_172.jpeg": "weed",
+      "agri_0_3116.jpeg": "weed",
+      "agri_0_3260.jpeg": "crop",
+      "agri_0_5949.jpeg": "weed",
+      "agri_0_6040.jpeg": "weed",
+      "agri_0_6765.jpeg": "weed",
+      "agri_0_6827.jpeg": "weed",
+      "agri_0_8636.jpeg": "weed"
+    },
+    "votes_crop": 1,
+    "votes_weed": 7,
+    "corrections_applied": [
+      "agri_0_3260.jpeg->weed"
+    ],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "weed",
+    "decision_rule": "verified_correction",
+    "is_ambiguous": false,
+    "representative": "agri_0_5949.jpeg",
+    "rep_border_score": 9.57
+  },
+  {
+    "group_id": 22,
+    "size": 6,
+    "members": [
+      "agri_0_177.jpeg",
+      "agri_0_2438.jpeg",
+      "agri_0_7325.jpeg",
+      "agri_0_7370.jpeg",
+      "agri_0_7795.jpeg",
+      "agri_0_9908.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_177.jpeg": "crop",
+      "agri_0_2438.jpeg": "crop",
+      "agri_0_7325.jpeg": "crop",
+      "agri_0_7370.jpeg": "crop",
+      "agri_0_7795.jpeg": "crop",
+      "agri_0_9908.jpeg": "crop"
+    },
+    "votes_crop": 6,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_7370.jpeg",
+    "rep_border_score": 11.909
+  },
+  {
+    "group_id": 23,
+    "size": 18,
+    "members": [
+      "agri_0_203.jpeg",
+      "agri_0_1173.jpeg",
+      "agri_0_1619.jpeg",
+      "agri_0_2040.jpeg",
+      "agri_0_2390.jpeg",
+      "agri_0_2786.jpeg",
+      "agri_0_3143.jpeg",
+      "agri_0_3856.jpeg",
+      "agri_0_4985.jpeg",
+      "agri_0_6690.jpeg",
+      "agri_0_7031.jpeg",
+      "agri_0_7162.jpeg",
+      "agri_0_7209.jpeg",
+      "agri_0_7814.jpeg",
+      "agri_0_8046.jpeg",
+      "agri_0_8108.jpeg",
+      "agri_0_8800.jpeg",
+      "agri_0_9272.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_203.jpeg": "weed",
+      "agri_0_1173.jpeg": "weed",
+      "agri_0_1619.jpeg": "crop",
+      "agri_0_2040.jpeg": "weed",
+      "agri_0_2390.jpeg": "weed",
+      "agri_0_2786.jpeg": "weed",
+      "agri_0_3143.jpeg": "weed",
+      "agri_0_3856.jpeg": "weed",
+      "agri_0_4985.jpeg": "weed",
+      "agri_0_6690.jpeg": "weed",
+      "agri_0_7031.jpeg": "weed",
+      "agri_0_7162.jpeg": "weed",
+      "agri_0_7209.jpeg": "weed",
+      "agri_0_7814.jpeg": "weed",
+      "agri_0_8046.jpeg": "weed",
+      "agri_0_8108.jpeg": "weed",
+      "agri_0_8800.jpeg": "weed",
+      "agri_0_9272.jpeg": "weed"
+    },
+    "votes_crop": 1,
+    "votes_weed": 17,
+    "corrections_applied": [
+      "agri_0_1619.jpeg->weed"
+    ],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "weed",
+    "decision_rule": "verified_correction",
+    "is_ambiguous": false,
+    "representative": "agri_0_3143.jpeg",
+    "rep_border_score": 12.309
+  },
+  {
+    "group_id": 24,
+    "size": 3,
+    "members": [
+      "agri_0_221.jpeg",
+      "agri_0_725.jpeg",
+      "agri_0_789.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_221.jpeg": "crop",
+      "agri_0_725.jpeg": "crop",
+      "agri_0_789.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_221.jpeg",
+    "rep_border_score": 3.541
+  },
+  {
+    "group_id": 25,
+    "size": 6,
+    "members": [
+      "agri_0_223.jpeg",
+      "agri_0_1079.jpeg",
+      "agri_0_3282.jpeg",
+      "agri_0_4028.jpeg",
+      "agri_0_6166.jpeg",
+      "agri_0_7104.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_223.jpeg": "weed",
+      "agri_0_1079.jpeg": "weed",
+      "agri_0_3282.jpeg": "weed",
+      "agri_0_4028.jpeg": "weed",
+      "agri_0_6166.jpeg": "weed",
+      "agri_0_7104.jpeg": "crop"
+    },
+    "votes_crop": 1,
+    "votes_weed": 5,
+    "corrections_applied": [
+      "agri_0_7104.jpeg->weed"
+    ],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "weed",
+    "decision_rule": "verified_correction",
+    "is_ambiguous": false,
+    "representative": "agri_0_3282.jpeg",
+    "rep_border_score": 6.496
+  },
+  {
+    "group_id": 26,
+    "size": 9,
+    "members": [
+      "agri_0_224.jpeg",
+      "agri_0_347.jpeg",
+      "agri_0_1393.jpeg",
+      "agri_0_3100.jpeg",
+      "agri_0_4055.jpeg",
+      "agri_0_5622.jpeg",
+      "agri_0_5981.jpeg",
+      "agri_0_6523.jpeg",
+      "agri_0_9425.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_224.jpeg": "weed",
+      "agri_0_347.jpeg": "weed",
+      "agri_0_1393.jpeg": "weed",
+      "agri_0_3100.jpeg": "weed",
+      "agri_0_4055.jpeg": "weed",
+      "agri_0_5622.jpeg": "weed",
+      "agri_0_5981.jpeg": "weed",
+      "agri_0_6523.jpeg": "crop",
+      "agri_0_9425.jpeg": "weed"
+    },
+    "votes_crop": 1,
+    "votes_weed": 8,
+    "corrections_applied": [
+      "agri_0_6523.jpeg->weed"
+    ],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "weed",
+    "decision_rule": "verified_correction",
+    "is_ambiguous": false,
+    "representative": "agri_0_5981.jpeg",
+    "rep_border_score": 16.11
+  },
+  {
+    "group_id": 27,
+    "size": 3,
+    "members": [
+      "agri_0_237.jpeg",
+      "agri_0_4948.jpeg",
+      "agri_0_6031.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_237.jpeg": "crop",
+      "agri_0_4948.jpeg": "crop",
+      "agri_0_6031.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_4948.jpeg",
+    "rep_border_score": 7.098
+  },
+  {
+    "group_id": 28,
+    "size": 8,
+    "members": [
+      "agri_0_248.jpeg",
+      "agri_0_395.jpeg",
+      "agri_0_2228.jpeg",
+      "agri_0_2861.jpeg",
+      "agri_0_3535.jpeg",
+      "agri_0_4635.jpeg",
+      "agri_0_5615.jpeg",
+      "agri_0_5819.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_248.jpeg": "weed",
+      "agri_0_395.jpeg": "weed",
+      "agri_0_2228.jpeg": "weed",
+      "agri_0_2861.jpeg": "weed",
+      "agri_0_3535.jpeg": "weed",
+      "agri_0_4635.jpeg": "weed",
+      "agri_0_5615.jpeg": "weed",
+      "agri_0_5819.jpeg": "crop"
+    },
+    "votes_crop": 1,
+    "votes_weed": 7,
+    "corrections_applied": [
+      "agri_0_5819.jpeg->weed"
+    ],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "weed",
+    "decision_rule": "verified_correction",
+    "is_ambiguous": false,
+    "representative": "agri_0_248.jpeg",
+    "rep_border_score": 8.781
+  },
+  {
+    "group_id": 29,
+    "size": 3,
+    "members": [
+      "agri_0_249.jpeg",
+      "agri_0_6011.jpeg",
+      "agri_0_9220.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_249.jpeg": "crop",
+      "agri_0_6011.jpeg": "crop",
+      "agri_0_9220.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_6011.jpeg",
+    "rep_border_score": 8.238
+  },
+  {
+    "group_id": 30,
+    "size": 9,
+    "members": [
+      "agri_0_270.jpeg",
+      "agri_0_2001.jpeg",
+      "agri_0_3394.jpeg",
+      "agri_0_3603.jpeg",
+      "agri_0_3913.jpeg",
+      "agri_0_4937.jpeg",
+      "agri_0_5716.jpeg",
+      "agri_0_5736.jpeg",
+      "agri_0_8023.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_270.jpeg": "weed",
+      "agri_0_2001.jpeg": "weed",
+      "agri_0_3394.jpeg": "weed",
+      "agri_0_3603.jpeg": "weed",
+      "agri_0_3913.jpeg": "weed",
+      "agri_0_4937.jpeg": "weed",
+      "agri_0_5716.jpeg": "weed",
+      "agri_0_5736.jpeg": "weed",
+      "agri_0_8023.jpeg": "weed"
+    },
+    "votes_crop": 0,
+    "votes_weed": 9,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "weed",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_270.jpeg",
+    "rep_border_score": 10.021
+  },
+  {
+    "group_id": 31,
+    "size": 3,
+    "members": [
+      "agri_0_272.jpeg",
+      "agri_0_3869.jpeg",
+      "agri_0_6395.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_272.jpeg": "crop",
+      "agri_0_3869.jpeg": "crop",
+      "agri_0_6395.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_6395.jpeg",
+    "rep_border_score": 15.119
+  },
+  {
+    "group_id": 32,
+    "size": 9,
+    "members": [
+      "agri_0_299.jpeg",
+      "agri_0_357.jpeg",
+      "agri_0_683.jpeg",
+      "agri_0_2450.jpeg",
+      "agri_0_2670.jpeg",
+      "agri_0_3198.jpeg",
+      "agri_0_4557.jpeg",
+      "agri_0_4651.jpeg",
+      "agri_0_4944.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_299.jpeg": "weed",
+      "agri_0_357.jpeg": "weed",
+      "agri_0_683.jpeg": "weed",
+      "agri_0_2450.jpeg": "weed",
+      "agri_0_2670.jpeg": "weed",
+      "agri_0_3198.jpeg": "weed",
+      "agri_0_4557.jpeg": "weed",
+      "agri_0_4651.jpeg": "weed",
+      "agri_0_4944.jpeg": "weed"
+    },
+    "votes_crop": 0,
+    "votes_weed": 9,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "weed",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_2670.jpeg",
+    "rep_border_score": 11.733
+  },
+  {
+    "group_id": 33,
+    "size": 3,
+    "members": [
+      "agri_0_301.jpeg",
+      "agri_0_7188.jpeg",
+      "agri_0_7734.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_301.jpeg": "crop",
+      "agri_0_7188.jpeg": "crop",
+      "agri_0_7734.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_301.jpeg",
+    "rep_border_score": 10.738
+  },
+  {
+    "group_id": 34,
+    "size": 3,
+    "members": [
+      "agri_0_318.jpeg",
+      "agri_0_4235.jpeg",
+      "agri_0_7963.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_318.jpeg": "crop",
+      "agri_0_4235.jpeg": "crop",
+      "agri_0_7963.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_4235.jpeg",
+    "rep_border_score": 10.761
+  },
+  {
+    "group_id": 35,
+    "size": 3,
+    "members": [
+      "agri_0_326.jpeg",
+      "agri_0_596.jpeg",
+      "agri_0_7222.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_326.jpeg": "crop",
+      "agri_0_596.jpeg": "crop",
+      "agri_0_7222.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_326.jpeg",
+    "rep_border_score": 6.147
+  },
+  {
+    "group_id": 36,
+    "size": 3,
+    "members": [
+      "agri_0_333.jpeg",
+      "agri_0_3928.jpeg",
+      "agri_0_4645.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_333.jpeg": "crop",
+      "agri_0_3928.jpeg": "crop",
+      "agri_0_4645.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_333.jpeg",
+    "rep_border_score": 4.272
+  },
+  {
+    "group_id": 37,
+    "size": 8,
+    "members": [
+      "agri_0_352.jpeg",
+      "agri_0_3858.jpeg",
+      "agri_0_4273.jpeg",
+      "agri_0_4348.jpeg",
+      "agri_0_4789.jpeg",
+      "agri_0_6258.jpeg",
+      "agri_0_7749.jpeg",
+      "agri_0_8140.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_352.jpeg": "weed",
+      "agri_0_3858.jpeg": "weed",
+      "agri_0_4273.jpeg": "weed",
+      "agri_0_4348.jpeg": "weed",
+      "agri_0_4789.jpeg": "weed",
+      "agri_0_6258.jpeg": "weed",
+      "agri_0_7749.jpeg": "weed",
+      "agri_0_8140.jpeg": "weed"
+    },
+    "votes_crop": 0,
+    "votes_weed": 8,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "weed",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_8140.jpeg",
+    "rep_border_score": 7.334
+  },
+  {
+    "group_id": 38,
+    "size": 3,
+    "members": [
+      "agri_0_372.jpeg",
+      "agri_0_8741.jpeg",
+      "agri_0_9707.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_372.jpeg": "crop",
+      "agri_0_8741.jpeg": "crop",
+      "agri_0_9707.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_9707.jpeg",
+    "rep_border_score": 9.213
+  },
+  {
+    "group_id": 39,
+    "size": 3,
+    "members": [
+      "agri_0_376.jpeg",
+      "agri_0_2735.jpeg",
+      "agri_0_6801.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_376.jpeg": "crop",
+      "agri_0_2735.jpeg": "crop",
+      "agri_0_6801.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_376.jpeg",
+    "rep_border_score": 4.38
+  },
+  {
+    "group_id": 40,
+    "size": 9,
+    "members": [
+      "agri_0_401.jpeg",
+      "agri_0_1677.jpeg",
+      "agri_0_3045.jpeg",
+      "agri_0_3492.jpeg",
+      "agri_0_3703.jpeg",
+      "agri_0_5266.jpeg",
+      "agri_0_6058.jpeg",
+      "agri_0_9153.jpeg",
+      "agri_0_9354.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_401.jpeg": "weed",
+      "agri_0_1677.jpeg": "weed",
+      "agri_0_3045.jpeg": "weed",
+      "agri_0_3492.jpeg": "weed",
+      "agri_0_3703.jpeg": "weed",
+      "agri_0_5266.jpeg": "weed",
+      "agri_0_6058.jpeg": "weed",
+      "agri_0_9153.jpeg": "weed",
+      "agri_0_9354.jpeg": "weed"
+    },
+    "votes_crop": 0,
+    "votes_weed": 9,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "weed",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_3703.jpeg",
+    "rep_border_score": 9.677
+  },
+  {
+    "group_id": 41,
+    "size": 6,
+    "members": [
+      "agri_0_402.jpeg",
+      "agri_0_2649.jpeg",
+      "agri_0_3564.jpeg",
+      "agri_0_4955.jpeg",
+      "agri_0_8388.jpeg",
+      "agri_0_9500.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_402.jpeg": "crop",
+      "agri_0_2649.jpeg": "crop",
+      "agri_0_3564.jpeg": "weed",
+      "agri_0_4955.jpeg": "crop",
+      "agri_0_8388.jpeg": "crop",
+      "agri_0_9500.jpeg": "crop"
+    },
+    "votes_crop": 5,
+    "votes_weed": 1,
+    "corrections_applied": [
+      "agri_0_3564.jpeg->crop"
+    ],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "verified_correction",
+    "is_ambiguous": false,
+    "representative": "agri_0_402.jpeg",
+    "rep_border_score": 15.935
+  },
+  {
+    "group_id": 42,
+    "size": 8,
+    "members": [
+      "agri_0_417.jpeg",
+      "agri_0_2812.jpeg",
+      "agri_0_3667.jpeg",
+      "agri_0_3756.jpeg",
+      "agri_0_4127.jpeg",
+      "agri_0_6158.jpeg",
+      "agri_0_9435.jpeg",
+      "agri_0_9612.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_417.jpeg": "weed",
+      "agri_0_2812.jpeg": "weed",
+      "agri_0_3667.jpeg": "weed",
+      "agri_0_3756.jpeg": "weed",
+      "agri_0_4127.jpeg": "weed",
+      "agri_0_6158.jpeg": "weed",
+      "agri_0_9435.jpeg": "weed",
+      "agri_0_9612.jpeg": "weed"
+    },
+    "votes_crop": 0,
+    "votes_weed": 8,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "weed",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_417.jpeg",
+    "rep_border_score": 14.648
+  },
+  {
+    "group_id": 43,
+    "size": 3,
+    "members": [
+      "agri_0_437.jpeg",
+      "agri_0_626.jpeg",
+      "agri_0_5666.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_437.jpeg": "crop",
+      "agri_0_626.jpeg": "crop",
+      "agri_0_5666.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_437.jpeg",
+    "rep_border_score": 6.606
+  },
+  {
+    "group_id": 44,
+    "size": 12,
+    "members": [
+      "agri_0_452.jpeg",
+      "agri_0_954.jpeg",
+      "agri_0_2469.jpeg",
+      "agri_0_2498.jpeg",
+      "agri_0_2530.jpeg",
+      "agri_0_3186.jpeg",
+      "agri_0_4535.jpeg",
+      "agri_0_4659.jpeg",
+      "agri_0_6769.jpeg",
+      "agri_0_7070.jpeg",
+      "agri_0_7144.jpeg",
+      "agri_0_8095.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_452.jpeg": "weed",
+      "agri_0_954.jpeg": "weed",
+      "agri_0_2469.jpeg": "weed",
+      "agri_0_2498.jpeg": "weed",
+      "agri_0_2530.jpeg": "weed",
+      "agri_0_3186.jpeg": "weed",
+      "agri_0_4535.jpeg": "weed",
+      "agri_0_4659.jpeg": "weed",
+      "agri_0_6769.jpeg": "weed",
+      "agri_0_7070.jpeg": "weed",
+      "agri_0_7144.jpeg": "weed",
+      "agri_0_8095.jpeg": "weed"
+    },
+    "votes_crop": 0,
+    "votes_weed": 12,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "weed",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_8095.jpeg",
+    "rep_border_score": 15.028
+  },
+  {
+    "group_id": 45,
+    "size": 3,
+    "members": [
+      "agri_0_456.jpeg",
+      "agri_0_4718.jpeg",
+      "agri_0_9000.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_456.jpeg": "crop",
+      "agri_0_4718.jpeg": "crop",
+      "agri_0_9000.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_456.jpeg",
+    "rep_border_score": 10.706
+  },
+  {
+    "group_id": 46,
+    "size": 16,
+    "members": [
+      "agri_0_462.jpeg",
+      "agri_0_667.jpeg",
+      "agri_0_1509.jpeg",
+      "agri_0_1858.jpeg",
+      "agri_0_2927.jpeg",
+      "agri_0_3880.jpeg",
+      "agri_0_3992.jpeg",
+      "agri_0_4362.jpeg",
+      "agri_0_5042.jpeg",
+      "agri_0_5616.jpeg",
+      "agri_0_6604.jpeg",
+      "agri_0_7550.jpeg",
+      "agri_0_7824.jpeg",
+      "agri_0_7856.jpeg",
+      "agri_0_8409.jpeg",
+      "agri_0_8655.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_462.jpeg": "weed",
+      "agri_0_667.jpeg": "weed",
+      "agri_0_1509.jpeg": "weed",
+      "agri_0_1858.jpeg": "crop",
+      "agri_0_2927.jpeg": "weed",
+      "agri_0_3880.jpeg": "weed",
+      "agri_0_3992.jpeg": "weed",
+      "agri_0_4362.jpeg": "weed",
+      "agri_0_5042.jpeg": "weed",
+      "agri_0_5616.jpeg": "weed",
+      "agri_0_6604.jpeg": "weed",
+      "agri_0_7550.jpeg": "weed",
+      "agri_0_7824.jpeg": "weed",
+      "agri_0_7856.jpeg": "weed",
+      "agri_0_8409.jpeg": "weed",
+      "agri_0_8655.jpeg": "weed"
+    },
+    "votes_crop": 1,
+    "votes_weed": 15,
+    "corrections_applied": [
+      "agri_0_1858.jpeg->weed"
+    ],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "weed",
+    "decision_rule": "verified_correction",
+    "is_ambiguous": false,
+    "representative": "agri_0_8655.jpeg",
+    "rep_border_score": 3.927
+  },
+  {
+    "group_id": 47,
+    "size": 9,
+    "members": [
+      "agri_0_466.jpeg",
+      "agri_0_1612.jpeg",
+      "agri_0_3607.jpeg",
+      "agri_0_4455.jpeg",
+      "agri_0_4729.jpeg",
+      "agri_0_7079.jpeg",
+      "agri_0_7544.jpeg",
+      "agri_0_8899.jpeg",
+      "agri_0_9143.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_466.jpeg": "weed",
+      "agri_0_1612.jpeg": "weed",
+      "agri_0_3607.jpeg": "weed",
+      "agri_0_4455.jpeg": "weed",
+      "agri_0_4729.jpeg": "weed",
+      "agri_0_7079.jpeg": "weed",
+      "agri_0_7544.jpeg": "weed",
+      "agri_0_8899.jpeg": "weed",
+      "agri_0_9143.jpeg": "weed"
+    },
+    "votes_crop": 0,
+    "votes_weed": 9,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "weed",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_9143.jpeg",
+    "rep_border_score": 9.21
+  },
+  {
+    "group_id": 48,
+    "size": 3,
+    "members": [
+      "agri_0_484.jpeg",
+      "agri_0_4449.jpeg",
+      "agri_0_9172.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_484.jpeg": "crop",
+      "agri_0_4449.jpeg": "crop",
+      "agri_0_9172.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_484.jpeg",
+    "rep_border_score": 6.908
+  },
+  {
+    "group_id": 49,
+    "size": 8,
+    "members": [
+      "agri_0_487.jpeg",
+      "agri_0_757.jpeg",
+      "agri_0_941.jpeg",
+      "agri_0_3647.jpeg",
+      "agri_0_6354.jpeg",
+      "agri_0_6803.jpeg",
+      "agri_0_7466.jpeg",
+      "agri_0_8838.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_487.jpeg": "weed",
+      "agri_0_757.jpeg": "weed",
+      "agri_0_941.jpeg": "weed",
+      "agri_0_3647.jpeg": "weed",
+      "agri_0_6354.jpeg": "crop",
+      "agri_0_6803.jpeg": "weed",
+      "agri_0_7466.jpeg": "weed",
+      "agri_0_8838.jpeg": "weed"
+    },
+    "votes_crop": 1,
+    "votes_weed": 7,
+    "corrections_applied": [
+      "agri_0_6354.jpeg->weed"
+    ],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "weed",
+    "decision_rule": "verified_correction",
+    "is_ambiguous": false,
+    "representative": "agri_0_6803.jpeg",
+    "rep_border_score": 8.86
+  },
+  {
+    "group_id": 50,
+    "size": 3,
+    "members": [
+      "agri_0_491.jpeg",
+      "agri_0_1211.jpeg",
+      "agri_0_8682.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_491.jpeg": "crop",
+      "agri_0_1211.jpeg": "crop",
+      "agri_0_8682.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_491.jpeg",
+    "rep_border_score": 3.091
+  },
+  {
+    "group_id": 51,
+    "size": 3,
+    "members": [
+      "agri_0_495.jpeg",
+      "agri_0_5780.jpeg",
+      "agri_0_9562.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_495.jpeg": "crop",
+      "agri_0_5780.jpeg": "crop",
+      "agri_0_9562.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_9562.jpeg",
+    "rep_border_score": 13.458
+  },
+  {
+    "group_id": 52,
+    "size": 7,
+    "members": [
+      "agri_0_526.jpeg",
+      "agri_0_1512.jpeg",
+      "agri_0_1731.jpeg",
+      "agri_0_1841.jpeg",
+      "agri_0_1992.jpeg",
+      "agri_0_2694.jpeg",
+      "agri_0_8886.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_526.jpeg": "weed",
+      "agri_0_1512.jpeg": "weed",
+      "agri_0_1731.jpeg": "weed",
+      "agri_0_1841.jpeg": "weed",
+      "agri_0_1992.jpeg": "weed",
+      "agri_0_2694.jpeg": "weed",
+      "agri_0_8886.jpeg": "weed"
+    },
+    "votes_crop": 0,
+    "votes_weed": 7,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "weed",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_2694.jpeg",
+    "rep_border_score": 14.553
+  },
+  {
+    "group_id": 53,
+    "size": 9,
+    "members": [
+      "agri_0_543.jpeg",
+      "agri_0_2320.jpeg",
+      "agri_0_2513.jpeg",
+      "agri_0_2606.jpeg",
+      "agri_0_4333.jpeg",
+      "agri_0_4916.jpeg",
+      "agri_0_6119.jpeg",
+      "agri_0_6899.jpeg",
+      "agri_0_9208.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_543.jpeg": "weed",
+      "agri_0_2320.jpeg": "weed",
+      "agri_0_2513.jpeg": "weed",
+      "agri_0_2606.jpeg": "weed",
+      "agri_0_4333.jpeg": "weed",
+      "agri_0_4916.jpeg": "weed",
+      "agri_0_6119.jpeg": "weed",
+      "agri_0_6899.jpeg": "weed",
+      "agri_0_9208.jpeg": "weed"
+    },
+    "votes_crop": 0,
+    "votes_weed": 9,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "weed",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_4916.jpeg",
+    "rep_border_score": 8.87
+  },
+  {
+    "group_id": 54,
+    "size": 3,
+    "members": [
+      "agri_0_544.jpeg",
+      "agri_0_657.jpeg",
+      "agri_0_5370.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_544.jpeg": "crop",
+      "agri_0_657.jpeg": "crop",
+      "agri_0_5370.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_5370.jpeg",
+    "rep_border_score": 5.225
+  },
+  {
+    "group_id": 55,
+    "size": 8,
+    "members": [
+      "agri_0_550.jpeg",
+      "agri_0_2727.jpeg",
+      "agri_0_3228.jpeg",
+      "agri_0_6468.jpeg",
+      "agri_0_6675.jpeg",
+      "agri_0_7574.jpeg",
+      "agri_0_8008.jpeg",
+      "agri_0_8702.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_550.jpeg": "weed",
+      "agri_0_2727.jpeg": "weed",
+      "agri_0_3228.jpeg": "weed",
+      "agri_0_6468.jpeg": "weed",
+      "agri_0_6675.jpeg": "weed",
+      "agri_0_7574.jpeg": "crop",
+      "agri_0_8008.jpeg": "weed",
+      "agri_0_8702.jpeg": "weed"
+    },
+    "votes_crop": 1,
+    "votes_weed": 7,
+    "corrections_applied": [
+      "agri_0_7574.jpeg->weed"
+    ],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "weed",
+    "decision_rule": "verified_correction",
+    "is_ambiguous": false,
+    "representative": "agri_0_6468.jpeg",
+    "rep_border_score": 13.18
+  },
+  {
+    "group_id": 56,
+    "size": 3,
+    "members": [
+      "agri_0_551.jpeg",
+      "agri_0_1332.jpeg",
+      "agri_0_3229.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_551.jpeg": "crop",
+      "agri_0_1332.jpeg": "crop",
+      "agri_0_3229.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_1332.jpeg",
+    "rep_border_score": 14.779
+  },
+  {
+    "group_id": 57,
+    "size": 3,
+    "members": [
+      "agri_0_561.jpeg",
+      "agri_0_5220.jpeg",
+      "agri_0_5733.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_561.jpeg": "crop",
+      "agri_0_5220.jpeg": "crop",
+      "agri_0_5733.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_561.jpeg",
+    "rep_border_score": 17.522
+  },
+  {
+    "group_id": 58,
+    "size": 9,
+    "members": [
+      "agri_0_566.jpeg",
+      "agri_0_1642.jpeg",
+      "agri_0_1993.jpeg",
+      "agri_0_3328.jpeg",
+      "agri_0_4388.jpeg",
+      "agri_0_6653.jpeg",
+      "agri_0_6713.jpeg",
+      "agri_0_7705.jpeg",
+      "agri_0_8330.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_566.jpeg": "weed",
+      "agri_0_1642.jpeg": "weed",
+      "agri_0_1993.jpeg": "weed",
+      "agri_0_3328.jpeg": "weed",
+      "agri_0_4388.jpeg": "weed",
+      "agri_0_6653.jpeg": "weed",
+      "agri_0_6713.jpeg": "weed",
+      "agri_0_7705.jpeg": "weed",
+      "agri_0_8330.jpeg": "weed"
+    },
+    "votes_crop": 0,
+    "votes_weed": 9,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "weed",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_6713.jpeg",
+    "rep_border_score": 9.92
+  },
+  {
+    "group_id": 59,
+    "size": 3,
+    "members": [
+      "agri_0_583.jpeg",
+      "agri_0_6120.jpeg",
+      "agri_0_9831.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_583.jpeg": "crop",
+      "agri_0_6120.jpeg": "crop",
+      "agri_0_9831.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_9831.jpeg",
+    "rep_border_score": 4.563
+  },
+  {
+    "group_id": 60,
+    "size": 8,
+    "members": [
+      "agri_0_584.jpeg",
+      "agri_0_3556.jpeg",
+      "agri_0_4502.jpeg",
+      "agri_0_5184.jpeg",
+      "agri_0_5744.jpeg",
+      "agri_0_6643.jpeg",
+      "agri_0_7625.jpeg",
+      "agri_0_8445.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_584.jpeg": "weed",
+      "agri_0_3556.jpeg": "weed",
+      "agri_0_4502.jpeg": "weed",
+      "agri_0_5184.jpeg": "weed",
+      "agri_0_5744.jpeg": "weed",
+      "agri_0_6643.jpeg": "weed",
+      "agri_0_7625.jpeg": "weed",
+      "agri_0_8445.jpeg": "weed"
+    },
+    "votes_crop": 0,
+    "votes_weed": 8,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "weed",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_3556.jpeg",
+    "rep_border_score": 8.14
+  },
+  {
+    "group_id": 61,
+    "size": 3,
+    "members": [
+      "agri_0_600.jpeg",
+      "agri_0_1395.jpeg",
+      "agri_0_3200.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_600.jpeg": "crop",
+      "agri_0_1395.jpeg": "crop",
+      "agri_0_3200.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_3200.jpeg",
+    "rep_border_score": 4.642
+  },
+  {
+    "group_id": 62,
+    "size": 3,
+    "members": [
+      "agri_0_601.jpeg",
+      "agri_0_8881.jpeg",
+      "agri_0_9584.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_601.jpeg": "crop",
+      "agri_0_8881.jpeg": "crop",
+      "agri_0_9584.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_8881.jpeg",
+    "rep_border_score": 14.629
+  },
+  {
+    "group_id": 63,
+    "size": 2,
+    "members": [
+      "agri_0_603.jpeg",
+      "agri_0_3823.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_603.jpeg": "crop",
+      "agri_0_3823.jpeg": "crop"
+    },
+    "votes_crop": 2,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_603.jpeg",
+    "rep_border_score": 5.941
+  },
+  {
+    "group_id": 64,
+    "size": 9,
+    "members": [
+      "agri_0_607.jpeg",
+      "agri_0_1168.jpeg",
+      "agri_0_2769.jpeg",
+      "agri_0_3648.jpeg",
+      "agri_0_3949.jpeg",
+      "agri_0_4213.jpeg",
+      "agri_0_7839.jpeg",
+      "agri_0_8072.jpeg",
+      "agri_0_9376.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_607.jpeg": "weed",
+      "agri_0_1168.jpeg": "crop",
+      "agri_0_2769.jpeg": "weed",
+      "agri_0_3648.jpeg": "weed",
+      "agri_0_3949.jpeg": "weed",
+      "agri_0_4213.jpeg": "weed",
+      "agri_0_7839.jpeg": "weed",
+      "agri_0_8072.jpeg": "weed",
+      "agri_0_9376.jpeg": "weed"
+    },
+    "votes_crop": 1,
+    "votes_weed": 8,
+    "corrections_applied": [
+      "agri_0_1168.jpeg->weed"
+    ],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "weed",
+    "decision_rule": "verified_correction",
+    "is_ambiguous": false,
+    "representative": "agri_0_607.jpeg",
+    "rep_border_score": 9.573
+  },
+  {
+    "group_id": 65,
+    "size": 7,
+    "members": [
+      "agri_0_614.jpeg",
+      "agri_0_1210.jpeg",
+      "agri_0_2545.jpeg",
+      "agri_0_5384.jpeg",
+      "agri_0_6110.jpeg",
+      "agri_0_7135.jpeg",
+      "agri_0_9927.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_614.jpeg": "weed",
+      "agri_0_1210.jpeg": "weed",
+      "agri_0_2545.jpeg": "weed",
+      "agri_0_5384.jpeg": "weed",
+      "agri_0_6110.jpeg": "weed",
+      "agri_0_7135.jpeg": "weed",
+      "agri_0_9927.jpeg": "weed"
+    },
+    "votes_crop": 0,
+    "votes_weed": 7,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "weed",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_5384.jpeg",
+    "rep_border_score": 17.156
+  },
+  {
+    "group_id": 66,
+    "size": 3,
+    "members": [
+      "agri_0_618.jpeg",
+      "agri_0_2551.jpeg",
+      "agri_0_4479.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_618.jpeg": "crop",
+      "agri_0_2551.jpeg": "crop",
+      "agri_0_4479.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_618.jpeg",
+    "rep_border_score": 9.0
+  },
+  {
+    "group_id": 67,
+    "size": 8,
+    "members": [
+      "agri_0_629.jpeg",
+      "agri_0_909.jpeg",
+      "agri_0_2244.jpeg",
+      "agri_0_3156.jpeg",
+      "agri_0_3805.jpeg",
+      "agri_0_8413.jpeg",
+      "agri_0_8857.jpeg",
+      "agri_0_9875.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_629.jpeg": "weed",
+      "agri_0_909.jpeg": "weed",
+      "agri_0_2244.jpeg": "weed",
+      "agri_0_3156.jpeg": "weed",
+      "agri_0_3805.jpeg": "weed",
+      "agri_0_8413.jpeg": "weed",
+      "agri_0_8857.jpeg": "weed",
+      "agri_0_9875.jpeg": "weed"
+    },
+    "votes_crop": 0,
+    "votes_weed": 8,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "weed",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_3805.jpeg",
+    "rep_border_score": 6.045
+  },
+  {
+    "group_id": 68,
+    "size": 7,
+    "members": [
+      "agri_0_630.jpeg",
+      "agri_0_934.jpeg",
+      "agri_0_3388.jpeg",
+      "agri_0_4019.jpeg",
+      "agri_0_6287.jpeg",
+      "agri_0_8062.jpeg",
+      "agri_0_9810.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_630.jpeg": "weed",
+      "agri_0_934.jpeg": "weed",
+      "agri_0_3388.jpeg": "weed",
+      "agri_0_4019.jpeg": "weed",
+      "agri_0_6287.jpeg": "weed",
+      "agri_0_8062.jpeg": "weed",
+      "agri_0_9810.jpeg": "weed"
+    },
+    "votes_crop": 0,
+    "votes_weed": 7,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "weed",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_6287.jpeg",
+    "rep_border_score": 9.445
+  },
+  {
+    "group_id": 69,
+    "size": 6,
+    "members": [
+      "agri_0_631.jpeg",
+      "agri_0_1477.jpeg",
+      "agri_0_3555.jpeg",
+      "agri_0_3958.jpeg",
+      "agri_0_6212.jpeg",
+      "agri_0_7716.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_631.jpeg": "crop",
+      "agri_0_1477.jpeg": "crop",
+      "agri_0_3555.jpeg": "crop",
+      "agri_0_3958.jpeg": "crop",
+      "agri_0_6212.jpeg": "crop",
+      "agri_0_7716.jpeg": "crop"
+    },
+    "votes_crop": 6,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_6212.jpeg",
+    "rep_border_score": 12.263
+  },
+  {
+    "group_id": 70,
+    "size": 3,
+    "members": [
+      "agri_0_641.jpeg",
+      "agri_0_6642.jpeg",
+      "agri_0_8788.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_641.jpeg": "crop",
+      "agri_0_6642.jpeg": "crop",
+      "agri_0_8788.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_6642.jpeg",
+    "rep_border_score": 16.033
+  },
+  {
+    "group_id": 71,
+    "size": 3,
+    "members": [
+      "agri_0_654.jpeg",
+      "agri_0_1242.jpeg",
+      "agri_0_7573.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_654.jpeg": "crop",
+      "agri_0_1242.jpeg": "crop",
+      "agri_0_7573.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_7573.jpeg",
+    "rep_border_score": 3.75
+  },
+  {
+    "group_id": 72,
+    "size": 3,
+    "members": [
+      "agri_0_665.jpeg",
+      "agri_0_3230.jpeg",
+      "agri_0_3509.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_665.jpeg": "crop",
+      "agri_0_3230.jpeg": "crop",
+      "agri_0_3509.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_665.jpeg",
+    "rep_border_score": 11.575
+  },
+  {
+    "group_id": 73,
+    "size": 8,
+    "members": [
+      "agri_0_714.jpeg",
+      "agri_0_1420.jpeg",
+      "agri_0_1815.jpeg",
+      "agri_0_6154.jpeg",
+      "agri_0_6481.jpeg",
+      "agri_0_7156.jpeg",
+      "agri_0_9696.jpeg",
+      "agri_0_9952.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_714.jpeg": "weed",
+      "agri_0_1420.jpeg": "weed",
+      "agri_0_1815.jpeg": "weed",
+      "agri_0_6154.jpeg": "weed",
+      "agri_0_6481.jpeg": "weed",
+      "agri_0_7156.jpeg": "weed",
+      "agri_0_9696.jpeg": "weed",
+      "agri_0_9952.jpeg": "weed"
+    },
+    "votes_crop": 0,
+    "votes_weed": 8,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "weed",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_714.jpeg",
+    "rep_border_score": 11.985
+  },
+  {
+    "group_id": 74,
+    "size": 3,
+    "members": [
+      "agri_0_718.jpeg",
+      "agri_0_7357.jpeg",
+      "agri_0_8893.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_718.jpeg": "crop",
+      "agri_0_7357.jpeg": "crop",
+      "agri_0_8893.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_7357.jpeg",
+    "rep_border_score": 6.483
+  },
+  {
+    "group_id": 75,
+    "size": 3,
+    "members": [
+      "agri_0_741.jpeg",
+      "agri_0_6461.jpeg",
+      "agri_0_9044.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_741.jpeg": "crop",
+      "agri_0_6461.jpeg": "crop",
+      "agri_0_9044.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_6461.jpeg",
+    "rep_border_score": 9.598
+  },
+  {
+    "group_id": 76,
+    "size": 6,
+    "members": [
+      "agri_0_744.jpeg",
+      "agri_0_2034.jpeg",
+      "agri_0_2330.jpeg",
+      "agri_0_4484.jpeg",
+      "agri_0_6857.jpeg",
+      "agri_0_8689.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_744.jpeg": "crop",
+      "agri_0_2034.jpeg": "crop",
+      "agri_0_2330.jpeg": "crop",
+      "agri_0_4484.jpeg": "crop",
+      "agri_0_6857.jpeg": "crop",
+      "agri_0_8689.jpeg": "crop"
+    },
+    "votes_crop": 6,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_6857.jpeg",
+    "rep_border_score": 9.524
+  },
+  {
+    "group_id": 77,
+    "size": 16,
+    "members": [
+      "agri_0_752.jpeg",
+      "agri_0_1024.jpeg",
+      "agri_0_1784.jpeg",
+      "agri_0_1908.jpeg",
+      "agri_0_1941.jpeg",
+      "agri_0_3666.jpeg",
+      "agri_0_3679.jpeg",
+      "agri_0_4010.jpeg",
+      "agri_0_6581.jpeg",
+      "agri_0_7285.jpeg",
+      "agri_0_7637.jpeg",
+      "agri_0_8126.jpeg",
+      "agri_0_8393.jpeg",
+      "agri_0_8518.jpeg",
+      "agri_0_9161.jpeg",
+      "agri_0_9485.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_752.jpeg": "weed",
+      "agri_0_1024.jpeg": "weed",
+      "agri_0_1784.jpeg": "weed",
+      "agri_0_1908.jpeg": "weed",
+      "agri_0_1941.jpeg": "weed",
+      "agri_0_3666.jpeg": "weed",
+      "agri_0_3679.jpeg": "weed",
+      "agri_0_4010.jpeg": "weed",
+      "agri_0_6581.jpeg": "weed",
+      "agri_0_7285.jpeg": "weed",
+      "agri_0_7637.jpeg": "weed",
+      "agri_0_8126.jpeg": "weed",
+      "agri_0_8393.jpeg": "weed",
+      "agri_0_8518.jpeg": "weed",
+      "agri_0_9161.jpeg": "weed",
+      "agri_0_9485.jpeg": "weed"
+    },
+    "votes_crop": 0,
+    "votes_weed": 16,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "weed",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_8126.jpeg",
+    "rep_border_score": 9.443
+  },
+  {
+    "group_id": 78,
+    "size": 3,
+    "members": [
+      "agri_0_773.jpeg",
+      "agri_0_1830.jpeg",
+      "agri_0_9294.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_773.jpeg": "crop",
+      "agri_0_1830.jpeg": "crop",
+      "agri_0_9294.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_9294.jpeg",
+    "rep_border_score": 5.69
+  },
+  {
+    "group_id": 79,
+    "size": 8,
+    "members": [
+      "agri_0_780.jpeg",
+      "agri_0_3690.jpeg",
+      "agri_0_3900.jpeg",
+      "agri_0_4122.jpeg",
+      "agri_0_4903.jpeg",
+      "agri_0_6092.jpeg",
+      "agri_0_6750.jpeg",
+      "agri_0_7245.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_780.jpeg": "weed",
+      "agri_0_3690.jpeg": "weed",
+      "agri_0_3900.jpeg": "weed",
+      "agri_0_4122.jpeg": "weed",
+      "agri_0_4903.jpeg": "weed",
+      "agri_0_6092.jpeg": "weed",
+      "agri_0_6750.jpeg": "weed",
+      "agri_0_7245.jpeg": "weed"
+    },
+    "votes_crop": 0,
+    "votes_weed": 8,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "weed",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_3900.jpeg",
+    "rep_border_score": 10.26
+  },
+  {
+    "group_id": 80,
+    "size": 8,
+    "members": [
+      "agri_0_784.jpeg",
+      "agri_0_1095.jpeg",
+      "agri_0_3573.jpeg",
+      "agri_0_4690.jpeg",
+      "agri_0_5216.jpeg",
+      "agri_0_5578.jpeg",
+      "agri_0_8297.jpeg",
+      "agri_0_8708.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_784.jpeg": "weed",
+      "agri_0_1095.jpeg": "weed",
+      "agri_0_3573.jpeg": "weed",
+      "agri_0_4690.jpeg": "weed",
+      "agri_0_5216.jpeg": "weed",
+      "agri_0_5578.jpeg": "weed",
+      "agri_0_8297.jpeg": "weed",
+      "agri_0_8708.jpeg": "weed"
+    },
+    "votes_crop": 0,
+    "votes_weed": 8,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "weed",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_5216.jpeg",
+    "rep_border_score": 4.484
+  },
+  {
+    "group_id": 81,
+    "size": 3,
+    "members": [
+      "agri_0_787.jpeg",
+      "agri_0_1955.jpeg",
+      "agri_0_3284.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_787.jpeg": "crop",
+      "agri_0_1955.jpeg": "crop",
+      "agri_0_3284.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_787.jpeg",
+    "rep_border_score": 6.82
+  },
+  {
+    "group_id": 82,
+    "size": 17,
+    "members": [
+      "agri_0_808.jpeg",
+      "agri_0_1961.jpeg",
+      "agri_0_2604.jpeg",
+      "agri_0_2653.jpeg",
+      "agri_0_3057.jpeg",
+      "agri_0_3278.jpeg",
+      "agri_0_3989.jpeg",
+      "agri_0_3990.jpeg",
+      "agri_0_4685.jpeg",
+      "agri_0_5992.jpeg",
+      "agri_0_6610.jpeg",
+      "agri_0_6993.jpeg",
+      "agri_0_7344.jpeg",
+      "agri_0_9278.jpeg",
+      "agri_0_9406.jpeg",
+      "agri_0_9450.jpeg",
+      "agri_0_9773.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_808.jpeg": "weed",
+      "agri_0_1961.jpeg": "weed",
+      "agri_0_2604.jpeg": "weed",
+      "agri_0_2653.jpeg": "weed",
+      "agri_0_3057.jpeg": "weed",
+      "agri_0_3278.jpeg": "weed",
+      "agri_0_3989.jpeg": "weed",
+      "agri_0_3990.jpeg": "weed",
+      "agri_0_4685.jpeg": "weed",
+      "agri_0_5992.jpeg": "weed",
+      "agri_0_6610.jpeg": "crop",
+      "agri_0_6993.jpeg": "weed",
+      "agri_0_7344.jpeg": "weed",
+      "agri_0_9278.jpeg": "weed",
+      "agri_0_9406.jpeg": "weed",
+      "agri_0_9450.jpeg": "weed",
+      "agri_0_9773.jpeg": "weed"
+    },
+    "votes_crop": 1,
+    "votes_weed": 16,
+    "corrections_applied": [
+      "agri_0_6610.jpeg->weed"
+    ],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "weed",
+    "decision_rule": "verified_correction",
+    "is_ambiguous": false,
+    "representative": "agri_0_1961.jpeg",
+    "rep_border_score": 6.553
+  },
+  {
+    "group_id": 83,
+    "size": 3,
+    "members": [
+      "agri_0_815.jpeg",
+      "agri_0_920.jpeg",
+      "agri_0_3378.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_815.jpeg": "crop",
+      "agri_0_920.jpeg": "crop",
+      "agri_0_3378.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_815.jpeg",
+    "rep_border_score": 11.381
+  },
+  {
+    "group_id": 84,
+    "size": 8,
+    "members": [
+      "agri_0_823.jpeg",
+      "agri_0_1130.jpeg",
+      "agri_0_4316.jpeg",
+      "agri_0_4945.jpeg",
+      "agri_0_7443.jpeg",
+      "agri_0_7546.jpeg",
+      "agri_0_8618.jpeg",
+      "agri_0_8834.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_823.jpeg": "weed",
+      "agri_0_1130.jpeg": "weed",
+      "agri_0_4316.jpeg": "weed",
+      "agri_0_4945.jpeg": "weed",
+      "agri_0_7443.jpeg": "weed",
+      "agri_0_7546.jpeg": "weed",
+      "agri_0_8618.jpeg": "weed",
+      "agri_0_8834.jpeg": "weed"
+    },
+    "votes_crop": 0,
+    "votes_weed": 8,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "weed",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_823.jpeg",
+    "rep_border_score": 5.975
+  },
+  {
+    "group_id": 85,
+    "size": 3,
+    "members": [
+      "agri_0_830.jpeg",
+      "agri_0_7322.jpeg",
+      "agri_0_9776.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_830.jpeg": "crop",
+      "agri_0_7322.jpeg": "crop",
+      "agri_0_9776.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_830.jpeg",
+    "rep_border_score": 5.368
+  },
+  {
+    "group_id": 86,
+    "size": 2,
+    "members": [
+      "agri_0_839.jpeg",
+      "agri_0_6449.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_839.jpeg": "crop",
+      "agri_0_6449.jpeg": "crop"
+    },
+    "votes_crop": 2,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_839.jpeg",
+    "rep_border_score": 10.907
+  },
+  {
+    "group_id": 87,
+    "size": 3,
+    "members": [
+      "agri_0_840.jpeg",
+      "agri_0_2263.jpeg",
+      "agri_0_2751.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_840.jpeg": "crop",
+      "agri_0_2263.jpeg": "crop",
+      "agri_0_2751.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_2751.jpeg",
+    "rep_border_score": 5.126
+  },
+  {
+    "group_id": 88,
+    "size": 3,
+    "members": [
+      "agri_0_864.jpeg",
+      "agri_0_3983.jpeg",
+      "agri_0_9030.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_864.jpeg": "crop",
+      "agri_0_3983.jpeg": "crop",
+      "agri_0_9030.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_864.jpeg",
+    "rep_border_score": 10.64
+  },
+  {
+    "group_id": 89,
+    "size": 3,
+    "members": [
+      "agri_0_866.jpeg",
+      "agri_0_1463.jpeg",
+      "agri_0_5994.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_866.jpeg": "crop",
+      "agri_0_1463.jpeg": "crop",
+      "agri_0_5994.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_5994.jpeg",
+    "rep_border_score": 6.038
+  },
+  {
+    "group_id": 90,
+    "size": 8,
+    "members": [
+      "agri_0_871.jpeg",
+      "agri_0_1518.jpeg",
+      "agri_0_2385.jpeg",
+      "agri_0_5243.jpeg",
+      "agri_0_5686.jpeg",
+      "agri_0_6010.jpeg",
+      "agri_0_6411.jpeg",
+      "agri_0_7464.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_871.jpeg": "weed",
+      "agri_0_1518.jpeg": "weed",
+      "agri_0_2385.jpeg": "weed",
+      "agri_0_5243.jpeg": "weed",
+      "agri_0_5686.jpeg": "weed",
+      "agri_0_6010.jpeg": "weed",
+      "agri_0_6411.jpeg": "weed",
+      "agri_0_7464.jpeg": "weed"
+    },
+    "votes_crop": 0,
+    "votes_weed": 8,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "weed",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_5243.jpeg",
+    "rep_border_score": 15.058
+  },
+  {
+    "group_id": 91,
+    "size": 3,
+    "members": [
+      "agri_0_879.jpeg",
+      "agri_0_4751.jpeg",
+      "agri_0_9563.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_879.jpeg": "crop",
+      "agri_0_4751.jpeg": "crop",
+      "agri_0_9563.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_9563.jpeg",
+    "rep_border_score": 7.894
+  },
+  {
+    "group_id": 92,
+    "size": 9,
+    "members": [
+      "agri_0_882.jpeg",
+      "agri_0_2876.jpeg",
+      "agri_0_4118.jpeg",
+      "agri_0_4265.jpeg",
+      "agri_0_4267.jpeg",
+      "agri_0_4617.jpeg",
+      "agri_0_4811.jpeg",
+      "agri_0_5661.jpeg",
+      "agri_0_8913.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_882.jpeg": "weed",
+      "agri_0_2876.jpeg": "weed",
+      "agri_0_4118.jpeg": "weed",
+      "agri_0_4265.jpeg": "weed",
+      "agri_0_4267.jpeg": "weed",
+      "agri_0_4617.jpeg": "weed",
+      "agri_0_4811.jpeg": "weed",
+      "agri_0_5661.jpeg": "weed",
+      "agri_0_8913.jpeg": "weed"
+    },
+    "votes_crop": 0,
+    "votes_weed": 9,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "weed",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_4811.jpeg",
+    "rep_border_score": 17.172
+  },
+  {
+    "group_id": 93,
+    "size": 8,
+    "members": [
+      "agri_0_899.jpeg",
+      "agri_0_1590.jpeg",
+      "agri_0_1692.jpeg",
+      "agri_0_2863.jpeg",
+      "agri_0_2901.jpeg",
+      "agri_0_6735.jpeg",
+      "agri_0_7658.jpeg",
+      "agri_0_8585.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_899.jpeg": "weed",
+      "agri_0_1590.jpeg": "weed",
+      "agri_0_1692.jpeg": "weed",
+      "agri_0_2863.jpeg": "weed",
+      "agri_0_2901.jpeg": "weed",
+      "agri_0_6735.jpeg": "weed",
+      "agri_0_7658.jpeg": "weed",
+      "agri_0_8585.jpeg": "weed"
+    },
+    "votes_crop": 0,
+    "votes_weed": 8,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "weed",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_8585.jpeg",
+    "rep_border_score": 7.442
+  },
+  {
+    "group_id": 94,
+    "size": 9,
+    "members": [
+      "agri_0_911.jpeg",
+      "agri_0_3807.jpeg",
+      "agri_0_5597.jpeg",
+      "agri_0_6652.jpeg",
+      "agri_0_7586.jpeg",
+      "agri_0_8267.jpeg",
+      "agri_0_9062.jpeg",
+      "agri_0_9148.jpeg",
+      "agri_0_9216.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_911.jpeg": "weed",
+      "agri_0_3807.jpeg": "weed",
+      "agri_0_5597.jpeg": "weed",
+      "agri_0_6652.jpeg": "weed",
+      "agri_0_7586.jpeg": "weed",
+      "agri_0_8267.jpeg": "weed",
+      "agri_0_9062.jpeg": "weed",
+      "agri_0_9148.jpeg": "weed",
+      "agri_0_9216.jpeg": "weed"
+    },
+    "votes_crop": 0,
+    "votes_weed": 9,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "weed",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_7586.jpeg",
+    "rep_border_score": 11.834
+  },
+  {
+    "group_id": 95,
+    "size": 16,
+    "members": [
+      "agri_0_915.jpeg",
+      "agri_0_1009.jpeg",
+      "agri_0_1068.jpeg",
+      "agri_0_4164.jpeg",
+      "agri_0_4222.jpeg",
+      "agri_0_5592.jpeg",
+      "agri_0_5967.jpeg",
+      "agri_0_6182.jpeg",
+      "agri_0_6823.jpeg",
+      "agri_0_6977.jpeg",
+      "agri_0_7241.jpeg",
+      "agri_0_7497.jpeg",
+      "agri_0_7669.jpeg",
+      "agri_0_7977.jpeg",
+      "agri_0_8623.jpeg",
+      "agri_0_9468.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_915.jpeg": "weed",
+      "agri_0_1009.jpeg": "weed",
+      "agri_0_1068.jpeg": "weed",
+      "agri_0_4164.jpeg": "weed",
+      "agri_0_4222.jpeg": "weed",
+      "agri_0_5592.jpeg": "weed",
+      "agri_0_5967.jpeg": "weed",
+      "agri_0_6182.jpeg": "weed",
+      "agri_0_6823.jpeg": "weed",
+      "agri_0_6977.jpeg": "weed",
+      "agri_0_7241.jpeg": "weed",
+      "agri_0_7497.jpeg": "weed",
+      "agri_0_7669.jpeg": "weed",
+      "agri_0_7977.jpeg": "weed",
+      "agri_0_8623.jpeg": "weed",
+      "agri_0_9468.jpeg": "weed"
+    },
+    "votes_crop": 0,
+    "votes_weed": 16,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "weed",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_6182.jpeg",
+    "rep_border_score": 17.917
+  },
+  {
+    "group_id": 96,
+    "size": 3,
+    "members": [
+      "agri_0_935.jpeg",
+      "agri_0_1214.jpeg",
+      "agri_0_5336.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_935.jpeg": "crop",
+      "agri_0_1214.jpeg": "crop",
+      "agri_0_5336.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_935.jpeg",
+    "rep_border_score": 5.997
+  },
+  {
+    "group_id": 97,
+    "size": 9,
+    "members": [
+      "agri_0_975.jpeg",
+      "agri_0_3404.jpeg",
+      "agri_0_3442.jpeg",
+      "agri_0_5039.jpeg",
+      "agri_0_7382.jpeg",
+      "agri_0_8905.jpeg",
+      "agri_0_9135.jpeg",
+      "agri_0_9252.jpeg",
+      "agri_0_9727.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_975.jpeg": "weed",
+      "agri_0_3404.jpeg": "weed",
+      "agri_0_3442.jpeg": "weed",
+      "agri_0_5039.jpeg": "weed",
+      "agri_0_7382.jpeg": "weed",
+      "agri_0_8905.jpeg": "weed",
+      "agri_0_9135.jpeg": "weed",
+      "agri_0_9252.jpeg": "weed",
+      "agri_0_9727.jpeg": "weed"
+    },
+    "votes_crop": 0,
+    "votes_weed": 9,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "weed",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_7382.jpeg",
+    "rep_border_score": 7.073
+  },
+  {
+    "group_id": 98,
+    "size": 9,
+    "members": [
+      "agri_0_980.jpeg",
+      "agri_0_2525.jpeg",
+      "agri_0_2923.jpeg",
+      "agri_0_4467.jpeg",
+      "agri_0_5634.jpeg",
+      "agri_0_7866.jpeg",
+      "agri_0_8599.jpeg",
+      "agri_0_8609.jpeg",
+      "agri_0_9152.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_980.jpeg": "crop",
+      "agri_0_2525.jpeg": "crop",
+      "agri_0_2923.jpeg": "crop",
+      "agri_0_4467.jpeg": "crop",
+      "agri_0_5634.jpeg": "crop",
+      "agri_0_7866.jpeg": "crop",
+      "agri_0_8599.jpeg": "crop",
+      "agri_0_8609.jpeg": "crop",
+      "agri_0_9152.jpeg": "crop"
+    },
+    "votes_crop": 9,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_4467.jpeg",
+    "rep_border_score": 9.785
+  },
+  {
+    "group_id": 99,
+    "size": 8,
+    "members": [
+      "agri_0_991.jpeg",
+      "agri_0_4326.jpeg",
+      "agri_0_5006.jpeg",
+      "agri_0_6498.jpeg",
+      "agri_0_7358.jpeg",
+      "agri_0_8583.jpeg",
+      "agri_0_8797.jpeg",
+      "agri_0_9206.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_991.jpeg": "weed",
+      "agri_0_4326.jpeg": "weed",
+      "agri_0_5006.jpeg": "weed",
+      "agri_0_6498.jpeg": "weed",
+      "agri_0_7358.jpeg": "weed",
+      "agri_0_8583.jpeg": "crop",
+      "agri_0_8797.jpeg": "weed",
+      "agri_0_9206.jpeg": "weed"
+    },
+    "votes_crop": 1,
+    "votes_weed": 7,
+    "corrections_applied": [
+      "agri_0_8583.jpeg->weed"
+    ],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "weed",
+    "decision_rule": "verified_correction",
+    "is_ambiguous": false,
+    "representative": "agri_0_4326.jpeg",
+    "rep_border_score": 8.346
+  },
+  {
+    "group_id": 100,
+    "size": 8,
+    "members": [
+      "agri_0_1017.jpeg",
+      "agri_0_3379.jpeg",
+      "agri_0_4013.jpeg",
+      "agri_0_4302.jpeg",
+      "agri_0_5873.jpeg",
+      "agri_0_6292.jpeg",
+      "agri_0_7585.jpeg",
+      "agri_0_8105.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_1017.jpeg": "weed",
+      "agri_0_3379.jpeg": "weed",
+      "agri_0_4013.jpeg": "weed",
+      "agri_0_4302.jpeg": "weed",
+      "agri_0_5873.jpeg": "weed",
+      "agri_0_6292.jpeg": "weed",
+      "agri_0_7585.jpeg": "weed",
+      "agri_0_8105.jpeg": "weed"
+    },
+    "votes_crop": 0,
+    "votes_weed": 8,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "weed",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_7585.jpeg",
+    "rep_border_score": 10.057
+  },
+  {
+    "group_id": 101,
+    "size": 8,
+    "members": [
+      "agri_0_1018.jpeg",
+      "agri_0_1140.jpeg",
+      "agri_0_1258.jpeg",
+      "agri_0_4014.jpeg",
+      "agri_0_4526.jpeg",
+      "agri_0_5318.jpeg",
+      "agri_0_5450.jpeg",
+      "agri_0_9385.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_1018.jpeg": "weed",
+      "agri_0_1140.jpeg": "weed",
+      "agri_0_1258.jpeg": "weed",
+      "agri_0_4014.jpeg": "weed",
+      "agri_0_4526.jpeg": "weed",
+      "agri_0_5318.jpeg": "weed",
+      "agri_0_5450.jpeg": "weed",
+      "agri_0_9385.jpeg": "weed"
+    },
+    "votes_crop": 0,
+    "votes_weed": 8,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "weed",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_9385.jpeg",
+    "rep_border_score": 9.487
+  },
+  {
+    "group_id": 102,
+    "size": 9,
+    "members": [
+      "agri_0_1020.jpeg",
+      "agri_0_2136.jpeg",
+      "agri_0_3680.jpeg",
+      "agri_0_4300.jpeg",
+      "agri_0_4670.jpeg",
+      "agri_0_4846.jpeg",
+      "agri_0_5542.jpeg",
+      "agri_0_6708.jpeg",
+      "agri_0_9960.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_1020.jpeg": "weed",
+      "agri_0_2136.jpeg": "weed",
+      "agri_0_3680.jpeg": "weed",
+      "agri_0_4300.jpeg": "weed",
+      "agri_0_4670.jpeg": "weed",
+      "agri_0_4846.jpeg": "weed",
+      "agri_0_5542.jpeg": "weed",
+      "agri_0_6708.jpeg": "weed",
+      "agri_0_9960.jpeg": "weed"
+    },
+    "votes_crop": 0,
+    "votes_weed": 9,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "weed",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_4300.jpeg",
+    "rep_border_score": 8.232
+  },
+  {
+    "group_id": 103,
+    "size": 3,
+    "members": [
+      "agri_0_1026.jpeg",
+      "agri_0_8358.jpeg",
+      "agri_0_8956.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_1026.jpeg": "crop",
+      "agri_0_8358.jpeg": "crop",
+      "agri_0_8956.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_8358.jpeg",
+    "rep_border_score": 16.533
+  },
+  {
+    "group_id": 104,
+    "size": 3,
+    "members": [
+      "agri_0_1028.jpeg",
+      "agri_0_6387.jpeg",
+      "agri_0_7838.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_1028.jpeg": "crop",
+      "agri_0_6387.jpeg": "crop",
+      "agri_0_7838.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_7838.jpeg",
+    "rep_border_score": 15.801
+  },
+  {
+    "group_id": 105,
+    "size": 3,
+    "members": [
+      "agri_0_1041.jpeg",
+      "agri_0_6520.jpeg",
+      "agri_0_7204.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_1041.jpeg": "crop",
+      "agri_0_6520.jpeg": "crop",
+      "agri_0_7204.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_7204.jpeg",
+    "rep_border_score": 4.829
+  },
+  {
+    "group_id": 106,
+    "size": 3,
+    "members": [
+      "agri_0_1053.jpeg",
+      "agri_0_5306.jpeg",
+      "agri_0_7306.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_1053.jpeg": "crop",
+      "agri_0_5306.jpeg": "crop",
+      "agri_0_7306.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_7306.jpeg",
+    "rep_border_score": 6.659
+  },
+  {
+    "group_id": 107,
+    "size": 3,
+    "members": [
+      "agri_0_1082.jpeg",
+      "agri_0_3247.jpeg",
+      "agri_0_3471.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_1082.jpeg": "crop",
+      "agri_0_3247.jpeg": "crop",
+      "agri_0_3471.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_1082.jpeg",
+    "rep_border_score": 7.751
+  },
+  {
+    "group_id": 108,
+    "size": 3,
+    "members": [
+      "agri_0_1083.jpeg",
+      "agri_0_3914.jpeg",
+      "agri_0_5856.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_1083.jpeg": "crop",
+      "agri_0_3914.jpeg": "crop",
+      "agri_0_5856.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_3914.jpeg",
+    "rep_border_score": 4.155
+  },
+  {
+    "group_id": 109,
+    "size": 3,
+    "members": [
+      "agri_0_1094.jpeg",
+      "agri_0_8094.jpeg",
+      "agri_0_8338.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_1094.jpeg": "crop",
+      "agri_0_8094.jpeg": "crop",
+      "agri_0_8338.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_8094.jpeg",
+    "rep_border_score": 11.722
+  },
+  {
+    "group_id": 110,
+    "size": 7,
+    "members": [
+      "agri_0_1114.jpeg",
+      "agri_0_2722.jpeg",
+      "agri_0_3129.jpeg",
+      "agri_0_3398.jpeg",
+      "agri_0_3536.jpeg",
+      "agri_0_3682.jpeg",
+      "agri_0_5160.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_1114.jpeg": "weed",
+      "agri_0_2722.jpeg": "weed",
+      "agri_0_3129.jpeg": "weed",
+      "agri_0_3398.jpeg": "weed",
+      "agri_0_3536.jpeg": "weed",
+      "agri_0_3682.jpeg": "weed",
+      "agri_0_5160.jpeg": "weed"
+    },
+    "votes_crop": 0,
+    "votes_weed": 7,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "weed",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_3398.jpeg",
+    "rep_border_score": 11.674
+  },
+  {
+    "group_id": 111,
+    "size": 3,
+    "members": [
+      "agri_0_1119.jpeg",
+      "agri_0_4237.jpeg",
+      "agri_0_9284.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_1119.jpeg": "crop",
+      "agri_0_4237.jpeg": "crop",
+      "agri_0_9284.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_1119.jpeg",
+    "rep_border_score": 6.592
+  },
+  {
+    "group_id": 112,
+    "size": 3,
+    "members": [
+      "agri_0_1123.jpeg",
+      "agri_0_1221.jpeg",
+      "agri_0_4214.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_1123.jpeg": "crop",
+      "agri_0_1221.jpeg": "crop",
+      "agri_0_4214.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_1221.jpeg",
+    "rep_border_score": 14.213
+  },
+  {
+    "group_id": 113,
+    "size": 8,
+    "members": [
+      "agri_0_1146.jpeg",
+      "agri_0_1835.jpeg",
+      "agri_0_2749.jpeg",
+      "agri_0_2895.jpeg",
+      "agri_0_3054.jpeg",
+      "agri_0_7865.jpeg",
+      "agri_0_9850.jpeg",
+      "agri_0_9872.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_1146.jpeg": "weed",
+      "agri_0_1835.jpeg": "crop",
+      "agri_0_2749.jpeg": "weed",
+      "agri_0_2895.jpeg": "weed",
+      "agri_0_3054.jpeg": "weed",
+      "agri_0_7865.jpeg": "weed",
+      "agri_0_9850.jpeg": "weed",
+      "agri_0_9872.jpeg": "weed"
+    },
+    "votes_crop": 1,
+    "votes_weed": 7,
+    "corrections_applied": [
+      "agri_0_1835.jpeg->weed"
+    ],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "weed",
+    "decision_rule": "verified_correction",
+    "is_ambiguous": false,
+    "representative": "agri_0_3054.jpeg",
+    "rep_border_score": 10.31
+  },
+  {
+    "group_id": 114,
+    "size": 3,
+    "members": [
+      "agri_0_1171.jpeg",
+      "agri_0_6565.jpeg",
+      "agri_0_7579.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_1171.jpeg": "crop",
+      "agri_0_6565.jpeg": "crop",
+      "agri_0_7579.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_7579.jpeg",
+    "rep_border_score": 9.435
+  },
+  {
+    "group_id": 115,
+    "size": 3,
+    "members": [
+      "agri_0_1174.jpeg",
+      "agri_0_3283.jpeg",
+      "agri_0_8634.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_1174.jpeg": "crop",
+      "agri_0_3283.jpeg": "crop",
+      "agri_0_8634.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_1174.jpeg",
+    "rep_border_score": 5.234
+  },
+  {
+    "group_id": 116,
+    "size": 3,
+    "members": [
+      "agri_0_1177.jpeg",
+      "agri_0_1317.jpeg",
+      "agri_0_5625.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_1177.jpeg": "crop",
+      "agri_0_1317.jpeg": "crop",
+      "agri_0_5625.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_1317.jpeg",
+    "rep_border_score": 4.46
+  },
+  {
+    "group_id": 117,
+    "size": 7,
+    "members": [
+      "agri_0_1192.jpeg",
+      "agri_0_1707.jpeg",
+      "agri_0_3234.jpeg",
+      "agri_0_3828.jpeg",
+      "agri_0_7037.jpeg",
+      "agri_0_7989.jpeg",
+      "agri_0_9892.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_1192.jpeg": "weed",
+      "agri_0_1707.jpeg": "weed",
+      "agri_0_3234.jpeg": "weed",
+      "agri_0_3828.jpeg": "weed",
+      "agri_0_7037.jpeg": "weed",
+      "agri_0_7989.jpeg": "crop",
+      "agri_0_9892.jpeg": "weed"
+    },
+    "votes_crop": 1,
+    "votes_weed": 6,
+    "corrections_applied": [
+      "agri_0_7989.jpeg->weed"
+    ],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "weed",
+    "decision_rule": "verified_correction",
+    "is_ambiguous": false,
+    "representative": "agri_0_1192.jpeg",
+    "rep_border_score": 7.778
+  },
+  {
+    "group_id": 118,
+    "size": 8,
+    "members": [
+      "agri_0_1193.jpeg",
+      "agri_0_1882.jpeg",
+      "agri_0_2400.jpeg",
+      "agri_0_4085.jpeg",
+      "agri_0_4964.jpeg",
+      "agri_0_7283.jpeg",
+      "agri_0_7806.jpeg",
+      "agri_0_9527.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_1193.jpeg": "weed",
+      "agri_0_1882.jpeg": "weed",
+      "agri_0_2400.jpeg": "weed",
+      "agri_0_4085.jpeg": "weed",
+      "agri_0_4964.jpeg": "weed",
+      "agri_0_7283.jpeg": "crop",
+      "agri_0_7806.jpeg": "weed",
+      "agri_0_9527.jpeg": "weed"
+    },
+    "votes_crop": 1,
+    "votes_weed": 7,
+    "corrections_applied": [
+      "agri_0_7283.jpeg->weed"
+    ],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "weed",
+    "decision_rule": "verified_correction",
+    "is_ambiguous": false,
+    "representative": "agri_0_7806.jpeg",
+    "rep_border_score": 15.057
+  },
+  {
+    "group_id": 119,
+    "size": 3,
+    "members": [
+      "agri_0_1198.jpeg",
+      "agri_0_3276.jpeg",
+      "agri_0_9796.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_1198.jpeg": "crop",
+      "agri_0_3276.jpeg": "crop",
+      "agri_0_9796.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_9796.jpeg",
+    "rep_border_score": 6.869
+  },
+  {
+    "group_id": 120,
+    "size": 9,
+    "members": [
+      "agri_0_1215.jpeg",
+      "agri_0_2999.jpeg",
+      "agri_0_3023.jpeg",
+      "agri_0_3346.jpeg",
+      "agri_0_6216.jpeg",
+      "agri_0_7055.jpeg",
+      "agri_0_7601.jpeg",
+      "agri_0_9403.jpeg",
+      "agri_0_9575.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_1215.jpeg": "weed",
+      "agri_0_2999.jpeg": "weed",
+      "agri_0_3023.jpeg": "weed",
+      "agri_0_3346.jpeg": "weed",
+      "agri_0_6216.jpeg": "weed",
+      "agri_0_7055.jpeg": "weed",
+      "agri_0_7601.jpeg": "weed",
+      "agri_0_9403.jpeg": "weed",
+      "agri_0_9575.jpeg": "weed"
+    },
+    "votes_crop": 0,
+    "votes_weed": 9,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "weed",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_9403.jpeg",
+    "rep_border_score": 12.219
+  },
+  {
+    "group_id": 121,
+    "size": 3,
+    "members": [
+      "agri_0_1260.jpeg",
+      "agri_0_3233.jpeg",
+      "agri_0_7588.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_1260.jpeg": "crop",
+      "agri_0_3233.jpeg": "crop",
+      "agri_0_7588.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_3233.jpeg",
+    "rep_border_score": 8.38
+  },
+  {
+    "group_id": 122,
+    "size": 3,
+    "members": [
+      "agri_0_1314.jpeg",
+      "agri_0_1351.jpeg",
+      "agri_0_5871.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_1314.jpeg": "crop",
+      "agri_0_1351.jpeg": "crop",
+      "agri_0_5871.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_5871.jpeg",
+    "rep_border_score": 5.461
+  },
+  {
+    "group_id": 123,
+    "size": 6,
+    "members": [
+      "agri_0_1320.jpeg",
+      "agri_0_4393.jpeg",
+      "agri_0_7901.jpeg",
+      "agri_0_8073.jpeg",
+      "agri_0_8654.jpeg",
+      "agri_0_9881.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_1320.jpeg": "weed",
+      "agri_0_4393.jpeg": "weed",
+      "agri_0_7901.jpeg": "weed",
+      "agri_0_8073.jpeg": "weed",
+      "agri_0_8654.jpeg": "weed",
+      "agri_0_9881.jpeg": "weed"
+    },
+    "votes_crop": 0,
+    "votes_weed": 6,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "weed",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_8073.jpeg",
+    "rep_border_score": 16.773
+  },
+  {
+    "group_id": 124,
+    "size": 9,
+    "members": [
+      "agri_0_1334.jpeg",
+      "agri_0_3231.jpeg",
+      "agri_0_4073.jpeg",
+      "agri_0_5248.jpeg",
+      "agri_0_5605.jpeg",
+      "agri_0_7201.jpeg",
+      "agri_0_7813.jpeg",
+      "agri_0_8642.jpeg",
+      "agri_0_8848.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_1334.jpeg": "weed",
+      "agri_0_3231.jpeg": "weed",
+      "agri_0_4073.jpeg": "weed",
+      "agri_0_5248.jpeg": "weed",
+      "agri_0_5605.jpeg": "weed",
+      "agri_0_7201.jpeg": "weed",
+      "agri_0_7813.jpeg": "weed",
+      "agri_0_8642.jpeg": "weed",
+      "agri_0_8848.jpeg": "weed"
+    },
+    "votes_crop": 0,
+    "votes_weed": 9,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "weed",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_8848.jpeg",
+    "rep_border_score": 9.977
+  },
+  {
+    "group_id": 125,
+    "size": 3,
+    "members": [
+      "agri_0_1342.jpeg",
+      "agri_0_2681.jpeg",
+      "agri_0_7119.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_1342.jpeg": "crop",
+      "agri_0_2681.jpeg": "crop",
+      "agri_0_7119.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_1342.jpeg",
+    "rep_border_score": 10.426
+  },
+  {
+    "group_id": 126,
+    "size": 9,
+    "members": [
+      "agri_0_1350.jpeg",
+      "agri_0_1966.jpeg",
+      "agri_0_2807.jpeg",
+      "agri_0_5182.jpeg",
+      "agri_0_6701.jpeg",
+      "agri_0_6724.jpeg",
+      "agri_0_8417.jpeg",
+      "agri_0_8620.jpeg",
+      "agri_0_9266.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_1350.jpeg": "weed",
+      "agri_0_1966.jpeg": "weed",
+      "agri_0_2807.jpeg": "weed",
+      "agri_0_5182.jpeg": "weed",
+      "agri_0_6701.jpeg": "weed",
+      "agri_0_6724.jpeg": "weed",
+      "agri_0_8417.jpeg": "weed",
+      "agri_0_8620.jpeg": "weed",
+      "agri_0_9266.jpeg": "weed"
+    },
+    "votes_crop": 0,
+    "votes_weed": 9,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "weed",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_9266.jpeg",
+    "rep_border_score": 15.663
+  },
+  {
+    "group_id": 127,
+    "size": 3,
+    "members": [
+      "agri_0_1361.jpeg",
+      "agri_0_4553.jpeg",
+      "agri_0_7091.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_1361.jpeg": "crop",
+      "agri_0_4553.jpeg": "crop",
+      "agri_0_7091.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_4553.jpeg",
+    "rep_border_score": 5.157
+  },
+  {
+    "group_id": 128,
+    "size": 8,
+    "members": [
+      "agri_0_1385.jpeg",
+      "agri_0_1508.jpeg",
+      "agri_0_4029.jpeg",
+      "agri_0_4575.jpeg",
+      "agri_0_5366.jpeg",
+      "agri_0_7039.jpeg",
+      "agri_0_7656.jpeg",
+      "agri_0_9963.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_1385.jpeg": "weed",
+      "agri_0_1508.jpeg": "weed",
+      "agri_0_4029.jpeg": "weed",
+      "agri_0_4575.jpeg": "weed",
+      "agri_0_5366.jpeg": "weed",
+      "agri_0_7039.jpeg": "weed",
+      "agri_0_7656.jpeg": "weed",
+      "agri_0_9963.jpeg": "weed"
+    },
+    "votes_crop": 0,
+    "votes_weed": 8,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "weed",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_5366.jpeg",
+    "rep_border_score": 11.885
+  },
+  {
+    "group_id": 129,
+    "size": 3,
+    "members": [
+      "agri_0_1494.jpeg",
+      "agri_0_8265.jpeg",
+      "agri_0_9891.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_1494.jpeg": "weed",
+      "agri_0_8265.jpeg": "crop",
+      "agri_0_9891.jpeg": "crop"
+    },
+    "votes_crop": 2,
+    "votes_weed": 1,
+    "corrections_applied": [
+      "agri_0_1494.jpeg->crop"
+    ],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "verified_correction",
+    "is_ambiguous": false,
+    "representative": "agri_0_9891.jpeg",
+    "rep_border_score": 5.006
+  },
+  {
+    "group_id": 130,
+    "size": 3,
+    "members": [
+      "agri_0_1499.jpeg",
+      "agri_0_2159.jpeg",
+      "agri_0_6572.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_1499.jpeg": "crop",
+      "agri_0_2159.jpeg": "crop",
+      "agri_0_6572.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_6572.jpeg",
+    "rep_border_score": 14.205
+  },
+  {
+    "group_id": 131,
+    "size": 3,
+    "members": [
+      "agri_0_1515.jpeg",
+      "agri_0_4909.jpeg",
+      "agri_0_5932.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_1515.jpeg": "crop",
+      "agri_0_4909.jpeg": "crop",
+      "agri_0_5932.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_4909.jpeg",
+    "rep_border_score": 5.404
+  },
+  {
+    "group_id": 132,
+    "size": 3,
+    "members": [
+      "agri_0_1530.jpeg",
+      "agri_0_1873.jpeg",
+      "agri_0_5426.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_1530.jpeg": "crop",
+      "agri_0_1873.jpeg": "crop",
+      "agri_0_5426.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_5426.jpeg",
+    "rep_border_score": 8.609
+  },
+  {
+    "group_id": 133,
+    "size": 3,
+    "members": [
+      "agri_0_1543.jpeg",
+      "agri_0_2121.jpeg",
+      "agri_0_6126.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_1543.jpeg": "crop",
+      "agri_0_2121.jpeg": "crop",
+      "agri_0_6126.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_6126.jpeg",
+    "rep_border_score": 5.179
+  },
+  {
+    "group_id": 134,
+    "size": 3,
+    "members": [
+      "agri_0_1564.jpeg",
+      "agri_0_1932.jpeg",
+      "agri_0_4323.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_1564.jpeg": "crop",
+      "agri_0_1932.jpeg": "crop",
+      "agri_0_4323.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_1564.jpeg",
+    "rep_border_score": 4.32
+  },
+  {
+    "group_id": 135,
+    "size": 8,
+    "members": [
+      "agri_0_1627.jpeg",
+      "agri_0_2393.jpeg",
+      "agri_0_2951.jpeg",
+      "agri_0_3259.jpeg",
+      "agri_0_4436.jpeg",
+      "agri_0_6013.jpeg",
+      "agri_0_8262.jpeg",
+      "agri_0_8866.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_1627.jpeg": "weed",
+      "agri_0_2393.jpeg": "weed",
+      "agri_0_2951.jpeg": "weed",
+      "agri_0_3259.jpeg": "weed",
+      "agri_0_4436.jpeg": "weed",
+      "agri_0_6013.jpeg": "weed",
+      "agri_0_8262.jpeg": "weed",
+      "agri_0_8866.jpeg": "weed"
+    },
+    "votes_crop": 0,
+    "votes_weed": 8,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "weed",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_6013.jpeg",
+    "rep_border_score": 13.616
+  },
+  {
+    "group_id": 136,
+    "size": 3,
+    "members": [
+      "agri_0_1630.jpeg",
+      "agri_0_4675.jpeg",
+      "agri_0_8803.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_1630.jpeg": "crop",
+      "agri_0_4675.jpeg": "crop",
+      "agri_0_8803.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_4675.jpeg",
+    "rep_border_score": 4.458
+  },
+  {
+    "group_id": 137,
+    "size": 3,
+    "members": [
+      "agri_0_1693.jpeg",
+      "agri_0_3093.jpeg",
+      "agri_0_7636.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_1693.jpeg": "crop",
+      "agri_0_3093.jpeg": "crop",
+      "agri_0_7636.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_1693.jpeg",
+    "rep_border_score": 15.963
+  },
+  {
+    "group_id": 138,
+    "size": 3,
+    "members": [
+      "agri_0_1722.jpeg",
+      "agri_0_5090.jpeg",
+      "agri_0_7072.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_1722.jpeg": "crop",
+      "agri_0_5090.jpeg": "crop",
+      "agri_0_7072.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_7072.jpeg",
+    "rep_border_score": 7.616
+  },
+  {
+    "group_id": 139,
+    "size": 8,
+    "members": [
+      "agri_0_1729.jpeg",
+      "agri_0_1779.jpeg",
+      "agri_0_2595.jpeg",
+      "agri_0_4391.jpeg",
+      "agri_0_4913.jpeg",
+      "agri_0_5568.jpeg",
+      "agri_0_5773.jpeg",
+      "agri_0_8546.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_1729.jpeg": "weed",
+      "agri_0_1779.jpeg": "weed",
+      "agri_0_2595.jpeg": "weed",
+      "agri_0_4391.jpeg": "weed",
+      "agri_0_4913.jpeg": "weed",
+      "agri_0_5568.jpeg": "weed",
+      "agri_0_5773.jpeg": "weed",
+      "agri_0_8546.jpeg": "weed"
+    },
+    "votes_crop": 0,
+    "votes_weed": 8,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "weed",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_1779.jpeg",
+    "rep_border_score": 13.079
+  },
+  {
+    "group_id": 140,
+    "size": 6,
+    "members": [
+      "agri_0_1750.jpeg",
+      "agri_0_1990.jpeg",
+      "agri_0_3152.jpeg",
+      "agri_0_8752.jpeg",
+      "agri_0_8794.jpeg",
+      "agri_0_9032.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_1750.jpeg": "crop",
+      "agri_0_1990.jpeg": "crop",
+      "agri_0_3152.jpeg": "crop",
+      "agri_0_8752.jpeg": "crop",
+      "agri_0_8794.jpeg": "crop",
+      "agri_0_9032.jpeg": "crop"
+    },
+    "votes_crop": 6,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_1990.jpeg",
+    "rep_border_score": 11.364
+  },
+  {
+    "group_id": 141,
+    "size": 3,
+    "members": [
+      "agri_0_1771.jpeg",
+      "agri_0_6447.jpeg",
+      "agri_0_7288.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_1771.jpeg": "crop",
+      "agri_0_6447.jpeg": "crop",
+      "agri_0_7288.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_1771.jpeg",
+    "rep_border_score": 7.452
+  },
+  {
+    "group_id": 142,
+    "size": 8,
+    "members": [
+      "agri_0_1788.jpeg",
+      "agri_0_5458.jpeg",
+      "agri_0_5935.jpeg",
+      "agri_0_6225.jpeg",
+      "agri_0_6469.jpeg",
+      "agri_0_8671.jpeg",
+      "agri_0_8747.jpeg",
+      "agri_0_9764.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_1788.jpeg": "weed",
+      "agri_0_5458.jpeg": "weed",
+      "agri_0_5935.jpeg": "weed",
+      "agri_0_6225.jpeg": "crop",
+      "agri_0_6469.jpeg": "weed",
+      "agri_0_8671.jpeg": "weed",
+      "agri_0_8747.jpeg": "weed",
+      "agri_0_9764.jpeg": "weed"
+    },
+    "votes_crop": 1,
+    "votes_weed": 7,
+    "corrections_applied": [
+      "agri_0_6225.jpeg->weed"
+    ],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "weed",
+    "decision_rule": "verified_correction",
+    "is_ambiguous": false,
+    "representative": "agri_0_5458.jpeg",
+    "rep_border_score": 9.06
+  },
+  {
+    "group_id": 143,
+    "size": 9,
+    "members": [
+      "agri_0_1806.jpeg",
+      "agri_0_2345.jpeg",
+      "agri_0_3797.jpeg",
+      "agri_0_4240.jpeg",
+      "agri_0_5632.jpeg",
+      "agri_0_5693.jpeg",
+      "agri_0_8842.jpeg",
+      "agri_0_9049.jpeg",
+      "agri_0_9586.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_1806.jpeg": "weed",
+      "agri_0_2345.jpeg": "weed",
+      "agri_0_3797.jpeg": "weed",
+      "agri_0_4240.jpeg": "weed",
+      "agri_0_5632.jpeg": "weed",
+      "agri_0_5693.jpeg": "weed",
+      "agri_0_8842.jpeg": "weed",
+      "agri_0_9049.jpeg": "weed",
+      "agri_0_9586.jpeg": "weed"
+    },
+    "votes_crop": 0,
+    "votes_weed": 9,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "weed",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_4240.jpeg",
+    "rep_border_score": 13.025
+  },
+  {
+    "group_id": 144,
+    "size": 3,
+    "members": [
+      "agri_0_1810.jpeg",
+      "agri_0_2915.jpeg",
+      "agri_0_9132.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_1810.jpeg": "crop",
+      "agri_0_2915.jpeg": "crop",
+      "agri_0_9132.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_1810.jpeg",
+    "rep_border_score": 7.48
+  },
+  {
+    "group_id": 145,
+    "size": 3,
+    "members": [
+      "agri_0_1814.jpeg",
+      "agri_0_1859.jpeg",
+      "agri_0_9871.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_1814.jpeg": "crop",
+      "agri_0_1859.jpeg": "crop",
+      "agri_0_9871.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_1814.jpeg",
+    "rep_border_score": 7.241
+  },
+  {
+    "group_id": 146,
+    "size": 8,
+    "members": [
+      "agri_0_1849.jpeg",
+      "agri_0_4312.jpeg",
+      "agri_0_4665.jpeg",
+      "agri_0_4845.jpeg",
+      "agri_0_6863.jpeg",
+      "agri_0_8322.jpeg",
+      "agri_0_8516.jpeg",
+      "agri_0_9458.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_1849.jpeg": "crop",
+      "agri_0_4312.jpeg": "weed",
+      "agri_0_4665.jpeg": "weed",
+      "agri_0_4845.jpeg": "weed",
+      "agri_0_6863.jpeg": "weed",
+      "agri_0_8322.jpeg": "weed",
+      "agri_0_8516.jpeg": "weed",
+      "agri_0_9458.jpeg": "weed"
+    },
+    "votes_crop": 1,
+    "votes_weed": 7,
+    "corrections_applied": [
+      "agri_0_1849.jpeg->weed"
+    ],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "weed",
+    "decision_rule": "verified_correction",
+    "is_ambiguous": false,
+    "representative": "agri_0_8322.jpeg",
+    "rep_border_score": 10.673
+  },
+  {
+    "group_id": 147,
+    "size": 7,
+    "members": [
+      "agri_0_1851.jpeg",
+      "agri_0_2547.jpeg",
+      "agri_0_2549.jpeg",
+      "agri_0_5747.jpeg",
+      "agri_0_7018.jpeg",
+      "agri_0_7405.jpeg",
+      "agri_0_8982.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_1851.jpeg": "weed",
+      "agri_0_2547.jpeg": "weed",
+      "agri_0_2549.jpeg": "weed",
+      "agri_0_5747.jpeg": "weed",
+      "agri_0_7018.jpeg": "weed",
+      "agri_0_7405.jpeg": "weed",
+      "agri_0_8982.jpeg": "weed"
+    },
+    "votes_crop": 0,
+    "votes_weed": 7,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "weed",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_7405.jpeg",
+    "rep_border_score": 15.148
+  },
+  {
+    "group_id": 148,
+    "size": 3,
+    "members": [
+      "agri_0_1852.jpeg",
+      "agri_0_4002.jpeg",
+      "agri_0_7468.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_1852.jpeg": "crop",
+      "agri_0_4002.jpeg": "crop",
+      "agri_0_7468.jpeg": "weed"
+    },
+    "votes_crop": 2,
+    "votes_weed": 1,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": true,
+    "final_label": "crop",
+    "decision_rule": "majority_vote",
+    "is_ambiguous": false,
+    "representative": "agri_0_1852.jpeg",
+    "rep_border_score": 19.266
+  },
+  {
+    "group_id": 149,
+    "size": 3,
+    "members": [
+      "agri_0_1862.jpeg",
+      "agri_0_7796.jpeg",
+      "agri_0_9367.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_1862.jpeg": "crop",
+      "agri_0_7796.jpeg": "crop",
+      "agri_0_9367.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_7796.jpeg",
+    "rep_border_score": 8.089
+  },
+  {
+    "group_id": 150,
+    "size": 3,
+    "members": [
+      "agri_0_1878.jpeg",
+      "agri_0_4033.jpeg",
+      "agri_0_5178.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_1878.jpeg": "crop",
+      "agri_0_4033.jpeg": "crop",
+      "agri_0_5178.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_1878.jpeg",
+    "rep_border_score": 4.734
+  },
+  {
+    "group_id": 151,
+    "size": 9,
+    "members": [
+      "agri_0_1885.jpeg",
+      "agri_0_2370.jpeg",
+      "agri_0_3077.jpeg",
+      "agri_0_7375.jpeg",
+      "agri_0_7756.jpeg",
+      "agri_0_7958.jpeg",
+      "agri_0_8821.jpeg",
+      "agri_0_9260.jpeg",
+      "agri_0_9445.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_1885.jpeg": "weed",
+      "agri_0_2370.jpeg": "weed",
+      "agri_0_3077.jpeg": "weed",
+      "agri_0_7375.jpeg": "weed",
+      "agri_0_7756.jpeg": "weed",
+      "agri_0_7958.jpeg": "weed",
+      "agri_0_8821.jpeg": "weed",
+      "agri_0_9260.jpeg": "weed",
+      "agri_0_9445.jpeg": "weed"
+    },
+    "votes_crop": 0,
+    "votes_weed": 9,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "weed",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_9260.jpeg",
+    "rep_border_score": 11.327
+  },
+  {
+    "group_id": 152,
+    "size": 3,
+    "members": [
+      "agri_0_1888.jpeg",
+      "agri_0_5435.jpeg",
+      "agri_0_8184.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_1888.jpeg": "crop",
+      "agri_0_5435.jpeg": "crop",
+      "agri_0_8184.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_8184.jpeg",
+    "rep_border_score": 5.891
+  },
+  {
+    "group_id": 153,
+    "size": 2,
+    "members": [
+      "agri_0_1909.jpeg",
+      "agri_0_3778.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_1909.jpeg": "crop",
+      "agri_0_3778.jpeg": "crop"
+    },
+    "votes_crop": 2,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_3778.jpeg",
+    "rep_border_score": 12.649
+  },
+  {
+    "group_id": 154,
+    "size": 3,
+    "members": [
+      "agri_0_1926.jpeg",
+      "agri_0_3074.jpeg",
+      "agri_0_4707.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_1926.jpeg": "crop",
+      "agri_0_3074.jpeg": "crop",
+      "agri_0_4707.jpeg": "weed"
+    },
+    "votes_crop": 2,
+    "votes_weed": 1,
+    "corrections_applied": [
+      "agri_0_4707.jpeg->crop"
+    ],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "verified_correction",
+    "is_ambiguous": false,
+    "representative": "agri_0_1926.jpeg",
+    "rep_border_score": 4.861
+  },
+  {
+    "group_id": 155,
+    "size": 3,
+    "members": [
+      "agri_0_1928.jpeg",
+      "agri_0_2271.jpeg",
+      "agri_0_8783.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_1928.jpeg": "crop",
+      "agri_0_2271.jpeg": "crop",
+      "agri_0_8783.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_8783.jpeg",
+    "rep_border_score": 5.838
+  },
+  {
+    "group_id": 156,
+    "size": 9,
+    "members": [
+      "agri_0_1929.jpeg",
+      "agri_0_2278.jpeg",
+      "agri_0_2639.jpeg",
+      "agri_0_3820.jpeg",
+      "agri_0_4216.jpeg",
+      "agri_0_5389.jpeg",
+      "agri_0_7491.jpeg",
+      "agri_0_7517.jpeg",
+      "agri_0_9701.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_1929.jpeg": "crop",
+      "agri_0_2278.jpeg": "crop",
+      "agri_0_2639.jpeg": "crop",
+      "agri_0_3820.jpeg": "weed",
+      "agri_0_4216.jpeg": "crop",
+      "agri_0_5389.jpeg": "crop",
+      "agri_0_7491.jpeg": "crop",
+      "agri_0_7517.jpeg": "crop",
+      "agri_0_9701.jpeg": "crop"
+    },
+    "votes_crop": 8,
+    "votes_weed": 1,
+    "corrections_applied": [
+      "agri_0_3820.jpeg->crop"
+    ],
+    "overrides_applied": [],
+    "has_mixed_txt": true,
+    "final_label": "crop",
+    "decision_rule": "verified_correction",
+    "is_ambiguous": false,
+    "representative": "agri_0_4216.jpeg",
+    "rep_border_score": 9.364
+  },
+  {
+    "group_id": 157,
+    "size": 3,
+    "members": [
+      "agri_0_1945.jpeg",
+      "agri_0_7153.jpeg",
+      "agri_0_7985.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_1945.jpeg": "crop",
+      "agri_0_7153.jpeg": "crop",
+      "agri_0_7985.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_7985.jpeg",
+    "rep_border_score": 6.256
+  },
+  {
+    "group_id": 158,
+    "size": 6,
+    "members": [
+      "agri_0_1959.jpeg",
+      "agri_0_3203.jpeg",
+      "agri_0_5808.jpeg",
+      "agri_0_6312.jpeg",
+      "agri_0_6917.jpeg",
+      "agri_0_7232.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_1959.jpeg": "crop",
+      "agri_0_3203.jpeg": "crop",
+      "agri_0_5808.jpeg": "crop",
+      "agri_0_6312.jpeg": "weed",
+      "agri_0_6917.jpeg": "crop",
+      "agri_0_7232.jpeg": "crop"
+    },
+    "votes_crop": 5,
+    "votes_weed": 1,
+    "corrections_applied": [
+      "agri_0_6312.jpeg->crop"
+    ],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "verified_correction",
+    "is_ambiguous": false,
+    "representative": "agri_0_5808.jpeg",
+    "rep_border_score": 11.561
+  },
+  {
+    "group_id": 159,
+    "size": 6,
+    "members": [
+      "agri_0_1960.jpeg",
+      "agri_0_3331.jpeg",
+      "agri_0_4167.jpeg",
+      "agri_0_8478.jpeg",
+      "agri_0_8811.jpeg",
+      "agri_0_9740.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_1960.jpeg": "crop",
+      "agri_0_3331.jpeg": "crop",
+      "agri_0_4167.jpeg": "crop",
+      "agri_0_8478.jpeg": "crop",
+      "agri_0_8811.jpeg": "crop",
+      "agri_0_9740.jpeg": "crop"
+    },
+    "votes_crop": 6,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_4167.jpeg",
+    "rep_border_score": 12.717
+  },
+  {
+    "group_id": 160,
+    "size": 7,
+    "members": [
+      "agri_0_1988.jpeg",
+      "agri_0_3473.jpeg",
+      "agri_0_4947.jpeg",
+      "agri_0_7868.jpeg",
+      "agri_0_7939.jpeg",
+      "agri_0_9085.jpeg",
+      "agri_0_9772.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_1988.jpeg": "weed",
+      "agri_0_3473.jpeg": "weed",
+      "agri_0_4947.jpeg": "weed",
+      "agri_0_7868.jpeg": "weed",
+      "agri_0_7939.jpeg": "weed",
+      "agri_0_9085.jpeg": "weed",
+      "agri_0_9772.jpeg": "weed"
+    },
+    "votes_crop": 0,
+    "votes_weed": 7,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "weed",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_7868.jpeg",
+    "rep_border_score": 13.0
+  },
+  {
+    "group_id": 161,
+    "size": 7,
+    "members": [
+      "agri_0_2082.jpeg",
+      "agri_0_4488.jpeg",
+      "agri_0_4862.jpeg",
+      "agri_0_5225.jpeg",
+      "agri_0_7844.jpeg",
+      "agri_0_8107.jpeg",
+      "agri_0_9327.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_2082.jpeg": "weed",
+      "agri_0_4488.jpeg": "weed",
+      "agri_0_4862.jpeg": "weed",
+      "agri_0_5225.jpeg": "weed",
+      "agri_0_7844.jpeg": "weed",
+      "agri_0_8107.jpeg": "weed",
+      "agri_0_9327.jpeg": "weed"
+    },
+    "votes_crop": 0,
+    "votes_weed": 7,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "weed",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_4862.jpeg",
+    "rep_border_score": 10.047
+  },
+  {
+    "group_id": 162,
+    "size": 2,
+    "members": [
+      "agri_0_2088.jpeg",
+      "agri_0_2714.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_2088.jpeg": "crop",
+      "agri_0_2714.jpeg": "crop"
+    },
+    "votes_crop": 2,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_2088.jpeg",
+    "rep_border_score": 4.242
+  },
+  {
+    "group_id": 163,
+    "size": 3,
+    "members": [
+      "agri_0_2161.jpeg",
+      "agri_0_3613.jpeg",
+      "agri_0_6880.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_2161.jpeg": "crop",
+      "agri_0_3613.jpeg": "crop",
+      "agri_0_6880.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_2161.jpeg",
+    "rep_border_score": 20.01
+  },
+  {
+    "group_id": 164,
+    "size": 3,
+    "members": [
+      "agri_0_2180.jpeg",
+      "agri_0_4218.jpeg",
+      "agri_0_7141.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_2180.jpeg": "crop",
+      "agri_0_4218.jpeg": "crop",
+      "agri_0_7141.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_7141.jpeg",
+    "rep_border_score": 12.388
+  },
+  {
+    "group_id": 165,
+    "size": 3,
+    "members": [
+      "agri_0_2221.jpeg",
+      "agri_0_4951.jpeg",
+      "agri_0_6668.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_2221.jpeg": "crop",
+      "agri_0_4951.jpeg": "crop",
+      "agri_0_6668.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_2221.jpeg",
+    "rep_border_score": 6.009
+  },
+  {
+    "group_id": 166,
+    "size": 3,
+    "members": [
+      "agri_0_2226.jpeg",
+      "agri_0_6339.jpeg",
+      "agri_0_6870.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_2226.jpeg": "crop",
+      "agri_0_6339.jpeg": "weed",
+      "agri_0_6870.jpeg": "crop"
+    },
+    "votes_crop": 2,
+    "votes_weed": 1,
+    "corrections_applied": [
+      "agri_0_6339.jpeg->crop"
+    ],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "verified_correction",
+    "is_ambiguous": false,
+    "representative": "agri_0_6870.jpeg",
+    "rep_border_score": 5.568
+  },
+  {
+    "group_id": 167,
+    "size": 3,
+    "members": [
+      "agri_0_2256.jpeg",
+      "agri_0_5880.jpeg",
+      "agri_0_7177.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_2256.jpeg": "crop",
+      "agri_0_5880.jpeg": "crop",
+      "agri_0_7177.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_5880.jpeg",
+    "rep_border_score": 7.505
+  },
+  {
+    "group_id": 168,
+    "size": 3,
+    "members": [
+      "agri_0_2322.jpeg",
+      "agri_0_3022.jpeg",
+      "agri_0_6042.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_2322.jpeg": "crop",
+      "agri_0_3022.jpeg": "crop",
+      "agri_0_6042.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_6042.jpeg",
+    "rep_border_score": 5.372
+  },
+  {
+    "group_id": 169,
+    "size": 3,
+    "members": [
+      "agri_0_2323.jpeg",
+      "agri_0_5521.jpeg",
+      "agri_0_9474.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_2323.jpeg": "crop",
+      "agri_0_5521.jpeg": "crop",
+      "agri_0_9474.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_9474.jpeg",
+    "rep_border_score": 3.95
+  },
+  {
+    "group_id": 170,
+    "size": 2,
+    "members": [
+      "agri_0_2332.jpeg",
+      "agri_0_9381.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_2332.jpeg": "crop",
+      "agri_0_9381.jpeg": "crop"
+    },
+    "votes_crop": 2,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_2332.jpeg",
+    "rep_border_score": 8.251
+  },
+  {
+    "group_id": 171,
+    "size": 3,
+    "members": [
+      "agri_0_2363.jpeg",
+      "agri_0_2873.jpeg",
+      "agri_0_7158.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_2363.jpeg": "crop",
+      "agri_0_2873.jpeg": "crop",
+      "agri_0_7158.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_7158.jpeg",
+    "rep_border_score": 5.326
+  },
+  {
+    "group_id": 172,
+    "size": 3,
+    "members": [
+      "agri_0_2405.jpeg",
+      "agri_0_2442.jpeg",
+      "agri_0_8121.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_2405.jpeg": "crop",
+      "agri_0_2442.jpeg": "crop",
+      "agri_0_8121.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_8121.jpeg",
+    "rep_border_score": 5.257
+  },
+  {
+    "group_id": 173,
+    "size": 3,
+    "members": [
+      "agri_0_2407.jpeg",
+      "agri_0_2567.jpeg",
+      "agri_0_9109.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_2407.jpeg": "crop",
+      "agri_0_2567.jpeg": "crop",
+      "agri_0_9109.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_9109.jpeg",
+    "rep_border_score": 3.403
+  },
+  {
+    "group_id": 174,
+    "size": 3,
+    "members": [
+      "agri_0_2441.jpeg",
+      "agri_0_5019.jpeg",
+      "agri_0_8815.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_2441.jpeg": "crop",
+      "agri_0_5019.jpeg": "crop",
+      "agri_0_8815.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_5019.jpeg",
+    "rep_border_score": 5.852
+  },
+  {
+    "group_id": 175,
+    "size": 3,
+    "members": [
+      "agri_0_2471.jpeg",
+      "agri_0_5644.jpeg",
+      "agri_0_8141.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_2471.jpeg": "crop",
+      "agri_0_5644.jpeg": "crop",
+      "agri_0_8141.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_2471.jpeg",
+    "rep_border_score": 4.456
+  },
+  {
+    "group_id": 176,
+    "size": 9,
+    "members": [
+      "agri_0_2495.jpeg",
+      "agri_0_5474.jpeg",
+      "agri_0_5688.jpeg",
+      "agri_0_8490.jpeg",
+      "agri_0_8926.jpeg",
+      "agri_0_9055.jpeg",
+      "agri_0_9439.jpeg",
+      "agri_0_9532.jpeg",
+      "agri_0_9861.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_2495.jpeg": "weed",
+      "agri_0_5474.jpeg": "weed",
+      "agri_0_5688.jpeg": "weed",
+      "agri_0_8490.jpeg": "crop",
+      "agri_0_8926.jpeg": "weed",
+      "agri_0_9055.jpeg": "weed",
+      "agri_0_9439.jpeg": "weed",
+      "agri_0_9532.jpeg": "weed",
+      "agri_0_9861.jpeg": "weed"
+    },
+    "votes_crop": 1,
+    "votes_weed": 8,
+    "corrections_applied": [
+      "agri_0_8490.jpeg->weed"
+    ],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "weed",
+    "decision_rule": "verified_correction",
+    "is_ambiguous": false,
+    "representative": "agri_0_5688.jpeg",
+    "rep_border_score": 8.637
+  },
+  {
+    "group_id": 177,
+    "size": 3,
+    "members": [
+      "agri_0_2521.jpeg",
+      "agri_0_3039.jpeg",
+      "agri_0_5118.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_2521.jpeg": "crop",
+      "agri_0_3039.jpeg": "crop",
+      "agri_0_5118.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_5118.jpeg",
+    "rep_border_score": 6.464
+  },
+  {
+    "group_id": 178,
+    "size": 6,
+    "members": [
+      "agri_0_2533.jpeg",
+      "agri_0_3439.jpeg",
+      "agri_0_4301.jpeg",
+      "agri_0_4383.jpeg",
+      "agri_0_8044.jpeg",
+      "agri_0_8935.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_2533.jpeg": "crop",
+      "agri_0_3439.jpeg": "crop",
+      "agri_0_4301.jpeg": "crop",
+      "agri_0_4383.jpeg": "crop",
+      "agri_0_8044.jpeg": "crop",
+      "agri_0_8935.jpeg": "crop"
+    },
+    "votes_crop": 6,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_3439.jpeg",
+    "rep_border_score": 17.294
+  },
+  {
+    "group_id": 179,
+    "size": 3,
+    "members": [
+      "agri_0_2550.jpeg",
+      "agri_0_5350.jpeg",
+      "agri_0_8565.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_2550.jpeg": "crop",
+      "agri_0_5350.jpeg": "crop",
+      "agri_0_8565.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_5350.jpeg",
+    "rep_border_score": 10.352
+  },
+  {
+    "group_id": 180,
+    "size": 3,
+    "members": [
+      "agri_0_2582.jpeg",
+      "agri_0_4394.jpeg",
+      "agri_0_6879.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_2582.jpeg": "crop",
+      "agri_0_4394.jpeg": "crop",
+      "agri_0_6879.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_2582.jpeg",
+    "rep_border_score": 4.58
+  },
+  {
+    "group_id": 181,
+    "size": 3,
+    "members": [
+      "agri_0_2633.jpeg",
+      "agri_0_3964.jpeg",
+      "agri_0_5087.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_2633.jpeg": "crop",
+      "agri_0_3964.jpeg": "crop",
+      "agri_0_5087.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_3964.jpeg",
+    "rep_border_score": 15.908
+  },
+  {
+    "group_id": 182,
+    "size": 3,
+    "members": [
+      "agri_0_2644.jpeg",
+      "agri_0_5121.jpeg",
+      "agri_0_6605.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_2644.jpeg": "crop",
+      "agri_0_5121.jpeg": "crop",
+      "agri_0_6605.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_2644.jpeg",
+    "rep_border_score": 9.206
+  },
+  {
+    "group_id": 183,
+    "size": 6,
+    "members": [
+      "agri_0_2654.jpeg",
+      "agri_0_4892.jpeg",
+      "agri_0_5260.jpeg",
+      "agri_0_7470.jpeg",
+      "agri_0_9299.jpeg",
+      "agri_0_9617.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_2654.jpeg": "crop",
+      "agri_0_4892.jpeg": "crop",
+      "agri_0_5260.jpeg": "crop",
+      "agri_0_7470.jpeg": "crop",
+      "agri_0_9299.jpeg": "crop",
+      "agri_0_9617.jpeg": "crop"
+    },
+    "votes_crop": 6,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_4892.jpeg",
+    "rep_border_score": 8.456
+  },
+  {
+    "group_id": 184,
+    "size": 3,
+    "members": [
+      "agri_0_2675.jpeg",
+      "agri_0_9770.jpeg",
+      "agri_0_9804.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_2675.jpeg": "crop",
+      "agri_0_9770.jpeg": "crop",
+      "agri_0_9804.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_2675.jpeg",
+    "rep_border_score": 5.432
+  },
+  {
+    "group_id": 185,
+    "size": 3,
+    "members": [
+      "agri_0_2686.jpeg",
+      "agri_0_8085.jpeg",
+      "agri_0_9502.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_2686.jpeg": "crop",
+      "agri_0_8085.jpeg": "crop",
+      "agri_0_9502.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_9502.jpeg",
+    "rep_border_score": 10.185
+  },
+  {
+    "group_id": 186,
+    "size": 3,
+    "members": [
+      "agri_0_2692.jpeg",
+      "agri_0_3657.jpeg",
+      "agri_0_4365.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_2692.jpeg": "crop",
+      "agri_0_3657.jpeg": "crop",
+      "agri_0_4365.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_4365.jpeg",
+    "rep_border_score": 7.348
+  },
+  {
+    "group_id": 187,
+    "size": 8,
+    "members": [
+      "agri_0_2697.jpeg",
+      "agri_0_3136.jpeg",
+      "agri_0_3592.jpeg",
+      "agri_0_3985.jpeg",
+      "agri_0_5077.jpeg",
+      "agri_0_5593.jpeg",
+      "agri_0_9043.jpeg",
+      "agri_0_9183.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_2697.jpeg": "weed",
+      "agri_0_3136.jpeg": "weed",
+      "agri_0_3592.jpeg": "weed",
+      "agri_0_3985.jpeg": "weed",
+      "agri_0_5077.jpeg": "weed",
+      "agri_0_5593.jpeg": "weed",
+      "agri_0_9043.jpeg": "weed",
+      "agri_0_9183.jpeg": "weed"
+    },
+    "votes_crop": 0,
+    "votes_weed": 8,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "weed",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_5077.jpeg",
+    "rep_border_score": 8.912
+  },
+  {
+    "group_id": 188,
+    "size": 8,
+    "members": [
+      "agri_0_2772.jpeg",
+      "agri_0_3412.jpeg",
+      "agri_0_3534.jpeg",
+      "agri_0_4015.jpeg",
+      "agri_0_5723.jpeg",
+      "agri_0_6094.jpeg",
+      "agri_0_6308.jpeg",
+      "agri_0_7877.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_2772.jpeg": "weed",
+      "agri_0_3412.jpeg": "weed",
+      "agri_0_3534.jpeg": "weed",
+      "agri_0_4015.jpeg": "weed",
+      "agri_0_5723.jpeg": "weed",
+      "agri_0_6094.jpeg": "weed",
+      "agri_0_6308.jpeg": "weed",
+      "agri_0_7877.jpeg": "weed"
+    },
+    "votes_crop": 0,
+    "votes_weed": 8,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "weed",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_6094.jpeg",
+    "rep_border_score": 5.439
+  },
+  {
+    "group_id": 189,
+    "size": 3,
+    "members": [
+      "agri_0_2774.jpeg",
+      "agri_0_2835.jpeg",
+      "agri_0_6196.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_2774.jpeg": "crop",
+      "agri_0_2835.jpeg": "crop",
+      "agri_0_6196.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_6196.jpeg",
+    "rep_border_score": 18.346
+  },
+  {
+    "group_id": 190,
+    "size": 3,
+    "members": [
+      "agri_0_2792.jpeg",
+      "agri_0_5053.jpeg",
+      "agri_0_5401.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_2792.jpeg": "crop",
+      "agri_0_5053.jpeg": "crop",
+      "agri_0_5401.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_5401.jpeg",
+    "rep_border_score": 17.889
+  },
+  {
+    "group_id": 191,
+    "size": 3,
+    "members": [
+      "agri_0_2808.jpeg",
+      "agri_0_3741.jpeg",
+      "agri_0_7495.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_2808.jpeg": "crop",
+      "agri_0_3741.jpeg": "crop",
+      "agri_0_7495.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_2808.jpeg",
+    "rep_border_score": 5.713
+  },
+  {
+    "group_id": 192,
+    "size": 9,
+    "members": [
+      "agri_0_2825.jpeg",
+      "agri_0_3289.jpeg",
+      "agri_0_3374.jpeg",
+      "agri_0_3796.jpeg",
+      "agri_0_3860.jpeg",
+      "agri_0_6540.jpeg",
+      "agri_0_7534.jpeg",
+      "agri_0_7842.jpeg",
+      "agri_0_9971.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_2825.jpeg": "weed",
+      "agri_0_3289.jpeg": "weed",
+      "agri_0_3374.jpeg": "weed",
+      "agri_0_3796.jpeg": "weed",
+      "agri_0_3860.jpeg": "weed",
+      "agri_0_6540.jpeg": "weed",
+      "agri_0_7534.jpeg": "weed",
+      "agri_0_7842.jpeg": "weed",
+      "agri_0_9971.jpeg": "weed"
+    },
+    "votes_crop": 0,
+    "votes_weed": 9,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "weed",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_3796.jpeg",
+    "rep_border_score": 12.562
+  },
+  {
+    "group_id": 193,
+    "size": 3,
+    "members": [
+      "agri_0_2854.jpeg",
+      "agri_0_5928.jpeg",
+      "agri_0_9660.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_2854.jpeg": "crop",
+      "agri_0_5928.jpeg": "crop",
+      "agri_0_9660.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_9660.jpeg",
+    "rep_border_score": 5.81
+  },
+  {
+    "group_id": 194,
+    "size": 2,
+    "members": [
+      "agri_0_2894.jpeg",
+      "agri_0_7284.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_2894.jpeg": "crop",
+      "agri_0_7284.jpeg": "crop"
+    },
+    "votes_crop": 2,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_2894.jpeg",
+    "rep_border_score": 5.543
+  },
+  {
+    "group_id": 195,
+    "size": 3,
+    "members": [
+      "agri_0_2906.jpeg",
+      "agri_0_4226.jpeg",
+      "agri_0_6537.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_2906.jpeg": "crop",
+      "agri_0_4226.jpeg": "crop",
+      "agri_0_6537.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_6537.jpeg",
+    "rep_border_score": 8.387
+  },
+  {
+    "group_id": 196,
+    "size": 3,
+    "members": [
+      "agri_0_2964.jpeg",
+      "agri_0_6697.jpeg",
+      "agri_0_7943.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_2964.jpeg": "crop",
+      "agri_0_6697.jpeg": "crop",
+      "agri_0_7943.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_7943.jpeg",
+    "rep_border_score": 6.574
+  },
+  {
+    "group_id": 197,
+    "size": 3,
+    "members": [
+      "agri_0_2971.jpeg",
+      "agri_0_3720.jpeg",
+      "agri_0_5786.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_2971.jpeg": "crop",
+      "agri_0_3720.jpeg": "crop",
+      "agri_0_5786.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_3720.jpeg",
+    "rep_border_score": 13.761
+  },
+  {
+    "group_id": 198,
+    "size": 3,
+    "members": [
+      "agri_0_2997.jpeg",
+      "agri_0_4687.jpeg",
+      "agri_0_9523.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_2997.jpeg": "crop",
+      "agri_0_4687.jpeg": "weed",
+      "agri_0_9523.jpeg": "crop"
+    },
+    "votes_crop": 2,
+    "votes_weed": 1,
+    "corrections_applied": [
+      "agri_0_4687.jpeg->crop"
+    ],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "verified_correction",
+    "is_ambiguous": false,
+    "representative": "agri_0_9523.jpeg",
+    "rep_border_score": 5.301
+  },
+  {
+    "group_id": 199,
+    "size": 3,
+    "members": [
+      "agri_0_3008.jpeg",
+      "agri_0_7925.jpeg",
+      "agri_0_8104.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_3008.jpeg": "crop",
+      "agri_0_7925.jpeg": "crop",
+      "agri_0_8104.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_8104.jpeg",
+    "rep_border_score": 7.368
+  },
+  {
+    "group_id": 200,
+    "size": 9,
+    "members": [
+      "agri_0_3014.jpeg",
+      "agri_0_5282.jpeg",
+      "agri_0_5587.jpeg",
+      "agri_0_5706.jpeg",
+      "agri_0_6860.jpeg",
+      "agri_0_8168.jpeg",
+      "agri_0_8496.jpeg",
+      "agri_0_8698.jpeg",
+      "agri_0_9526.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_3014.jpeg": "weed",
+      "agri_0_5282.jpeg": "weed",
+      "agri_0_5587.jpeg": "weed",
+      "agri_0_5706.jpeg": "weed",
+      "agri_0_6860.jpeg": "weed",
+      "agri_0_8168.jpeg": "weed",
+      "agri_0_8496.jpeg": "weed",
+      "agri_0_8698.jpeg": "weed",
+      "agri_0_9526.jpeg": "weed"
+    },
+    "votes_crop": 0,
+    "votes_weed": 9,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "weed",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_8168.jpeg",
+    "rep_border_score": 13.114
+  },
+  {
+    "group_id": 201,
+    "size": 3,
+    "members": [
+      "agri_0_3061.jpeg",
+      "agri_0_5210.jpeg",
+      "agri_0_6848.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_3061.jpeg": "crop",
+      "agri_0_5210.jpeg": "crop",
+      "agri_0_6848.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_6848.jpeg",
+    "rep_border_score": 14.146
+  },
+  {
+    "group_id": 202,
+    "size": 3,
+    "members": [
+      "agri_0_3075.jpeg",
+      "agri_0_5088.jpeg",
+      "agri_0_5896.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_3075.jpeg": "crop",
+      "agri_0_5088.jpeg": "crop",
+      "agri_0_5896.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_3075.jpeg",
+    "rep_border_score": 4.376
+  },
+  {
+    "group_id": 203,
+    "size": 3,
+    "members": [
+      "agri_0_3088.jpeg",
+      "agri_0_8704.jpeg",
+      "agri_0_8914.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_3088.jpeg": "crop",
+      "agri_0_8704.jpeg": "crop",
+      "agri_0_8914.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_8914.jpeg",
+    "rep_border_score": 4.042
+  },
+  {
+    "group_id": 204,
+    "size": 3,
+    "members": [
+      "agri_0_3160.jpeg",
+      "agri_0_5361.jpeg",
+      "agri_0_9451.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_3160.jpeg": "crop",
+      "agri_0_5361.jpeg": "crop",
+      "agri_0_9451.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_9451.jpeg",
+    "rep_border_score": 16.027
+  },
+  {
+    "group_id": 205,
+    "size": 3,
+    "members": [
+      "agri_0_3226.jpeg",
+      "agri_0_5718.jpeg",
+      "agri_0_6417.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_3226.jpeg": "crop",
+      "agri_0_5718.jpeg": "crop",
+      "agri_0_6417.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_6417.jpeg",
+    "rep_border_score": 16.305
+  },
+  {
+    "group_id": 206,
+    "size": 3,
+    "members": [
+      "agri_0_3290.jpeg",
+      "agri_0_3748.jpeg",
+      "agri_0_7123.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_3290.jpeg": "crop",
+      "agri_0_3748.jpeg": "crop",
+      "agri_0_7123.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_3290.jpeg",
+    "rep_border_score": 5.709
+  },
+  {
+    "group_id": 207,
+    "size": 3,
+    "members": [
+      "agri_0_3403.jpeg",
+      "agri_0_4016.jpeg",
+      "agri_0_5858.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_3403.jpeg": "crop",
+      "agri_0_4016.jpeg": "weed",
+      "agri_0_5858.jpeg": "crop"
+    },
+    "votes_crop": 2,
+    "votes_weed": 1,
+    "corrections_applied": [
+      "agri_0_4016.jpeg->crop"
+    ],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "verified_correction",
+    "is_ambiguous": false,
+    "representative": "agri_0_5858.jpeg",
+    "rep_border_score": 5.099
+  },
+  {
+    "group_id": 208,
+    "size": 3,
+    "members": [
+      "agri_0_3414.jpeg",
+      "agri_0_3971.jpeg",
+      "agri_0_9492.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_3414.jpeg": "crop",
+      "agri_0_3971.jpeg": "crop",
+      "agri_0_9492.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_3971.jpeg",
+    "rep_border_score": 6.17
+  },
+  {
+    "group_id": 209,
+    "size": 8,
+    "members": [
+      "agri_0_3423.jpeg",
+      "agri_0_4068.jpeg",
+      "agri_0_5365.jpeg",
+      "agri_0_5529.jpeg",
+      "agri_0_5591.jpeg",
+      "agri_0_5737.jpeg",
+      "agri_0_6279.jpeg",
+      "agri_0_7092.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_3423.jpeg": "weed",
+      "agri_0_4068.jpeg": "weed",
+      "agri_0_5365.jpeg": "weed",
+      "agri_0_5529.jpeg": "crop",
+      "agri_0_5591.jpeg": "weed",
+      "agri_0_5737.jpeg": "weed",
+      "agri_0_6279.jpeg": "weed",
+      "agri_0_7092.jpeg": "weed"
+    },
+    "votes_crop": 1,
+    "votes_weed": 7,
+    "corrections_applied": [
+      "agri_0_5529.jpeg->weed"
+    ],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "weed",
+    "decision_rule": "verified_correction",
+    "is_ambiguous": false,
+    "representative": "agri_0_5365.jpeg",
+    "rep_border_score": 10.219
+  },
+  {
+    "group_id": 210,
+    "size": 3,
+    "members": [
+      "agri_0_3480.jpeg",
+      "agri_0_4771.jpeg",
+      "agri_0_5136.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_3480.jpeg": "crop",
+      "agri_0_4771.jpeg": "crop",
+      "agri_0_5136.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_3480.jpeg",
+    "rep_border_score": 4.938
+  },
+  {
+    "group_id": 211,
+    "size": 3,
+    "members": [
+      "agri_0_3500.jpeg",
+      "agri_0_3944.jpeg",
+      "agri_0_8556.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_3500.jpeg": "crop",
+      "agri_0_3944.jpeg": "crop",
+      "agri_0_8556.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_8556.jpeg",
+    "rep_border_score": 6.377
+  },
+  {
+    "group_id": 212,
+    "size": 3,
+    "members": [
+      "agri_0_3530.jpeg",
+      "agri_0_3993.jpeg",
+      "agri_0_5939.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_3530.jpeg": "crop",
+      "agri_0_3993.jpeg": "crop",
+      "agri_0_5939.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_5939.jpeg",
+    "rep_border_score": 7.781
+  },
+  {
+    "group_id": 213,
+    "size": 3,
+    "members": [
+      "agri_0_3569.jpeg",
+      "agri_0_5512.jpeg",
+      "agri_0_5818.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_3569.jpeg": "crop",
+      "agri_0_5512.jpeg": "crop",
+      "agri_0_5818.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_3569.jpeg",
+    "rep_border_score": 6.593
+  },
+  {
+    "group_id": 214,
+    "size": 3,
+    "members": [
+      "agri_0_3604.jpeg",
+      "agri_0_4516.jpeg",
+      "agri_0_4540.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_3604.jpeg": "crop",
+      "agri_0_4516.jpeg": "crop",
+      "agri_0_4540.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_4540.jpeg",
+    "rep_border_score": 11.753
+  },
+  {
+    "group_id": 215,
+    "size": 3,
+    "members": [
+      "agri_0_3669.jpeg",
+      "agri_0_3995.jpeg",
+      "agri_0_8422.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_3669.jpeg": "weed",
+      "agri_0_3995.jpeg": "crop",
+      "agri_0_8422.jpeg": "crop"
+    },
+    "votes_crop": 2,
+    "votes_weed": 1,
+    "corrections_applied": [
+      "agri_0_3669.jpeg->crop"
+    ],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "verified_correction",
+    "is_ambiguous": false,
+    "representative": "agri_0_3995.jpeg",
+    "rep_border_score": 8.669
+  },
+  {
+    "group_id": 216,
+    "size": 3,
+    "members": [
+      "agri_0_3706.jpeg",
+      "agri_0_4530.jpeg",
+      "agri_0_4910.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_3706.jpeg": "crop",
+      "agri_0_4530.jpeg": "crop",
+      "agri_0_4910.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_3706.jpeg",
+    "rep_border_score": 3.147
+  },
+  {
+    "group_id": 217,
+    "size": 3,
+    "members": [
+      "agri_0_3736.jpeg",
+      "agri_0_7514.jpeg",
+      "agri_0_9226.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_3736.jpeg": "crop",
+      "agri_0_7514.jpeg": "crop",
+      "agri_0_9226.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_9226.jpeg",
+    "rep_border_score": 4.823
+  },
+  {
+    "group_id": 218,
+    "size": 9,
+    "members": [
+      "agri_0_3744.jpeg",
+      "agri_0_4620.jpeg",
+      "agri_0_5953.jpeg",
+      "agri_0_6474.jpeg",
+      "agri_0_6851.jpeg",
+      "agri_0_6891.jpeg",
+      "agri_0_7105.jpeg",
+      "agri_0_8595.jpeg",
+      "agri_0_8960.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_3744.jpeg": "weed",
+      "agri_0_4620.jpeg": "weed",
+      "agri_0_5953.jpeg": "weed",
+      "agri_0_6474.jpeg": "weed",
+      "agri_0_6851.jpeg": "weed",
+      "agri_0_6891.jpeg": "weed",
+      "agri_0_7105.jpeg": "weed",
+      "agri_0_8595.jpeg": "weed",
+      "agri_0_8960.jpeg": "weed"
+    },
+    "votes_crop": 0,
+    "votes_weed": 9,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "weed",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_3744.jpeg",
+    "rep_border_score": 10.644
+  },
+  {
+    "group_id": 219,
+    "size": 3,
+    "members": [
+      "agri_0_3746.jpeg",
+      "agri_0_7623.jpeg",
+      "agri_0_8421.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_3746.jpeg": "crop",
+      "agri_0_7623.jpeg": "crop",
+      "agri_0_8421.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_7623.jpeg",
+    "rep_border_score": 6.088
+  },
+  {
+    "group_id": 220,
+    "size": 6,
+    "members": [
+      "agri_0_3752.jpeg",
+      "agri_0_4184.jpeg",
+      "agri_0_5169.jpeg",
+      "agri_0_9279.jpeg",
+      "agri_0_9873.jpeg",
+      "agri_0_9916.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_3752.jpeg": "weed",
+      "agri_0_4184.jpeg": "weed",
+      "agri_0_5169.jpeg": "weed",
+      "agri_0_9279.jpeg": "weed",
+      "agri_0_9873.jpeg": "weed",
+      "agri_0_9916.jpeg": "weed"
+    },
+    "votes_crop": 0,
+    "votes_weed": 6,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "weed",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_5169.jpeg",
+    "rep_border_score": 10.99
+  },
+  {
+    "group_id": 221,
+    "size": 3,
+    "members": [
+      "agri_0_3862.jpeg",
+      "agri_0_4123.jpeg",
+      "agri_0_9488.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_3862.jpeg": "crop",
+      "agri_0_4123.jpeg": "crop",
+      "agri_0_9488.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_4123.jpeg",
+    "rep_border_score": 4.826
+  },
+  {
+    "group_id": 222,
+    "size": 3,
+    "members": [
+      "agri_0_3925.jpeg",
+      "agri_0_6440.jpeg",
+      "agri_0_8029.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_3925.jpeg": "crop",
+      "agri_0_6440.jpeg": "crop",
+      "agri_0_8029.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_6440.jpeg",
+    "rep_border_score": 5.33
+  },
+  {
+    "group_id": 223,
+    "size": 3,
+    "members": [
+      "agri_0_3943.jpeg",
+      "agri_0_5947.jpeg",
+      "agri_0_9404.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_3943.jpeg": "crop",
+      "agri_0_5947.jpeg": "crop",
+      "agri_0_9404.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_5947.jpeg",
+    "rep_border_score": 13.043
+  },
+  {
+    "group_id": 224,
+    "size": 3,
+    "members": [
+      "agri_0_3966.jpeg",
+      "agri_0_6852.jpeg",
+      "agri_0_8489.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_3966.jpeg": "crop",
+      "agri_0_6852.jpeg": "crop",
+      "agri_0_8489.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_8489.jpeg",
+    "rep_border_score": 6.063
+  },
+  {
+    "group_id": 225,
+    "size": 6,
+    "members": [
+      "agri_0_4009.jpeg",
+      "agri_0_4560.jpeg",
+      "agri_0_4972.jpeg",
+      "agri_0_4984.jpeg",
+      "agri_0_6189.jpeg",
+      "agri_0_9088.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_4009.jpeg": "weed",
+      "agri_0_4560.jpeg": "weed",
+      "agri_0_4972.jpeg": "weed",
+      "agri_0_4984.jpeg": "weed",
+      "agri_0_6189.jpeg": "weed",
+      "agri_0_9088.jpeg": "weed"
+    },
+    "votes_crop": 0,
+    "votes_weed": 6,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "weed",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_4009.jpeg",
+    "rep_border_score": 17.152
+  },
+  {
+    "group_id": 226,
+    "size": 2,
+    "members": [
+      "agri_0_4017.jpeg",
+      "agri_0_5134.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_4017.jpeg": "crop",
+      "agri_0_5134.jpeg": "crop"
+    },
+    "votes_crop": 2,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_5134.jpeg",
+    "rep_border_score": 12.199
+  },
+  {
+    "group_id": 227,
+    "size": 2,
+    "members": [
+      "agri_0_4034.jpeg",
+      "agri_0_5823.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_4034.jpeg": "crop",
+      "agri_0_5823.jpeg": "crop"
+    },
+    "votes_crop": 2,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_4034.jpeg",
+    "rep_border_score": 4.256
+  },
+  {
+    "group_id": 228,
+    "size": 9,
+    "members": [
+      "agri_0_4064.jpeg",
+      "agri_0_4419.jpeg",
+      "agri_0_6112.jpeg",
+      "agri_0_6703.jpeg",
+      "agri_0_6778.jpeg",
+      "agri_0_6783.jpeg",
+      "agri_0_7106.jpeg",
+      "agri_0_8163.jpeg",
+      "agri_0_9010.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_4064.jpeg": "weed",
+      "agri_0_4419.jpeg": "weed",
+      "agri_0_6112.jpeg": "weed",
+      "agri_0_6703.jpeg": "weed",
+      "agri_0_6778.jpeg": "weed",
+      "agri_0_6783.jpeg": "weed",
+      "agri_0_7106.jpeg": "weed",
+      "agri_0_8163.jpeg": "weed",
+      "agri_0_9010.jpeg": "weed"
+    },
+    "votes_crop": 0,
+    "votes_weed": 9,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "weed",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_6783.jpeg",
+    "rep_border_score": 6.598
+  },
+  {
+    "group_id": 229,
+    "size": 8,
+    "members": [
+      "agri_0_4107.jpeg",
+      "agri_0_5523.jpeg",
+      "agri_0_6222.jpeg",
+      "agri_0_6355.jpeg",
+      "agri_0_6820.jpeg",
+      "agri_0_8165.jpeg",
+      "agri_0_8746.jpeg",
+      "agri_0_9240.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_4107.jpeg": "weed",
+      "agri_0_5523.jpeg": "weed",
+      "agri_0_6222.jpeg": "weed",
+      "agri_0_6355.jpeg": "weed",
+      "agri_0_6820.jpeg": "weed",
+      "agri_0_8165.jpeg": "weed",
+      "agri_0_8746.jpeg": "weed",
+      "agri_0_9240.jpeg": "weed"
+    },
+    "votes_crop": 0,
+    "votes_weed": 8,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "weed",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_9240.jpeg",
+    "rep_border_score": 13.918
+  },
+  {
+    "group_id": 230,
+    "size": 3,
+    "members": [
+      "agri_0_4112.jpeg",
+      "agri_0_7266.jpeg",
+      "agri_0_7681.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_4112.jpeg": "crop",
+      "agri_0_7266.jpeg": "crop",
+      "agri_0_7681.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_4112.jpeg",
+    "rep_border_score": 14.679
+  },
+  {
+    "group_id": 231,
+    "size": 3,
+    "members": [
+      "agri_0_4113.jpeg",
+      "agri_0_7388.jpeg",
+      "agri_0_8463.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_4113.jpeg": "crop",
+      "agri_0_7388.jpeg": "crop",
+      "agri_0_8463.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_8463.jpeg",
+    "rep_border_score": 14.899
+  },
+  {
+    "group_id": 232,
+    "size": 3,
+    "members": [
+      "agri_0_4116.jpeg",
+      "agri_0_5834.jpeg",
+      "agri_0_8058.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_4116.jpeg": "crop",
+      "agri_0_5834.jpeg": "crop",
+      "agri_0_8058.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_8058.jpeg",
+    "rep_border_score": 4.466
+  },
+  {
+    "group_id": 233,
+    "size": 3,
+    "members": [
+      "agri_0_4209.jpeg",
+      "agri_0_5821.jpeg",
+      "agri_0_6039.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_4209.jpeg": "crop",
+      "agri_0_5821.jpeg": "crop",
+      "agri_0_6039.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_5821.jpeg",
+    "rep_border_score": 6.575
+  },
+  {
+    "group_id": 234,
+    "size": 3,
+    "members": [
+      "agri_0_4276.jpeg",
+      "agri_0_5100.jpeg",
+      "agri_0_9698.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_4276.jpeg": "crop",
+      "agri_0_5100.jpeg": "crop",
+      "agri_0_9698.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_5100.jpeg",
+    "rep_border_score": 13.723
+  },
+  {
+    "group_id": 235,
+    "size": 5,
+    "members": [
+      "agri_0_4337.jpeg",
+      "agri_0_4785.jpeg",
+      "agri_0_6160.jpeg",
+      "agri_0_7675.jpeg",
+      "agri_0_8995.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_4337.jpeg": "weed",
+      "agri_0_4785.jpeg": "weed",
+      "agri_0_6160.jpeg": "weed",
+      "agri_0_7675.jpeg": "weed",
+      "agri_0_8995.jpeg": "weed"
+    },
+    "votes_crop": 0,
+    "votes_weed": 5,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "weed",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_7675.jpeg",
+    "rep_border_score": 16.681
+  },
+  {
+    "group_id": 236,
+    "size": 3,
+    "members": [
+      "agri_0_4355.jpeg",
+      "agri_0_4936.jpeg",
+      "agri_0_9145.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_4355.jpeg": "crop",
+      "agri_0_4936.jpeg": "crop",
+      "agri_0_9145.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_9145.jpeg",
+    "rep_border_score": 12.355
+  },
+  {
+    "group_id": 237,
+    "size": 2,
+    "members": [
+      "agri_0_4356.jpeg",
+      "agri_0_6157.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_4356.jpeg": "crop",
+      "agri_0_6157.jpeg": "weed"
+    },
+    "votes_crop": 1,
+    "votes_weed": 1,
+    "corrections_applied": [
+      "agri_0_6157.jpeg->crop"
+    ],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "verified_correction",
+    "is_ambiguous": false,
+    "representative": "agri_0_4356.jpeg",
+    "rep_border_score": 6.499
+  },
+  {
+    "group_id": 238,
+    "size": 3,
+    "members": [
+      "agri_0_4416.jpeg",
+      "agri_0_5128.jpeg",
+      "agri_0_9198.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_4416.jpeg": "crop",
+      "agri_0_5128.jpeg": "crop",
+      "agri_0_9198.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_5128.jpeg",
+    "rep_border_score": 3.003
+  },
+  {
+    "group_id": 239,
+    "size": 3,
+    "members": [
+      "agri_0_4463.jpeg",
+      "agri_0_9424.jpeg",
+      "agri_0_9618.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_4463.jpeg": "crop",
+      "agri_0_9424.jpeg": "crop",
+      "agri_0_9618.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_9424.jpeg",
+    "rep_border_score": 9.953
+  },
+  {
+    "group_id": 240,
+    "size": 3,
+    "members": [
+      "agri_0_4499.jpeg",
+      "agri_0_4508.jpeg",
+      "agri_0_8872.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_4499.jpeg": "crop",
+      "agri_0_4508.jpeg": "crop",
+      "agri_0_8872.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_8872.jpeg",
+    "rep_border_score": 4.454
+  },
+  {
+    "group_id": 241,
+    "size": 3,
+    "members": [
+      "agri_0_4519.jpeg",
+      "agri_0_7959.jpeg",
+      "agri_0_8440.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_4519.jpeg": "crop",
+      "agri_0_7959.jpeg": "crop",
+      "agri_0_8440.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_4519.jpeg",
+    "rep_border_score": 3.52
+  },
+  {
+    "group_id": 242,
+    "size": 2,
+    "members": [
+      "agri_0_4561.jpeg",
+      "agri_0_7499.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_4561.jpeg": "crop",
+      "agri_0_7499.jpeg": "crop"
+    },
+    "votes_crop": 2,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_4561.jpeg",
+    "rep_border_score": 3.604
+  },
+  {
+    "group_id": 243,
+    "size": 3,
+    "members": [
+      "agri_0_4586.jpeg",
+      "agri_0_4806.jpeg",
+      "agri_0_9486.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_4586.jpeg": "crop",
+      "agri_0_4806.jpeg": "crop",
+      "agri_0_9486.jpeg": "weed"
+    },
+    "votes_crop": 2,
+    "votes_weed": 1,
+    "corrections_applied": [
+      "agri_0_9486.jpeg->crop"
+    ],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "verified_correction",
+    "is_ambiguous": false,
+    "representative": "agri_0_4586.jpeg",
+    "rep_border_score": 4.803
+  },
+  {
+    "group_id": 244,
+    "size": 3,
+    "members": [
+      "agri_0_4618.jpeg",
+      "agri_0_7707.jpeg",
+      "agri_0_8663.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_4618.jpeg": "crop",
+      "agri_0_7707.jpeg": "crop",
+      "agri_0_8663.jpeg": "weed"
+    },
+    "votes_crop": 2,
+    "votes_weed": 1,
+    "corrections_applied": [
+      "agri_0_8663.jpeg->crop"
+    ],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "verified_correction",
+    "is_ambiguous": false,
+    "representative": "agri_0_7707.jpeg",
+    "rep_border_score": 9.22
+  },
+  {
+    "group_id": 245,
+    "size": 3,
+    "members": [
+      "agri_0_4702.jpeg",
+      "agri_0_6831.jpeg",
+      "agri_0_9498.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_4702.jpeg": "weed",
+      "agri_0_6831.jpeg": "crop",
+      "agri_0_9498.jpeg": "crop"
+    },
+    "votes_crop": 2,
+    "votes_weed": 1,
+    "corrections_applied": [
+      "agri_0_4702.jpeg->crop"
+    ],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "verified_correction",
+    "is_ambiguous": false,
+    "representative": "agri_0_9498.jpeg",
+    "rep_border_score": 4.167
+  },
+  {
+    "group_id": 246,
+    "size": 3,
+    "members": [
+      "agri_0_4793.jpeg",
+      "agri_0_5938.jpeg",
+      "agri_0_8161.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_4793.jpeg": "weed",
+      "agri_0_5938.jpeg": "crop",
+      "agri_0_8161.jpeg": "crop"
+    },
+    "votes_crop": 2,
+    "votes_weed": 1,
+    "corrections_applied": [
+      "agri_0_4793.jpeg->crop"
+    ],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "verified_correction",
+    "is_ambiguous": false,
+    "representative": "agri_0_5938.jpeg",
+    "rep_border_score": 17.279
+  },
+  {
+    "group_id": 247,
+    "size": 3,
+    "members": [
+      "agri_0_4838.jpeg",
+      "agri_0_8305.jpeg",
+      "agri_0_9430.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_4838.jpeg": "crop",
+      "agri_0_8305.jpeg": "crop",
+      "agri_0_9430.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_4838.jpeg",
+    "rep_border_score": 7.376
+  },
+  {
+    "group_id": 248,
+    "size": 3,
+    "members": [
+      "agri_0_4994.jpeg",
+      "agri_0_8034.jpeg",
+      "agri_0_8146.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_4994.jpeg": "crop",
+      "agri_0_8034.jpeg": "crop",
+      "agri_0_8146.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_8146.jpeg",
+    "rep_border_score": 8.918
+  },
+  {
+    "group_id": 249,
+    "size": 3,
+    "members": [
+      "agri_0_5017.jpeg",
+      "agri_0_6814.jpeg",
+      "agri_0_6904.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_5017.jpeg": "crop",
+      "agri_0_6814.jpeg": "crop",
+      "agri_0_6904.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_5017.jpeg",
+    "rep_border_score": 10.766
+  },
+  {
+    "group_id": 250,
+    "size": 3,
+    "members": [
+      "agri_0_5066.jpeg",
+      "agri_0_5257.jpeg",
+      "agri_0_6504.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_5066.jpeg": "crop",
+      "agri_0_5257.jpeg": "crop",
+      "agri_0_6504.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_5257.jpeg",
+    "rep_border_score": 8.925
+  },
+  {
+    "group_id": 251,
+    "size": 2,
+    "members": [
+      "agri_0_5145.jpeg",
+      "agri_0_5502.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_5145.jpeg": "crop",
+      "agri_0_5502.jpeg": "crop"
+    },
+    "votes_crop": 2,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_5502.jpeg",
+    "rep_border_score": 6.447
+  },
+  {
+    "group_id": 252,
+    "size": 3,
+    "members": [
+      "agri_0_5147.jpeg",
+      "agri_0_7613.jpeg",
+      "agri_0_9874.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_5147.jpeg": "crop",
+      "agri_0_7613.jpeg": "crop",
+      "agri_0_9874.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_7613.jpeg",
+    "rep_border_score": 6.974
+  },
+  {
+    "group_id": 253,
+    "size": 3,
+    "members": [
+      "agri_0_5208.jpeg",
+      "agri_0_5641.jpeg",
+      "agri_0_9888.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_5208.jpeg": "crop",
+      "agri_0_5641.jpeg": "crop",
+      "agri_0_9888.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_9888.jpeg",
+    "rep_border_score": 4.25
+  },
+  {
+    "group_id": 254,
+    "size": 3,
+    "members": [
+      "agri_0_5487.jpeg",
+      "agri_0_5961.jpeg",
+      "agri_0_6276.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_5487.jpeg": "crop",
+      "agri_0_5961.jpeg": "crop",
+      "agri_0_6276.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_6276.jpeg",
+    "rep_border_score": 5.88
+  },
+  {
+    "group_id": 255,
+    "size": 2,
+    "members": [
+      "agri_0_5494.jpeg",
+      "agri_0_7279.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_5494.jpeg": "crop",
+      "agri_0_7279.jpeg": "crop"
+    },
+    "votes_crop": 2,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_5494.jpeg",
+    "rep_border_score": 4.462
+  },
+  {
+    "group_id": 256,
+    "size": 2,
+    "members": [
+      "agri_0_5627.jpeg",
+      "agri_0_9047.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_5627.jpeg": "crop",
+      "agri_0_9047.jpeg": "crop"
+    },
+    "votes_crop": 2,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_9047.jpeg",
+    "rep_border_score": 11.097
+  },
+  {
+    "group_id": 257,
+    "size": 3,
+    "members": [
+      "agri_0_5676.jpeg",
+      "agri_0_6097.jpeg",
+      "agri_0_6407.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_5676.jpeg": "crop",
+      "agri_0_6097.jpeg": "crop",
+      "agri_0_6407.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_5676.jpeg",
+    "rep_border_score": 6.019
+  },
+  {
+    "group_id": 258,
+    "size": 3,
+    "members": [
+      "agri_0_5784.jpeg",
+      "agri_0_6776.jpeg",
+      "agri_0_7489.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_5784.jpeg": "crop",
+      "agri_0_6776.jpeg": "crop",
+      "agri_0_7489.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_7489.jpeg",
+    "rep_border_score": 8.635
+  },
+  {
+    "group_id": 259,
+    "size": 3,
+    "members": [
+      "agri_0_5802.jpeg",
+      "agri_0_6055.jpeg",
+      "agri_0_8485.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_5802.jpeg": "crop",
+      "agri_0_6055.jpeg": "crop",
+      "agri_0_8485.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_6055.jpeg",
+    "rep_border_score": 7.417
+  },
+  {
+    "group_id": 260,
+    "size": 3,
+    "members": [
+      "agri_0_5822.jpeg",
+      "agri_0_7997.jpeg",
+      "agri_0_9144.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_5822.jpeg": "crop",
+      "agri_0_7997.jpeg": "crop",
+      "agri_0_9144.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_7997.jpeg",
+    "rep_border_score": 10.116
+  },
+  {
+    "group_id": 261,
+    "size": 3,
+    "members": [
+      "agri_0_6152.jpeg",
+      "agri_0_8183.jpeg",
+      "agri_0_9714.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_6152.jpeg": "crop",
+      "agri_0_8183.jpeg": "crop",
+      "agri_0_9714.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_9714.jpeg",
+    "rep_border_score": 5.339
+  },
+  {
+    "group_id": 262,
+    "size": 3,
+    "members": [
+      "agri_0_6270.jpeg",
+      "agri_0_7391.jpeg",
+      "agri_0_9843.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_6270.jpeg": "crop",
+      "agri_0_7391.jpeg": "crop",
+      "agri_0_9843.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_6270.jpeg",
+    "rep_border_score": 14.031
+  },
+  {
+    "group_id": 263,
+    "size": 2,
+    "members": [
+      "agri_0_6286.jpeg",
+      "agri_0_8980.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_6286.jpeg": "crop",
+      "agri_0_8980.jpeg": "crop"
+    },
+    "votes_crop": 2,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_8980.jpeg",
+    "rep_border_score": 12.71
+  },
+  {
+    "group_id": 264,
+    "size": 3,
+    "members": [
+      "agri_0_6342.jpeg",
+      "agri_0_9127.jpeg",
+      "agri_0_9601.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_6342.jpeg": "weed",
+      "agri_0_9127.jpeg": "crop",
+      "agri_0_9601.jpeg": "crop"
+    },
+    "votes_crop": 2,
+    "votes_weed": 1,
+    "corrections_applied": [
+      "agri_0_6342.jpeg->crop"
+    ],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "verified_correction",
+    "is_ambiguous": false,
+    "representative": "agri_0_9127.jpeg",
+    "rep_border_score": 4.863
+  },
+  {
+    "group_id": 265,
+    "size": 3,
+    "members": [
+      "agri_0_6346.jpeg",
+      "agri_0_7034.jpeg",
+      "agri_0_7629.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_6346.jpeg": "crop",
+      "agri_0_7034.jpeg": "crop",
+      "agri_0_7629.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_7629.jpeg",
+    "rep_border_score": 10.892
+  },
+  {
+    "group_id": 266,
+    "size": 3,
+    "members": [
+      "agri_0_6353.jpeg",
+      "agri_0_8209.jpeg",
+      "agri_0_9845.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_6353.jpeg": "crop",
+      "agri_0_8209.jpeg": "crop",
+      "agri_0_9845.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_9845.jpeg",
+    "rep_border_score": 8.021
+  },
+  {
+    "group_id": 267,
+    "size": 3,
+    "members": [
+      "agri_0_6412.jpeg",
+      "agri_0_8315.jpeg",
+      "agri_0_9312.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_6412.jpeg": "crop",
+      "agri_0_8315.jpeg": "crop",
+      "agri_0_9312.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_6412.jpeg",
+    "rep_border_score": 5.26
+  },
+  {
+    "group_id": 268,
+    "size": 3,
+    "members": [
+      "agri_0_6419.jpeg",
+      "agri_0_8341.jpeg",
+      "agri_0_8959.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_6419.jpeg": "crop",
+      "agri_0_8341.jpeg": "crop",
+      "agri_0_8959.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_8959.jpeg",
+    "rep_border_score": 5.036
+  },
+  {
+    "group_id": 269,
+    "size": 3,
+    "members": [
+      "agri_0_6518.jpeg",
+      "agri_0_7788.jpeg",
+      "agri_0_9297.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_6518.jpeg": "crop",
+      "agri_0_7788.jpeg": "crop",
+      "agri_0_9297.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_9297.jpeg",
+    "rep_border_score": 5.461
+  },
+  {
+    "group_id": 270,
+    "size": 3,
+    "members": [
+      "agri_0_6547.jpeg",
+      "agri_0_9176.jpeg",
+      "agri_0_9397.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_6547.jpeg": "crop",
+      "agri_0_9176.jpeg": "crop",
+      "agri_0_9397.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_9397.jpeg",
+    "rep_border_score": 7.43
+  },
+  {
+    "group_id": 271,
+    "size": 3,
+    "members": [
+      "agri_0_6707.jpeg",
+      "agri_0_9712.jpeg",
+      "agri_0_9899.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_6707.jpeg": "crop",
+      "agri_0_9712.jpeg": "crop",
+      "agri_0_9899.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_9899.jpeg",
+    "rep_border_score": 3.722
+  },
+  {
+    "group_id": 272,
+    "size": 2,
+    "members": [
+      "agri_0_6717.jpeg",
+      "agri_0_8007.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_6717.jpeg": "crop",
+      "agri_0_8007.jpeg": "crop"
+    },
+    "votes_crop": 2,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_8007.jpeg",
+    "rep_border_score": 4.479
+  },
+  {
+    "group_id": 273,
+    "size": 3,
+    "members": [
+      "agri_0_6907.jpeg",
+      "agri_0_8157.jpeg",
+      "agri_0_8574.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_6907.jpeg": "crop",
+      "agri_0_8157.jpeg": "crop",
+      "agri_0_8574.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_8157.jpeg",
+    "rep_border_score": 7.441
+  },
+  {
+    "group_id": 274,
+    "size": 3,
+    "members": [
+      "agri_0_6978.jpeg",
+      "agri_0_8357.jpeg",
+      "agri_0_8863.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_6978.jpeg": "crop",
+      "agri_0_8357.jpeg": "crop",
+      "agri_0_8863.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_6978.jpeg",
+    "rep_border_score": 5.832
+  },
+  {
+    "group_id": 275,
+    "size": 2,
+    "members": [
+      "agri_0_7294.jpeg",
+      "agri_0_9398.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_7294.jpeg": "crop",
+      "agri_0_9398.jpeg": "crop"
+    },
+    "votes_crop": 2,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_7294.jpeg",
+    "rep_border_score": 6.371
+  },
+  {
+    "group_id": 276,
+    "size": 3,
+    "members": [
+      "agri_0_7323.jpeg",
+      "agri_0_7668.jpeg",
+      "agri_0_7779.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_7323.jpeg": "crop",
+      "agri_0_7668.jpeg": "crop",
+      "agri_0_7779.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_7668.jpeg",
+    "rep_border_score": 16.849
+  },
+  {
+    "group_id": 277,
+    "size": 3,
+    "members": [
+      "agri_0_7888.jpeg",
+      "agri_0_8195.jpeg",
+      "agri_0_8246.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_7888.jpeg": "crop",
+      "agri_0_8195.jpeg": "crop",
+      "agri_0_8246.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_8246.jpeg",
+    "rep_border_score": 4.171
+  },
+  {
+    "group_id": 278,
+    "size": 3,
+    "members": [
+      "agri_0_8405.jpeg",
+      "agri_0_8572.jpeg",
+      "agri_0_9857.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_8405.jpeg": "crop",
+      "agri_0_8572.jpeg": "crop",
+      "agri_0_9857.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_8405.jpeg",
+    "rep_border_score": 3.114
+  },
+  {
+    "group_id": 279,
+    "size": 3,
+    "members": [
+      "agri_0_8482.jpeg",
+      "agri_0_8493.jpeg",
+      "agri_0_9489.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_8482.jpeg": "crop",
+      "agri_0_8493.jpeg": "crop",
+      "agri_0_9489.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_8482.jpeg",
+    "rep_border_score": 4.702
+  },
+  {
+    "group_id": 280,
+    "size": 3,
+    "members": [
+      "agri_0_8700.jpeg",
+      "agri_0_9126.jpeg",
+      "agri_0_9253.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_8700.jpeg": "crop",
+      "agri_0_9126.jpeg": "crop",
+      "agri_0_9253.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_8700.jpeg",
+    "rep_border_score": 5.059
+  },
+  {
+    "group_id": 281,
+    "size": 3,
+    "members": [
+      "agri_0_8780.jpeg",
+      "agri_0_9207.jpeg",
+      "agri_0_9933.jpeg"
+    ],
+    "member_raw_labels": {
+      "agri_0_8780.jpeg": "crop",
+      "agri_0_9207.jpeg": "crop",
+      "agri_0_9933.jpeg": "crop"
+    },
+    "votes_crop": 3,
+    "votes_weed": 0,
+    "corrections_applied": [],
+    "overrides_applied": [],
+    "has_mixed_txt": false,
+    "final_label": "crop",
+    "decision_rule": "unanimous",
+    "is_ambiguous": false,
+    "representative": "agri_0_9933.jpeg",
+    "rep_border_score": 11.223
+  }
+]
