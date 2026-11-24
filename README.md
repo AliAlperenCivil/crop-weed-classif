@@ -97,4 +97,8 @@ python classification.py
 
 # 3. Run 4-scenario leaky vs. clean comparison report
 python tools/compare_leaky_vs_clean.py
+
+# 4. Run read-only robustness stress tests & hyperparameter sensitivity analysis
+python tools/stress_test_robustness.py --save-examples
+python tools/hyperparam_sensitivity.py
 ```

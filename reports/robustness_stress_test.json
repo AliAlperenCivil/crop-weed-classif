@@ -1,0 +1,283 @@
+{
+  "quick_mode": false,
+  "seed": 42,
+  "parity_max_abs_diff": 0.0,
+  "scenarios": {
+    "baseline": {
+      "n_total": 57,
+      "n_correct": 54,
+      "raw_acc": 0.9473684210526315,
+      "balanced_acc": 0.9253048780487805,
+      "macro_f1": 0.93354061406918,
+      "crop_recall": 0.975609756097561,
+      "weed_recall": 0.875,
+      "unknown_rate": 0.10526315789473684,
+      "n_unknown": 6,
+      "n_confident": 51,
+      "confident_acc": 1.0,
+      "pred_counts": {
+        "crop": 40,
+        "weed": 11,
+        "unknown": 6
+      },
+      "label": "Original (sanity check)",
+      "group": "base",
+      "flip_rate": 0.0,
+      "mean_conf_drop": 0.0
+    },
+    "a1_soil_bright_+30": {
+      "n_total": 57,
+      "n_correct": 54,
+      "raw_acc": 0.9473684210526315,
+      "balanced_acc": 0.9253048780487805,
+      "macro_f1": 0.93354061406918,
+      "crop_recall": 0.975609756097561,
+      "weed_recall": 0.875,
+      "unknown_rate": 0.08771929824561403,
+      "n_unknown": 5,
+      "n_confident": 52,
+      "confident_acc": 1.0,
+      "pred_counts": {
+        "crop": 39,
+        "weed": 13,
+        "unknown": 5
+      },
+      "label": "Soil brightness +30%",
+      "group": "soil",
+      "flip_rate": 0.0,
+      "mean_conf_drop": 0.017403508771929824,
+      "median_abs_delta_green_ratio": 0.00103759765625,
+      "max_abs_delta_green_ratio": 0.01666259765625,
+      "median_abs_delta_contour_count": 1.0
+    },
+    "a2_soil_dark_-30": {
+      "n_total": 57,
+      "n_correct": 56,
+      "raw_acc": 0.9824561403508771,
+      "balanced_acc": 0.96875,
+      "macro_f1": 0.9778468713563933,
+      "crop_recall": 1.0,
+      "weed_recall": 0.9375,
+      "unknown_rate": 0.08771929824561403,
+      "n_unknown": 5,
+      "n_confident": 52,
+      "confident_acc": 0.9807692307692307,
+      "pred_counts": {
+        "crop": 39,
+        "weed": 13,
+        "unknown": 5
+      },
+      "label": "Soil brightness -30%",
+      "group": "soil",
+      "flip_rate": 0.03508771929824561,
+      "mean_conf_drop": 0.06271929824561405,
+      "median_abs_delta_green_ratio": 0.00091552734375,
+      "max_abs_delta_green_ratio": 0.0167236328125,
+      "median_abs_delta_contour_count": 1.0
+    },
+    "a3_soil_wet": {
+      "n_total": 57,
+      "n_correct": 53,
+      "raw_acc": 0.9298245614035088,
+      "balanced_acc": 0.9321646341463414,
+      "macro_f1": 0.9161764705882353,
+      "crop_recall": 0.926829268292683,
+      "weed_recall": 0.9375,
+      "unknown_rate": 0.07017543859649122,
+      "n_unknown": 4,
+      "n_confident": 53,
+      "confident_acc": 0.9622641509433962,
+      "pred_counts": {
+        "crop": 38,
+        "weed": 15,
+        "unknown": 4
+      },
+      "label": "Wet soil (V\u00d70.60, S\u00d71.25+10)",
+      "group": "soil",
+      "flip_rate": 0.05263157894736842,
+      "mean_conf_drop": 0.10422807017543861,
+      "median_abs_delta_green_ratio": 0.00152587890625,
+      "max_abs_delta_green_ratio": 0.02325439453125,
+      "median_abs_delta_contour_count": 3.0
+    },
+    "a4_soil_blur": {
+      "n_total": 57,
+      "n_correct": 53,
+      "raw_acc": 0.9298245614035088,
+      "balanced_acc": 0.875,
+      "macro_f1": 0.9053156146179402,
+      "crop_recall": 1.0,
+      "weed_recall": 0.75,
+      "unknown_rate": 0.17543859649122806,
+      "n_unknown": 10,
+      "n_confident": 47,
+      "confident_acc": 0.9787234042553191,
+      "pred_counts": {
+        "crop": 37,
+        "weed": 10,
+        "unknown": 10
+      },
+      "label": "Soil Gaussian blur (\u03c3=3)",
+      "group": "soil",
+      "flip_rate": 0.05263157894736842,
+      "mean_conf_drop": 0.0673157894736842,
+      "median_abs_delta_green_ratio": 0.0,
+      "max_abs_delta_green_ratio": 0.0001220703125,
+      "median_abs_delta_contour_count": 0.0
+    },
+    "b1_plant_removed": {
+      "n_total": 57,
+      "n_correct": 32,
+      "raw_acc": 0.5614035087719298,
+      "balanced_acc": 0.6379573170731707,
+      "macro_f1": 0.5564892623716153,
+      "crop_recall": 0.4634146341463415,
+      "weed_recall": 0.8125,
+      "unknown_rate": 0.8596491228070176,
+      "n_unknown": 49,
+      "n_confident": 8,
+      "confident_acc": 0.875,
+      "pred_counts": {
+        "crop": 7,
+        "weed": 1,
+        "unknown": 49
+      },
+      "label": "Plant removed (descriptive)",
+      "group": "plant_removed",
+      "flip_rate": 0.42105263157894735,
+      "mean_conf_drop": 0.3684210526315789
+    },
+    "c1_zoom_in_20": {
+      "n_total": 57,
+      "n_correct": 53,
+      "raw_acc": 0.9298245614035088,
+      "balanced_acc": 0.875,
+      "macro_f1": 0.9053156146179402,
+      "crop_recall": 1.0,
+      "weed_recall": 0.75,
+      "unknown_rate": 0.05263157894736842,
+      "n_unknown": 3,
+      "n_confident": 54,
+      "confident_acc": 0.9444444444444444,
+      "pred_counts": {
+        "crop": 44,
+        "weed": 10,
+        "unknown": 3
+      },
+      "label": "Zoom-in 20% (center 80% crop)",
+      "group": "scale",
+      "flip_rate": 0.05263157894736842,
+      "mean_conf_drop": 0.002710526315789473,
+      "plant_cropped_out_count": 0,
+      "plant_cropped_out_files": []
+    },
+    "c2_zoom_in_30": {
+      "n_total": 57,
+      "n_correct": 52,
+      "raw_acc": 0.9122807017543859,
+      "balanced_acc": 0.84375,
+      "macro_f1": 0.8786717752234994,
+      "crop_recall": 1.0,
+      "weed_recall": 0.6875,
+      "unknown_rate": 0.05263157894736842,
+      "n_unknown": 3,
+      "n_confident": 54,
+      "confident_acc": 0.9259259259259259,
+      "pred_counts": {
+        "crop": 45,
+        "weed": 9,
+        "unknown": 3
+      },
+      "label": "Zoom-in 30% (center 70% crop)",
+      "group": "scale",
+      "flip_rate": 0.07017543859649122,
+      "mean_conf_drop": 0.016350877192982456,
+      "plant_cropped_out_count": 0,
+      "plant_cropped_out_files": []
+    },
+    "c3_zoom_out_20": {
+      "n_total": 57,
+      "n_correct": 53,
+      "raw_acc": 0.9298245614035088,
+      "balanced_acc": 0.913109756097561,
+      "macro_f1": 0.913109756097561,
+      "crop_recall": 0.9512195121951219,
+      "weed_recall": 0.875,
+      "unknown_rate": 0.07017543859649122,
+      "n_unknown": 4,
+      "n_confident": 53,
+      "confident_acc": 0.9622641509433962,
+      "pred_counts": {
+        "crop": 39,
+        "weed": 14,
+        "unknown": 4
+      },
+      "label": "Zoom-out 20% (reflect pad)",
+      "group": "scale",
+      "flip_rate": 0.05263157894736842,
+      "mean_conf_drop": 0.033403508771929824,
+      "plant_cropped_out_count": 0,
+      "plant_cropped_out_files": []
+    }
+  },
+  "background_probe": {
+    "plant_removed_6bg": {
+      "input_desc": "Plant removed (b1)",
+      "feat_desc": "6 bg features (H/S/V, GLCM, HOG)",
+      "n_samples": 281,
+      "n_repeats": 10,
+      "n_permutations": 200,
+      "balanced_acc_mean": 0.892724593495935,
+      "balanced_acc_std": 0.047199730008734335,
+      "roc_auc_mean": 0.9654247967479673,
+      "roc_auc_std": 0.027287392088497082,
+      "perm_roc_auc": 0.9668064024390244,
+      "perm_p_value": 0.004975124378109453
+    },
+    "ref1_original_6bg": {
+      "input_desc": "Original image (Ref 1)",
+      "feat_desc": "6 whole-frame features (H/S/V, GLCM, HOG)",
+      "n_samples": 281,
+      "n_repeats": 10,
+      "n_permutations": 200,
+      "balanced_acc_mean": 0.8977245934959349,
+      "balanced_acc_std": 0.04511358036183766,
+      "roc_auc_mean": 0.9705772357723578,
+      "roc_auc_std": 0.019489553550360576,
+      "perm_roc_auc": 0.9692225609756097,
+      "perm_p_value": 0.004975124378109453
+    },
+    "ref2_original_9all": {
+      "input_desc": "Original image (Ref 2)",
+      "feat_desc": "All 9 features",
+      "n_samples": 281,
+      "n_repeats": 10,
+      "n_permutations": 200,
+      "balanced_acc_mean": 0.9145934959349593,
+      "balanced_acc_std": 0.04871616164355776,
+      "roc_auc_mean": 0.9882548272357724,
+      "roc_auc_std": 0.01134847395810229,
+      "perm_roc_auc": 0.9874314024390245,
+      "perm_p_value": 0.004975124378109453
+    }
+  },
+  "phase2_gate_2a": {
+    "probe": {
+      "flag": "FAIL",
+      "bal_acc": 0.892724593495935,
+      "roc_auc": 0.9654247967479673,
+      "p_value": 0.004975124378109453
+    },
+    "worst_soil_acc_drop": {
+      "flag": "PASS",
+      "scenario": "a3_soil_wet",
+      "drop_images": 1
+    },
+    "worst_soil_flip_rate": {
+      "flag": "PASS",
+      "scenario": "a3_soil_wet",
+      "flip_rate": 0.05263157894736842
+    },
+    "overall_gate_2a": "RECOMMEND_MASKED_FEATURES"
+  }
+}
