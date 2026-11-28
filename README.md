@@ -56,6 +56,22 @@ Detailed experimental reports:
 - [reports/robustness_stress_test.md](reports/robustness_stress_test.md)
 - [reports/hyperparam_sensitivity_v1.md](reports/hyperparam_sensitivity_v1.md)
 
+## Visualizations (`V1`, Curated `dataset_clean`)
+
+### 4-Model Confusion Matrices (`n = 57` Test Split)
+![V1 Confusion Matrices for All 4 Classifiers](assets/v1_confusion_matrices.png)
+
+*(Individual per-model 300 DPI confusion matrices are also provided in [assets/cm_rf.png](assets/cm_rf.png), [assets/cm_gb.png](assets/cm_gb.png), [assets/cm_lr.png](assets/cm_lr.png), and [assets/cm_svm.png](assets/cm_svm.png).)*
+
+### Soil-Color Shortcut Mitigation (`V0` vs. `V1` vs. `V2`)
+![V0 vs V1 vs V2 Feature Masking Comparison](assets/v0_v1_v2_comparison.png)
+
+### External Zero-Shot Generalization (`CottonWeedID15`, 15 Species, `n = 300`)
+![CottonWeedID15 Per-Species Recall V0 vs V1](assets/cottonweed15_per_species.png)
+
+### Random Forest (`V1`) Borderline Test Errors (All Caught by `< 0.65` Safety Gate)
+![Random Forest V1 Borderline Errors](assets/rf_v1_borderline_errors.png)
+
 ## Dataset Directory Structure
 The default dataset directory is `archive/agri_data/dataset_clean/` (built from `archive/agri_data/data/` via `python tools/build_dataset_clean.py`):
 
@@ -87,4 +103,7 @@ python tools/hyperparam_sensitivity.py
 # 4. Run masked-feature A/B experiment (V0 vs V1 vs V2) & external CottonWeedID15 benchmark
 python tools/ab_masked_features.py
 python tools/compare_external_weed.py
+
+# 5. Regenerate all 300 DPI README figures in assets/
+python tools/generate_readme_figures.py
 ```
