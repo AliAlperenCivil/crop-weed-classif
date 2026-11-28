@@ -33,6 +33,7 @@ from robustness_common import (
     load_split,
     verify_cv_service_parity,
 )
+from feature_variants import EXTRACTORS
 
 
 MAX_DEPTHS = [3, 4, 5, 6, 7, 8, 10, None]
@@ -285,9 +286,13 @@ def main() -> None:
     parser.add_argument("--dataset", type=Path, default=repo_root / "archive" / "agri_data" / "dataset_clean")
     parser.add_argument("--reports-dir", type=Path, default=repo_root / "reports")
     parser.add_argument("--cache", type=Path, default=None, help="Optional .npz feature cache (only X_train/y_train read).")
+    parser.add_argument("--variant", choices=["v0", "v1", "v2"], default="v0", help="Feature variant to evaluate (default: v0).")
     parser.add_argument("--quick", action="store_true", help="Use 3x5 CV for fast smoke testing.")
     parser.add_argument("--seed", type=int, default=42)
     args = parser.parse_args()
+
+    vkey = args.variant.upper()
+    extractor = EXTRACTORS[vkey]
 
     # Strictly load ONLY train split; never touch test/
     train_paths, y_train = load_split(args.dataset, "train")
@@ -299,22 +304,24 @@ def main() -> None:
 
     if args.cache and args.cache.is_file():
         data = np.load(args.cache)
-        X_train = np.array(data["X_train"], dtype=np.float64)
-        y_cached = np.array(data["y_train"], dtype=np.int64)
-        assert len(X_train) == len(train_paths) and np.array_equal(y_cached, y_train), "Cache mismatch!"
+        x_key = f"{vkey}_train" if f"{vkey}_train" in data else "X_train"
+        X_train = np.array(data[x_key], dtype=np.float64)
+        assert len(X_train) == len(train_paths), "Cache length mismatch!"
+        if "y_train" in data:
+            assert np.array_equal(np.array(data["y_train"], dtype=np.int64), y_train), "Cache label mismatch!"
         # Verify first 10 rows match live extraction bit-for-bit
         for i in range(min(10, len(train_paths))):
-            live = np.array(extract_features_from_array(cv.imread(str(train_paths[i]))), dtype=np.float64)
+            live = np.array(extractor(cv.imread(str(train_paths[i]))), dtype=np.float64)
             if not np.allclose(X_train[i], live, rtol=0.0, atol=1e-12):
                 print(f"[ERROR] Cache mismatch on row {i} ({train_paths[i].name})", file=sys.stderr)
                 sys.exit(3)
-        print(f"[INFO] Loaded and verified X_train ({X_train.shape}) from cache {args.cache}")
+        print(f"[INFO] Loaded and verified {vkey} X_train ({X_train.shape}) from cache {args.cache}")
     else:
         X_train = np.array(
-            [extract_features_from_array(cv.imread(str(p))) for p in train_paths],
+            [extractor(cv.imread(str(p))) for p in train_paths],
             dtype=np.float64,
         )
-        print(f"[INFO] Extracted X_train ({X_train.shape}) live from {args.dataset / 'train'}")
+        print(f"[INFO] Extracted {vkey} X_train ({X_train.shape}) live from {args.dataset / 'train'}")
 
     n_repeats = 3 if args.quick else 10
     rskf = RepeatedStratifiedKFold(n_splits=5, n_repeats=n_repeats, random_state=args.seed)
@@ -389,8 +396,9 @@ def main() -> None:
             recommended.append(r)
 
     args.reports_dir.mkdir(parents=True, exist_ok=True)
-    csv_path = args.reports_dir / "hyperparam_sensitivity.csv"
-    md_path = args.reports_dir / "hyperparam_sensitivity.md"
+    suffix = "" if args.variant == "v0" else f"_{args.variant}"
+    csv_path = args.reports_dir / f"hyperparam_sensitivity{suffix}.csv"
+    md_path = args.reports_dir / f"hyperparam_sensitivity{suffix}.md"
 
     with csv_path.open("w", encoding="utf-8", newline="") as f:
         writer = csv.DictWriter(f, fieldnames=list(rows[0].keys()))

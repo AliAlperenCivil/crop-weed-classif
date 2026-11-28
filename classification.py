@@ -28,15 +28,20 @@ def extract_features(image_path):
     hsv = cv.cvtColor(img, cv.COLOR_BGR2HSV)
     gray = cv.cvtColor(img, cv.COLOR_BGR2GRAY)
 
-    # Color features (HSV)
-    h_mean = np.mean(hsv[:, :, 0])
-    s_mean = np.mean(hsv[:, :, 1])
-    v_mean = np.mean(hsv[:, :, 2])
-
+    # Green mask & ratio
     lower_green = np.array([35, 40, 40])
     upper_green = np.array([85, 255, 255])
     mask = cv.inRange(hsv, lower_green, upper_green)
-    green_ratio = np.count_nonzero(mask) / (128 * 128)
+    green_ratio = float(np.count_nonzero(mask) / (128 * 128))
+
+    # Color features (HSV — plant-masked only to prevent soil hue shortcut)
+    plant_mask = mask > 0
+    if int(plant_mask.sum()) >= 16:
+        h_mean = float(np.mean(hsv[:, :, 0][plant_mask]))
+        s_mean = float(np.mean(hsv[:, :, 1][plant_mask]))
+        v_mean = float(np.mean(hsv[:, :, 2][plant_mask]))
+    else:
+        h_mean, s_mean, v_mean = 0.0, 0.0, 0.0
 
     # Contour-based features
     contours, _ = cv.findContours(mask, cv.RETR_EXTERNAL, cv.CHAIN_APPROX_SIMPLE)

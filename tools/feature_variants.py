@@ -20,12 +20,54 @@ from skimage.feature import graycomatrix, graycoprops, hog
 from robustness_common import (
     LOWER_GREEN,
     UPPER_GREEN,
-    extract_features_from_array as extract_v0,
+    extract_features_from_array as extract_v1_prod,
     verify_cv_service_parity,
 )
 
 
 MIN_MASK_PX = 16
+
+
+def extract_v0(img_bgr: np.ndarray) -> list[float]:
+    """V0 (Legacy baseline): Whole-frame HSV color + 4-dir GLCM + HOG."""
+    resized = cv.resize(img_bgr, (128, 128))
+    hsv = cv.cvtColor(resized, cv.COLOR_BGR2HSV)
+    gray = cv.cvtColor(resized, cv.COLOR_BGR2GRAY)
+
+    h_mean = float(np.mean(hsv[:, :, 0]))
+    s_mean = float(np.mean(hsv[:, :, 1]))
+    v_mean = float(np.mean(hsv[:, :, 2]))
+
+    mask = cv.inRange(hsv, LOWER_GREEN, UPPER_GREEN)
+    green_ratio = float(np.count_nonzero(mask) / (128 * 128))
+
+    contours, _ = cv.findContours(mask, cv.RETR_EXTERNAL, cv.CHAIN_APPROX_SIMPLE)
+    contour_count = float(len(contours))
+    area = float(sum(cv.contourArea(c) for c in contours))
+
+    glcm = graycomatrix(
+        gray,
+        distances=[1],
+        angles=[0, np.pi / 4, np.pi / 2, 3 * np.pi / 4],
+        levels=256,
+        symmetric=True,
+        normed=True,
+    )
+    contrast = float(np.mean(graycoprops(glcm, "contrast")))
+    homogeneity = float(np.mean(graycoprops(glcm, "homogeneity")))
+
+    hog_feat = hog(
+        gray,
+        pixels_per_cell=(16, 16),
+        cells_per_block=(2, 2),
+        feature_vector=True,
+    )
+    hog_mean = float(np.mean(hog_feat))
+
+    return [
+        h_mean, s_mean, v_mean, green_ratio,
+        contour_count, area, contrast, homogeneity, hog_mean,
+    ]
 
 
 def _prep(img_bgr: np.ndarray) -> tuple[np.ndarray, np.ndarray, np.ndarray]:

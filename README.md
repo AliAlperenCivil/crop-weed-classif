@@ -27,24 +27,25 @@ The following machine learning models are evaluated:
 - 4-direction averaged GLCM (`angles=[0, pi/4, pi/2, 3*pi/4]`) for rotation-invariant texture features
 - Confusion matrices are visualized and misclassified samples are saved for inspection
 
-### Clean Benchmark (`dataset_clean` — Zero-Leakage, 4-Direction GLCM)
-Raw `agri_data` (1,300 images) contains 2–18 augmented clones per original photograph (crop ~3×, weed ~6–9×, up to 18×) and 34 verified label errors. Deduplicating to **281 unique field photographs** (`203 crop`, `78 weed`; `224 train / 57 test`) and applying 4-direction GLCM yields honest, leak-free performance:
+### Clean Benchmark (`dataset_clean` — Zero-Leakage, 4-Direction GLCM, V1 Plant-Masked HSV Color)
+Raw `agri_data` (1,300 images) contains 2–18 augmented clones per original photograph (crop ~3×, weed ~6–9×, up to 18×) and 34 verified label errors. Deduplicating to **281 unique field photographs** (`203 crop`, `78 weed`; `224 train / 57 test`), applying 4-direction GLCM, and computing HSV color means strictly inside the green plant mask (`V1` — eliminating the soil-hue shortcut) yields:
 
-| Model | Test Accuracy (57 imgs) | Wilson 95% CI | Macro-F1 | Train 5-Fold CV | Full 10×5 Repeated CV |
-| :--- | ---: | :---: | ---: | ---: | ---: |
-| **Random Forest** | **94.74%** (54/57) | [85.6%, 98.2%] | **93.35%** | **93.31% ± 3.96%** | **95.13% ± 2.70%** |
-| Gradient Boosting | 92.98% (53/57) | [83.3%, 97.2%] | 90.95% | 92.44% ± 4.12% | 93.17% ± 3.92% |
-| Logistic Regression | 87.72% (50/57) | [76.8%, 93.9%] | 83.81% | 89.29% ± 2.56% | 88.54% ± 4.04% |
-| SVM (RBF) | 84.21% (48/57) | [72.6%, 91.5%] | 81.45% | 80.38% ± 3.73% | 81.25% ± 3.95% |
+| Model | Test Accuracy (57 imgs) | Macro-F1 (Test) | Full 10×5 Repeated CV | CottonWeedID15 External Weed Recall (300 imgs) |
+| :--- | ---: | ---: | ---: | ---: |
+| **Random Forest** *(production)* | **94.74%** (54/57) | 93.06% | **95.38% ± 2.83%** | **66.00%** (198/300, vs 44.0% V0, `p < 0.0001`) |
+| Gradient Boosting | 96.49% (55/57) | 95.48% | 94.56% ± 2.86% | 59.33% |
+| Logistic Regression | 91.23% (52/57) | 88.44% | 91.49% ± 3.09% | 53.00% |
+| SVM (RBF) | 84.21% (48/57) | 81.45% | 81.14% ± 3.88% | 37.67% |
 
-Random Forest overfitting & calibration summary on `dataset_clean` (4-dir GLCM):
-- **Test Accuracy:** 94.74% (54/57) — **100.00%** (51/51) on predictions above the 0.65 confidence threshold (`10.5%` abstained as `unknown`)
-- **Full 10×5 Repeated CV:** 95.13% ± 2.70%
-- **Train 5-Fold CV:** 93.31% ± 3.96%
-- **Out-of-Bag (OOB) Estimate:** 93.75%
+Random Forest (`V1`) overfitting & calibration summary on `dataset_clean`:
+- **Test Accuracy:** 94.74% (54/57) — **100.00%** crop recall (`41/41`), **100.00%** accuracy (`52/52`) on predictions above the 0.65 confidence threshold (`8.8%` abstained as `unknown`)
+- **Full 10×5 Repeated CV:** 95.38% ± 2.83%
+- **Train 5-Fold CV:** 93.76%
+- **Out-of-Bag (OOB) Estimate:** 94.20%
 - **Training Set Accuracy:** 100.00%
+- **Soil-Hue Counterfactual (`hue_class_swap`):** `0.0%` flip rate (`0/57`, down from `12.3%` in whole-frame `V0`)
 
-Full 4-scenario ablation (isolating deduplication vs. 4-direction GLCM) is archived in [reports/leaky_vs_clean_comparison.md](reports/leaky_vs_clean_comparison.md).
+Detailed ablation & external generalization reports: [reports/masked_features_ab.md](reports/masked_features_ab.md), [reports/external_cottonweed_comparison.md](reports/external_cottonweed_comparison.md), and [reports/leaky_vs_clean_comparison.md](reports/leaky_vs_clean_comparison.md).
 
 ### Legacy Benchmark (`dataset_final-leak` — Pre-Audit Baseline, Git tag `v1-leaky-baseline`)
 > **Audit Note:** The original BM331 benchmark below was evaluated on `dataset_final` (`1,041 train / 259 test`, 1-direction GLCM), where **93.8%** of test images had near-duplicate clones in `train` and **34 labels** (8 in `test`, 26 in `train`) were mislabeled. It is retained here solely as a transparent historical baseline (`git tag v1-leaky-baseline`).

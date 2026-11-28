@@ -40,12 +40,16 @@ def extract_features_from_array(img: np.ndarray) -> list[float]:
     hsv = cv.cvtColor(img_resized, cv.COLOR_BGR2HSV)
     gray = cv.cvtColor(img_resized, cv.COLOR_BGR2GRAY)
 
-    h_mean = float(np.mean(hsv[:, :, 0]))
-    s_mean = float(np.mean(hsv[:, :, 1]))
-    v_mean = float(np.mean(hsv[:, :, 2]))
-
     mask = cv.inRange(hsv, LOWER_GREEN, UPPER_GREEN)
     green_ratio = float(np.count_nonzero(mask) / (128 * 128))
+
+    plant_mask = mask > 0
+    if int(plant_mask.sum()) >= 16:
+        h_mean = float(np.mean(hsv[:, :, 0][plant_mask]))
+        s_mean = float(np.mean(hsv[:, :, 1][plant_mask]))
+        v_mean = float(np.mean(hsv[:, :, 2][plant_mask]))
+    else:
+        h_mean, s_mean, v_mean = 0.0, 0.0, 0.0
 
     contours, _ = cv.findContours(mask, cv.RETR_EXTERNAL, cv.CHAIN_APPROX_SIMPLE)
     contour_count = float(len(contours))
