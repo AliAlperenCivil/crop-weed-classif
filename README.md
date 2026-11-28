@@ -101,4 +101,8 @@ python tools/compare_leaky_vs_clean.py
 # 4. Run read-only robustness stress tests & hyperparameter sensitivity analysis
 python tools/stress_test_robustness.py --save-examples
 python tools/hyperparam_sensitivity.py
+
+# 5. Run masked-feature A/B experiment (V0 vs V1 vs V2) & external CottonWeedID15 benchmark
+python tools/ab_masked_features.py
+python tools/compare_external_weed.py
 ```

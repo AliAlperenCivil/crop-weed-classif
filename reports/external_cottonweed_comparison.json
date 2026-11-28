@@ -1,0 +1,438 @@
+{
+  "n_external": 300,
+  "per_species": 20,
+  "seed": 42,
+  "threshold": 0.65,
+  "min_green": 0.03,
+  "rf_overall": {
+    "V0": {
+      "n_total": 300,
+      "raw_weed_count": 132,
+      "raw_weed_recall": 0.44,
+      "confident_weed_count": 85,
+      "confident_weed_rate": 0.2833333333333333,
+      "unknown_count": 97,
+      "unknown_rate": 0.3233333333333333,
+      "empty_count": 1,
+      "empty_rate": 0.0033333333333333335,
+      "false_crop_count": 117,
+      "false_crop_rate": 0.39
+    },
+    "V1": {
+      "n_total": 300,
+      "raw_weed_count": 198,
+      "raw_weed_recall": 0.66,
+      "confident_weed_count": 144,
+      "confident_weed_rate": 0.48,
+      "unknown_count": 88,
+      "unknown_rate": 0.29333333333333333,
+      "empty_count": 1,
+      "empty_rate": 0.0033333333333333335,
+      "false_crop_count": 67,
+      "false_crop_rate": 0.22333333333333333
+    },
+    "V2": {
+      "n_total": 300,
+      "raw_weed_count": 166,
+      "raw_weed_recall": 0.5533333333333333,
+      "confident_weed_count": 90,
+      "confident_weed_rate": 0.3,
+      "unknown_count": 117,
+      "unknown_rate": 0.39,
+      "empty_count": 1,
+      "empty_rate": 0.0033333333333333335,
+      "false_crop_count": 92,
+      "false_crop_rate": 0.30666666666666664
+    },
+    "V1+aug": {
+      "n_total": 300,
+      "raw_weed_count": 186,
+      "raw_weed_recall": 0.62,
+      "confident_weed_count": 149,
+      "confident_weed_rate": 0.49666666666666665,
+      "unknown_count": 61,
+      "unknown_rate": 0.20333333333333334,
+      "empty_count": 1,
+      "empty_rate": 0.0033333333333333335,
+      "false_crop_count": 89,
+      "false_crop_rate": 0.2966666666666667
+    },
+    "V2+aug": {
+      "n_total": 300,
+      "raw_weed_count": 157,
+      "raw_weed_recall": 0.5233333333333333,
+      "confident_weed_count": 104,
+      "confident_weed_rate": 0.3466666666666667,
+      "unknown_count": 78,
+      "unknown_rate": 0.26,
+      "empty_count": 1,
+      "empty_rate": 0.0033333333333333335,
+      "false_crop_count": 117,
+      "false_crop_rate": 0.39
+    }
+  },
+  "clean_crop_recall": {
+    "V0": 0.975609756097561,
+    "V1": 1.0,
+    "V2": 1.0,
+    "V1+aug": 1.0,
+    "V2+aug": 1.0
+  },
+  "all_models": {
+    "V0": {
+      "Random Forest": {
+        "raw_weed_recall": 0.44,
+        "clean_crop_recall": 0.975609756097561
+      },
+      "Gradient Boosting": {
+        "raw_weed_recall": 0.5266666666666666,
+        "clean_crop_recall": 0.975609756097561
+      },
+      "Logistic Regression": {
+        "raw_weed_recall": 0.37,
+        "clean_crop_recall": 0.9512195121951219
+      },
+      "SVM (RBF)": {
+        "raw_weed_recall": 0.36666666666666664,
+        "clean_crop_recall": 0.8536585365853658
+      }
+    },
+    "V1": {
+      "Random Forest": {
+        "raw_weed_recall": 0.66,
+        "clean_crop_recall": 1.0
+      },
+      "Gradient Boosting": {
+        "raw_weed_recall": 0.5933333333333334,
+        "clean_crop_recall": 1.0
+      },
+      "Logistic Regression": {
+        "raw_weed_recall": 0.53,
+        "clean_crop_recall": 0.975609756097561
+      },
+      "SVM (RBF)": {
+        "raw_weed_recall": 0.37666666666666665,
+        "clean_crop_recall": 0.8536585365853658
+      }
+    },
+    "V2": {
+      "Random Forest": {
+        "raw_weed_recall": 0.5533333333333333,
+        "clean_crop_recall": 1.0
+      },
+      "Gradient Boosting": {
+        "raw_weed_recall": 0.5633333333333334,
+        "clean_crop_recall": 1.0
+      },
+      "Logistic Regression": {
+        "raw_weed_recall": 0.5833333333333334,
+        "clean_crop_recall": 0.975609756097561
+      },
+      "SVM (RBF)": {
+        "raw_weed_recall": 0.29,
+        "clean_crop_recall": 0.8536585365853658
+      }
+    }
+  },
+  "mcnemar": {
+    "V2 vs V0": {
+      "a_only_correct": 56,
+      "b_only_correct": 22,
+      "n_discordant": 78,
+      "p_value": 0.00014948153872377523
+    },
+    "V1 vs V0": {
+      "a_only_correct": 75,
+      "b_only_correct": 9,
+      "n_discordant": 84,
+      "p_value": 4.308584029113881e-14
+    },
+    "V2 vs V1": {
+      "a_only_correct": 5,
+      "b_only_correct": 37,
+      "n_discordant": 42,
+      "p_value": 4.4337048166198656e-07
+    },
+    "V2+aug vs V2": {
+      "a_only_correct": 10,
+      "b_only_correct": 19,
+      "n_discordant": 29,
+      "p_value": 0.13604594767093658
+    }
+  },
+  "green_ratio_bands": {
+    "<10%": {
+      "n": 41,
+      "recalls": {
+        "V0": 0.43902439024390244,
+        "V1": 0.975609756097561,
+        "V2": 0.926829268292683,
+        "V1+aug": 0.9512195121951219,
+        "V2+aug": 0.975609756097561
+      }
+    },
+    "10-45% (working window)": {
+      "n": 219,
+      "recalls": {
+        "V0": 0.4977168949771689,
+        "V1": 0.6986301369863014,
+        "V2": 0.5844748858447488,
+        "V1+aug": 0.6666666666666666,
+        "V2+aug": 0.5342465753424658
+      }
+    },
+    ">45%": {
+      "n": 40,
+      "recalls": {
+        "V0": 0.125,
+        "V1": 0.125,
+        "V2": 0.0,
+        "V1+aug": 0.025,
+        "V2+aug": 0.0
+      }
+    }
+  },
+  "per_species_recall": {
+    "Carpetweeds": {
+      "n": 20,
+      "recalls": {
+        "V0": 0.4,
+        "V1": 1.0,
+        "V2": 1.0,
+        "V1+aug": 1.0,
+        "V2+aug": 0.95
+      }
+    },
+    "Crabgrass": {
+      "n": 20,
+      "recalls": {
+        "V0": 0.4,
+        "V1": 0.85,
+        "V2": 0.65,
+        "V1+aug": 0.8,
+        "V2+aug": 0.65
+      }
+    },
+    "Eclipta": {
+      "n": 20,
+      "recalls": {
+        "V0": 0.85,
+        "V1": 0.75,
+        "V2": 0.6,
+        "V1+aug": 0.75,
+        "V2+aug": 0.65
+      }
+    },
+    "Goosegrass": {
+      "n": 20,
+      "recalls": {
+        "V0": 0.3,
+        "V1": 0.8,
+        "V2": 0.65,
+        "V1+aug": 0.85,
+        "V2+aug": 0.65
+      }
+    },
+    "Morningglory": {
+      "n": 20,
+      "recalls": {
+        "V0": 0.4,
+        "V1": 0.65,
+        "V2": 0.5,
+        "V1+aug": 0.6,
+        "V2+aug": 0.45
+      }
+    },
+    "Nutsedge": {
+      "n": 20,
+      "recalls": {
+        "V0": 0.3,
+        "V1": 0.9,
+        "V2": 0.9,
+        "V1+aug": 0.9,
+        "V2+aug": 1.0
+      }
+    },
+    "PalmerAmaranth": {
+      "n": 20,
+      "recalls": {
+        "V0": 0.4,
+        "V1": 0.5,
+        "V2": 0.3,
+        "V1+aug": 0.45,
+        "V2+aug": 0.25
+      }
+    },
+    "Prickly Sida": {
+      "n": 20,
+      "recalls": {
+        "V0": 0.6,
+        "V1": 0.6,
+        "V2": 0.5,
+        "V1+aug": 0.6,
+        "V2+aug": 0.25
+      }
+    },
+    "Purslane": {
+      "n": 20,
+      "recalls": {
+        "V0": 0.55,
+        "V1": 0.5,
+        "V2": 0.55,
+        "V1+aug": 0.45,
+        "V2+aug": 0.5
+      }
+    },
+    "Ragweed": {
+      "n": 20,
+      "recalls": {
+        "V0": 0.05,
+        "V1": 0.15,
+        "V2": 0.05,
+        "V1+aug": 0.15,
+        "V2+aug": 0.0
+      }
+    },
+    "Sicklepod": {
+      "n": 20,
+      "recalls": {
+        "V0": 0.75,
+        "V1": 0.8,
+        "V2": 0.7,
+        "V1+aug": 0.75,
+        "V2+aug": 0.65
+      }
+    },
+    "SpottedSpurge": {
+      "n": 20,
+      "recalls": {
+        "V0": 0.9,
+        "V1": 1.0,
+        "V2": 1.0,
+        "V1+aug": 1.0,
+        "V2+aug": 0.9
+      }
+    },
+    "SpurredAnoda": {
+      "n": 20,
+      "recalls": {
+        "V0": 0.15,
+        "V1": 0.1,
+        "V2": 0.0,
+        "V1+aug": 0.0,
+        "V2+aug": 0.0
+      }
+    },
+    "Swinecress": {
+      "n": 20,
+      "recalls": {
+        "V0": 0.0,
+        "V1": 0.55,
+        "V2": 0.5,
+        "V1+aug": 0.35,
+        "V2+aug": 0.45
+      }
+    },
+    "Waterhemp": {
+      "n": 20,
+      "recalls": {
+        "V0": 0.55,
+        "V1": 0.75,
+        "V2": 0.4,
+        "V1+aug": 0.65,
+        "V2+aug": 0.5
+      }
+    }
+  },
+  "feature_shift_medians": {
+    "V0": {
+      "clean_crop": [
+        31.22967529296875,
+        56.9869384765625,
+        146.08172607421875,
+        0.30023193359375,
+        5.0,
+        4593.0,
+        891.343801101729,
+        0.07119380010522228,
+        0.1576018305713059
+      ],
+      "clean_weed": [
+        44.774810791015625,
+        37.03289794921875,
+        139.54608154296875,
+        0.109130859375,
+        44.5,
+        1400.0,
+        1454.0355582822458,
+        0.04640562564703782,
+        0.1613608889619493
+      ],
+      "external": [
+        34.01824951171875,
+        70.11526489257812,
+        154.52365112304688,
+        0.21173095703125,
+        20.0,
+        3303.75,
+        815.5385229052716,
+        0.07026559698735221,
+        0.15912034010570128
+      ]
+    },
+    "V2": {
+      "clean_crop": [
+        56.002630713581055,
+        91.03712939872541,
+        178.48129851799575,
+        0.30023193359375,
+        5.0,
+        4593.0,
+        436.5470568459139,
+        0.08380824892142417,
+        0.12429581386509941
+      ],
+      "clean_weed": [
+        54.944536936151664,
+        77.18380684711977,
+        150.61375212224107,
+        0.109130859375,
+        44.5,
+        1400.0,
+        955.500556790745,
+        0.053800575974994054,
+        0.10666818036051223
+      ],
+      "external": [
+        48.47180683043885,
+        102.36634405064642,
+        144.14580502968963,
+        0.21173095703125,
+        20.0,
+        3303.75,
+        329.7152242868459,
+        0.11470760458135128,
+        0.12057228295819074
+      ]
+    }
+  },
+  "phase2_gate_full": {
+    "V1": {
+      "K1": false,
+      "K2": true,
+      "K3": true,
+      "K4": true,
+      "K4_detail": "66.0% vs V0 44.0%, p=0.000",
+      "ALL_PASS": false
+    },
+    "V2": {
+      "K1": false,
+      "K2": true,
+      "K3": true,
+      "K4": true,
+      "K4_detail": "55.3% vs V0 44.0%, p=0.000",
+      "ALL_PASS": false
+    }
+  },
+  "phase2_recommendation": "KEEP_V0_REPORT_FINDINGS"
+}

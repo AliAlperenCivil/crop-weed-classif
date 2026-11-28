@@ -8,5 +8,6 @@ misclassified_examples/
 confusion_matrices.png
 reports/dedup_review.png
 reports/stress_examples/
+reports/masked_features_examples/
 tempCodeRunnerFile.py
 .vscode/
