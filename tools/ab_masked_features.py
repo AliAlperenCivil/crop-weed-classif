@@ -101,8 +101,52 @@ def load_or_extract_clean_features(
 
 
 # ---------------------------------------------------------------------------
-# Step 1: 10x5 Repeated Stratified CV (281 imgs) + 224/57 train/test
+# Step 1: 10x5 Repeated Stratified CV (Train-Only, 224 imgs) + 224/57 holdout
 # ---------------------------------------------------------------------------
+
+def _eval_threshold_sweep_train_cv(
+    X_train: np.ndarray,
+    y_train: np.ndarray,
+    splits: list,
+    seed: int,
+    thresholds: tuple[float, ...] = (0.50, 0.55, 0.60, 0.65, 0.70, 0.75, 0.80, 0.85),
+) -> list[dict]:
+    """Evaluate confidence thresholds strictly on 224-train out-of-fold probabilities (zero test leakage)."""
+    y_true_all, proba_all = [], []
+    for tr_idx, va_idx in splits:
+        clf = make_models(seed)["Random Forest"]
+        clf.fit(X_train[tr_idx], y_train[tr_idx])
+        y_true_all.append(y_train[va_idx])
+        proba_all.append(clf.predict_proba(X_train[va_idx]))
+
+    yt = np.concatenate(y_true_all)
+    pr = np.concatenate(proba_all)
+    pred = np.argmax(pr, axis=1)
+    conf = np.max(pr, axis=1)
+    n_crop = int(np.sum(yt == 0))
+    n_weed = int(np.sum(yt == 1))
+
+    rows = []
+    for thr in thresholds:
+        unk = conf < thr
+        cm = ~unk
+        n_conf = int(np.sum(cm))
+        cacc = float(np.mean(pred[cm] == yt[cm])) if n_conf > 0 else float("nan")
+        crop_fp = int(np.sum((yt == 0) & (pred == 1) & cm))
+        conf_weed_tp = int(np.sum((yt == 1) & (pred == 1) & cm))
+        rows.append(
+            {
+                "threshold": float(thr),
+                "n_total_oof": int(len(yt)),
+                "n_confident": n_conf,
+                "unknown_rate": float(np.mean(unk)),
+                "confident_acc": cacc,
+                "crop_fp_count": crop_fp,
+                "crop_fp_rate": float(crop_fp / n_crop) if n_crop else 0.0,
+                "confident_weed_recall": float(conf_weed_tp / n_weed) if n_weed else 0.0,
+            }
+        )
+    return rows
 
 def _eval_model_cv(model_name: str, X_all: np.ndarray, y_all: np.ndarray, splits: list, seed: int) -> dict:
     fold_acc, fold_bal, fold_f1, fold_cr, fold_wr, fold_unk, fold_cacc = [], [], [], [], [], [], []
@@ -503,7 +547,7 @@ def render_markdown(payload: dict) -> str:
         f"- **D4 invariance guard:** V0/V1/V2 color+GLCM exact (`max diff <= {max(v['max_color_glcm_diff'] for v in sc['d4_invariance'].values()):.2e}`), HOG rel diff `<= {max(v['max_hog_rel_diff'] for v in sc['d4_invariance'].values())*100:.2f}%`",
         f"- **Empty-mask fallback guard:** `{sc['empty_mask_fallback']}`",
         "",
-        "## 1. Internal Performance — 10×5 Repeated Stratified CV (All 281 Images) & 224/57 Holdout",
+        "## 1. Internal Performance — 10×5 Repeated Stratified CV (Train Only, n = 224) & 224/57 Holdout",
         "",
         "| Variant | Model | 10×5 CV Acc | 10×5 Macro-F1 | Δ F1 vs V0 (p_NB) | CV Crop Rec | CV Weed Rec | Unk @0.65 | Conf Acc | Holdout (57) Acc / F1 |",
         "| :--- | :--- | ---: | ---: | :---: | ---: | ---: | ---: | ---: | :---: |",
@@ -527,6 +571,22 @@ def render_markdown(payload: dict) -> str:
                 f"{cv_m['cv_crop_recall_mean']*100:.2f}% | {cv_m['cv_weed_recall_mean']*100:.2f}% | "
                 f"{unk_s} | {cacc_s} | "
                 f"{ho_m['raw_acc']*100:.2f}% ({ho_m['n_correct']}/57) / {ho_m['macro_f1']*100:.2f}% |"
+            )
+
+    if payload.get("threshold_sweep_train_cv"):
+        lines.extend([
+            "",
+            "### 1b. Confidence Threshold Risk–Coverage Sweep (V1 RF, Train-Only 10×5 Out-of-Fold, n = 224 / 2,240 preds)",
+            "",
+            "| Threshold | Unknown Rate | Confident Acc | Crop FP Rate (Sprayed) | Confident Weed Recall | Confident / Total |",
+            "| :---: | ---: | ---: | ---: | ---: | :---: |",
+        ])
+        for row in payload["threshold_sweep_train_cv"]:
+            mark = "**" if abs(row["threshold"] - CONFIDENCE_THRESHOLD) < 1e-9 else ""
+            lines.append(
+                f"| {mark}`{row['threshold']:.2f}`{mark} | {mark}{row['unknown_rate']*100:.1f}%{mark} | "
+                f"{mark}{row['confident_acc']*100:.2f}%{mark} | {mark}{row['crop_fp_rate']*100:.2f}% ({row['crop_fp_count']}){mark} | "
+                f"{mark}{row['confident_weed_recall']*100:.1f}%{mark} | {row['n_confident']}/{row['n_total_oof']} |"
             )
 
     lines.extend([
@@ -642,10 +702,10 @@ def main() -> None:
 
     feats = load_or_extract_clean_features(train_paths, test_paths, args.cache_dir / "dataset_clean_v012.npz")
 
-    # Step 1: 10x5 CV (281) + 224/57 holdout across 4 models x 3 variants
+    # Step 1: 10x5 CV strictly on 224-train + 224/57 holdout across 4 models x 3 variants
     n_repeats = 3 if args.quick else 10
     rskf = RepeatedStratifiedKFold(n_splits=5, n_repeats=n_repeats, random_state=args.seed)
-    splits = list(rskf.split(np.zeros(len(y_all)), y_all))
+    splits = list(rskf.split(np.zeros(len(y_train)), y_train))
     mean_n_val = float(np.mean([len(va) for _, va in splits]))
     mean_n_tr = float(np.mean([len(tr) for tr, _ in splits]))
 
@@ -654,12 +714,11 @@ def main() -> None:
     internal_holdout: dict[str, dict] = {}
     model_names = ["Random Forest", "Gradient Boosting", "Logistic Regression", "SVM (RBF)"]
 
-    print(f"[INFO] Running Step 1 ({n_repeats}x5 CV + 224/57 holdout across 3 variants x 4 models)...")
+    print(f"[INFO] Running Step 1 ({n_repeats}x5 CV on 224-train + 224/57 holdout across 3 variants x 4 models)...")
     for vname in ("V0", "V1", "V2"):
         X_tr, X_te = feats[f"{vname}_train"], feats[f"{vname}_test"]
-        X_all = np.vstack([X_tr, X_te])
         cv_out = Parallel(n_jobs=-1, prefer="threads")(
-            delayed(_eval_model_cv)(mn, X_all, y_all, splits, args.seed) for mn in model_names
+            delayed(_eval_model_cv)(mn, X_tr, y_train, splits, args.seed) for mn in model_names
         )
         internal_cv[vname] = {}
         internal_folds[vname] = {}
@@ -671,12 +730,15 @@ def main() -> None:
         rf_cv = internal_cv[vname]["Random Forest"]
         rf_ho = internal_holdout[vname]["Random Forest"]
         print(
-            f"  [{vname} RF] 10x5 CV: acc={rf_cv['cv_acc_mean']*100:.2f}% ± {rf_cv['cv_acc_std']*100:.2f}%, "
+            f"  [{vname} RF] 10x5 Train-CV (n=224): acc={rf_cv['cv_acc_mean']*100:.2f}% ± {rf_cv['cv_acc_std']*100:.2f}%, "
             f"F1={rf_cv['cv_macro_f1_mean']*100:.2f}%, WR={rf_cv['cv_weed_recall_mean']*100:.2f}% | "
             f"Holdout: {rf_ho['n_correct']}/57 ({rf_ho['raw_acc']*100:.2f}%)"
         )
 
     assert internal_holdout["V0"]["Random Forest"]["n_correct"] == 54, "V0 holdout sanity check failed (expected 54/57)"
+
+    print("[INFO] Running Step 1b (224-train out-of-fold confidence threshold sweep for V1 RF)...")
+    threshold_sweep_train_cv = _eval_threshold_sweep_train_cv(feats["V1_train"], y_train, splits, args.seed)
 
     paired_vs_v0: dict[str, dict] = {}
     for vname in ("V1", "V2"):
@@ -722,14 +784,14 @@ def main() -> None:
     fold_aug = {}
     if not args.no_augment:
         aug_feats = load_or_extract_aug_features(all_paths, args.cache_dir / "dataset_clean_aug_v12.npz")
-        print("[INFO] Running Step 4 (Fold-internal K=4 photometric augmentation CV for V1 & V2)...")
+        print("[INFO] Running Step 4 (Fold-internal K=4 photometric augmentation CV on 224-train for V1 & V2)...")
         for vname in ("V1", "V2"):
-            X_all = np.vstack([feats[f"{vname}_train"], feats[f"{vname}_test"]])
+            X_tr = feats[f"{vname}_train"]
             fold_aug[vname] = run_fold_internal_aug_cv(
                 vname,
-                X_all,
-                aug_feats[f"{vname}_aug"],
-                y_all,
+                X_tr,
+                aug_feats[f"{vname}_aug"][: len(y_train)],
+                y_train,
                 splits,
                 internal_folds[vname]["Random Forest"],
                 args.seed,
@@ -775,11 +837,13 @@ def main() -> None:
 
     payload = {
         "quick_mode": args.quick,
+        "cv_scope": "train_only_224",
         "seed": args.seed,
         "n_repeats": n_repeats,
         "n_perm": n_perm,
         "self_checks": self_checks,
         "internal_cv": internal_cv,
+        "threshold_sweep_train_cv": threshold_sweep_train_cv,
         "internal_holdout": internal_holdout,
         "paired_vs_v0": paired_vs_v0,
         "soil_hue_stress": soil_hue_stress,
