@@ -1,0 +1,98 @@
+{
+  "parity_max_abs_diff": 0.0,
+  "ablation": {
+    "stages": {
+      "A0_raw_hsv": {
+        "total_proposals": 15279,
+        "proposals_per_image": 68.21,
+        "gt_recall_iou30": 0.8491048593350383,
+        "gt_hit_iou30": 332,
+        "gt_recall_iou50": 0.7263427109974424,
+        "single_box_recall_iou30": 0.9662921348314607,
+        "multi_box_recall_iou30": 0.7511737089201878,
+        "k2a_split_ov": 18.28900255754476,
+        "k2b_fp_rate_iou30": 0.978401727861771,
+        "k2b_fp_rate_iou10": 0.9720531448393219,
+        "gt_zero_mask_px_count": 0,
+        "gt_zero_mask_px_rate": 0.0,
+        "gt_median_mask_frac": 0.39179147799837455
+      },
+      "A1_plus_open": {
+        "total_proposals": 3396,
+        "proposals_per_image": 15.161,
+        "gt_recall_iou30": 0.80306905370844,
+        "gt_hit_iou30": 314,
+        "gt_recall_iou50": 0.6419437340153452,
+        "single_box_recall_iou30": 0.9325842696629213,
+        "multi_box_recall_iou30": 0.6948356807511737,
+        "k2a_split_ov": 4.979539641943734,
+        "k2b_fp_rate_iou30": 0.9081272084805654,
+        "k2b_fp_rate_iou10": 0.875736160188457,
+        "gt_zero_mask_px_count": 0,
+        "gt_zero_mask_px_rate": 0.0,
+        "gt_median_mask_frac": 0.370719017484278
+      },
+      "A2_plus_close": {
+        "total_proposals": 1869,
+        "proposals_per_image": 8.344,
+        "gt_recall_iou30": 0.8542199488491049,
+        "gt_hit_iou30": 334,
+        "gt_recall_iou50": 0.710997442455243,
+        "single_box_recall_iou30": 0.9831460674157303,
+        "multi_box_recall_iou30": 0.7464788732394366,
+        "k2a_split_ov": 2.419437340153453,
+        "k2b_fp_rate_iou30": 0.8239700374531835,
+        "k2b_fp_rate_iou10": 0.7870518994114499,
+        "gt_zero_mask_px_count": 0,
+        "gt_zero_mask_px_rate": 0.0,
+        "gt_median_mask_frac": 0.3879161360742223
+      },
+      "A3_plus_min_area_0.3pct": {
+        "total_proposals": 526,
+        "proposals_per_image": 2.348,
+        "gt_recall_iou30": 0.6751918158567775,
+        "gt_hit_iou30": 264,
+        "gt_recall_iou50": 0.5959079283887468,
+        "single_box_recall_iou30": 0.9831460674157303,
+        "multi_box_recall_iou30": 0.41784037558685444,
+        "k2a_split_ov": 1.3379310344827586,
+        "k2b_fp_rate_iou30": 0.5076045627376425,
+        "k2b_fp_rate_iou10": 0.45627376425855515,
+        "gt_zero_mask_px_count": 0,
+        "gt_zero_mask_px_rate": 0.0,
+        "gt_median_mask_frac": 0.3879161360742223
+      }
+    },
+    "missed_a3_diagnostics": {
+      "n_missed_a3": 127,
+      "raw_hsv_green_zero": 0,
+      "raw_hsv_green_lt_5pct": 1,
+      "raw_hsv_green_5_to_20pct": 27,
+      "raw_hsv_green_ge_20pct": 99,
+      "median_raw_hsv_green_frac": 0.30408448516850445,
+      "median_a1_open_green_frac": 0.2501942501942502,
+      "wiped_by_morph_open_zero_after_open": 0,
+      "hit_at_A0_lost_at_A1_open": 10,
+      "hit_at_A1_lost_at_A2_close": 3,
+      "hit_at_A2_lost_at_A3_min_area": 70,
+      "never_hit_even_at_A0_raw": 45,
+      "gt_area_lt_0.3pct": 2,
+      "gt_area_0.3_to_1.0pct": 74,
+      "gt_area_ge_1.0pct": 51,
+      "median_gt_area_frac": 0.007678985595703125
+    }
+  },
+  "audit_meta": {
+    "seed": 42,
+    "fp_pool_size": 267,
+    "missed_pool_size": 127,
+    "fp_sheets": [
+      "C:\\Uygulamalar\\Code\\FloraScan-Workspace\\crop-weed-classif\\reports\\stage1b_audit\\fp_proposals_page1.png",
+      "C:\\Uygulamalar\\Code\\FloraScan-Workspace\\crop-weed-classif\\reports\\stage1b_audit\\fp_proposals_page2.png"
+    ],
+    "missed_sheets": [
+      "C:\\Uygulamalar\\Code\\FloraScan-Workspace\\crop-weed-classif\\reports\\stage1b_audit\\missed_gt_page1.png",
+      "C:\\Uygulamalar\\Code\\FloraScan-Workspace\\crop-weed-classif\\reports\\stage1b_audit\\missed_gt_page2.png"
+    ]
+  }
+}

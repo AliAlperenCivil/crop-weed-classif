@@ -1,0 +1,1257 @@
+{
+  "seed": 42,
+  "fp_pool_size": 267,
+  "missed_pool_size": 127,
+  "fp_sheets": [
+    "C:\\Uygulamalar\\Code\\FloraScan-Workspace\\crop-weed-classif\\reports\\stage1b_audit\\fp_proposals_page1.png",
+    "C:\\Uygulamalar\\Code\\FloraScan-Workspace\\crop-weed-classif\\reports\\stage1b_audit\\fp_proposals_page2.png"
+  ],
+  "missed_sheets": [
+    "C:\\Uygulamalar\\Code\\FloraScan-Workspace\\crop-weed-classif\\reports\\stage1b_audit\\missed_gt_page1.png",
+    "C:\\Uygulamalar\\Code\\FloraScan-Workspace\\crop-weed-classif\\reports\\stage1b_audit\\missed_gt_page2.png"
+  ],
+  "fp_samples": [
+    {
+      "img_idx": 16,
+      "filename": "agri_0_1878.jpeg",
+      "image_label": "crop",
+      "prop_idx": 1,
+      "box": [
+        463,
+        53,
+        512,
+        104
+      ],
+      "best_iou": 0.0062,
+      "area_pct": 0.953,
+      "audit_id": 1
+    },
+    {
+      "img_idx": 20,
+      "filename": "agri_0_2095.jpeg",
+      "image_label": "crop",
+      "prop_idx": 1,
+      "box": [
+        0,
+        310,
+        104,
+        501
+      ],
+      "best_iou": 0.0549,
+      "area_pct": 7.578,
+      "audit_id": 2
+    },
+    {
+      "img_idx": 24,
+      "filename": "agri_0_2471.jpeg",
+      "image_label": "crop",
+      "prop_idx": 1,
+      "box": [
+        147,
+        0,
+        254,
+        88
+      ],
+      "best_iou": 0.037,
+      "area_pct": 3.592,
+      "audit_id": 3
+    },
+    {
+      "img_idx": 24,
+      "filename": "agri_0_2471.jpeg",
+      "image_label": "crop",
+      "prop_idx": 2,
+      "box": [
+        54,
+        0,
+        127,
+        38
+      ],
+      "best_iou": 0.008,
+      "area_pct": 1.058,
+      "audit_id": 4
+    },
+    {
+      "img_idx": 37,
+      "filename": "agri_0_3706.jpeg",
+      "image_label": "crop",
+      "prop_idx": 1,
+      "box": [
+        106,
+        0,
+        285,
+        95
+      ],
+      "best_iou": 0.026,
+      "area_pct": 6.487,
+      "audit_id": 5
+    },
+    {
+      "img_idx": 58,
+      "filename": "agri_0_4586.jpeg",
+      "image_label": "crop",
+      "prop_idx": 1,
+      "box": [
+        34,
+        490,
+        103,
+        512
+      ],
+      "best_iou": 0.0,
+      "area_pct": 0.579,
+      "audit_id": 6
+    },
+    {
+      "img_idx": 60,
+      "filename": "agri_0_4838.jpeg",
+      "image_label": "crop",
+      "prop_idx": 1,
+      "box": [
+        0,
+        401,
+        77,
+        512
+      ],
+      "best_iou": 0.0081,
+      "area_pct": 3.26,
+      "audit_id": 7
+    },
+    {
+      "img_idx": 71,
+      "filename": "agri_0_5350.jpeg",
+      "image_label": "crop",
+      "prop_idx": 2,
+      "box": [
+        0,
+        302,
+        35,
+        369
+      ],
+      "best_iou": 0.0098,
+      "area_pct": 0.895,
+      "audit_id": 8
+    },
+    {
+      "img_idx": 101,
+      "filename": "agri_0_665.jpeg",
+      "image_label": "crop",
+      "prop_idx": 1,
+      "box": [
+        32,
+        15,
+        126,
+        63
+      ],
+      "best_iou": 0.0016,
+      "area_pct": 1.721,
+      "audit_id": 9
+    },
+    {
+      "img_idx": 124,
+      "filename": "agri_0_8104.jpeg",
+      "image_label": "crop",
+      "prop_idx": 1,
+      "box": [
+        428,
+        0,
+        512,
+        111
+      ],
+      "best_iou": 0.0,
+      "area_pct": 3.557,
+      "audit_id": 10
+    },
+    {
+      "img_idx": 134,
+      "filename": "agri_0_8556.jpeg",
+      "image_label": "crop",
+      "prop_idx": 1,
+      "box": [
+        244,
+        0,
+        314,
+        60
+      ],
+      "best_iou": 0.0,
+      "area_pct": 1.602,
+      "audit_id": 11
+    },
+    {
+      "img_idx": 136,
+      "filename": "agri_0_8700.jpeg",
+      "image_label": "crop",
+      "prop_idx": 1,
+      "box": [
+        206,
+        420,
+        291,
+        512
+      ],
+      "best_iou": 0.0,
+      "area_pct": 2.983,
+      "audit_id": 12
+    },
+    {
+      "img_idx": 137,
+      "filename": "agri_0_8783.jpeg",
+      "image_label": "crop",
+      "prop_idx": 1,
+      "box": [
+        0,
+        6,
+        34,
+        102
+      ],
+      "best_iou": 0.0006,
+      "area_pct": 1.245,
+      "audit_id": 13
+    },
+    {
+      "img_idx": 147,
+      "filename": "agri_0_9297.jpeg",
+      "image_label": "crop",
+      "prop_idx": 1,
+      "box": [
+        0,
+        455,
+        57,
+        512
+      ],
+      "best_iou": 0.0182,
+      "area_pct": 1.239,
+      "audit_id": 14
+    },
+    {
+      "img_idx": 148,
+      "filename": "agri_0_9451.jpeg",
+      "image_label": "crop",
+      "prop_idx": 3,
+      "box": [
+        0,
+        0,
+        129,
+        66
+      ],
+      "best_iou": 0.0,
+      "area_pct": 3.248,
+      "audit_id": 15
+    },
+    {
+      "img_idx": 149,
+      "filename": "agri_0_9498.jpeg",
+      "image_label": "crop",
+      "prop_idx": 2,
+      "box": [
+        0,
+        0,
+        90,
+        84
+      ],
+      "best_iou": 0.0207,
+      "area_pct": 2.884,
+      "audit_id": 16
+    },
+    {
+      "img_idx": 156,
+      "filename": "agri_0_9714.jpeg",
+      "image_label": "crop",
+      "prop_idx": 1,
+      "box": [
+        0,
+        179,
+        75,
+        311
+      ],
+      "best_iou": 0.0049,
+      "area_pct": 3.777,
+      "audit_id": 17
+    },
+    {
+      "img_idx": 156,
+      "filename": "agri_0_9714.jpeg",
+      "image_label": "crop",
+      "prop_idx": 2,
+      "box": [
+        0,
+        113,
+        70,
+        168
+      ],
+      "best_iou": 0.0006,
+      "area_pct": 1.469,
+      "audit_id": 18
+    },
+    {
+      "img_idx": 165,
+      "filename": "agri_0_248.jpeg",
+      "image_label": "weed",
+      "prop_idx": 1,
+      "box": [
+        229,
+        155,
+        285,
+        203
+      ],
+      "best_iou": 0.0304,
+      "area_pct": 1.025,
+      "audit_id": 19
+    },
+    {
+      "img_idx": 170,
+      "filename": "agri_0_3556.jpeg",
+      "image_label": "weed",
+      "prop_idx": 1,
+      "box": [
+        359,
+        445,
+        415,
+        495
+      ],
+      "best_iou": 0.0,
+      "area_pct": 1.068,
+      "audit_id": 20
+    },
+    {
+      "img_idx": 174,
+      "filename": "agri_0_3900.jpeg",
+      "image_label": "weed",
+      "prop_idx": 1,
+      "box": [
+        354,
+        372,
+        512,
+        494
+      ],
+      "best_iou": 0.0779,
+      "area_pct": 7.353,
+      "audit_id": 21
+    },
+    {
+      "img_idx": 177,
+      "filename": "agri_0_4240.jpeg",
+      "image_label": "weed",
+      "prop_idx": 6,
+      "box": [
+        9,
+        9,
+        84,
+        62
+      ],
+      "best_iou": 0.0,
+      "area_pct": 1.516,
+      "audit_id": 22
+    },
+    {
+      "img_idx": 178,
+      "filename": "agri_0_4300.jpeg",
+      "image_label": "weed",
+      "prop_idx": 1,
+      "box": [
+        447,
+        444,
+        512,
+        512
+      ],
+      "best_iou": 0.0046,
+      "area_pct": 1.686,
+      "audit_id": 23
+    },
+    {
+      "img_idx": 180,
+      "filename": "agri_0_4684.jpeg",
+      "image_label": "weed",
+      "prop_idx": 4,
+      "box": [
+        201,
+        206,
+        292,
+        257
+      ],
+      "best_iou": 0.1129,
+      "area_pct": 1.77,
+      "audit_id": 24
+    },
+    {
+      "img_idx": 181,
+      "filename": "agri_0_4753.jpeg",
+      "image_label": "weed",
+      "prop_idx": 4,
+      "box": [
+        129,
+        277,
+        169,
+        328
+      ],
+      "best_iou": 0.0,
+      "area_pct": 0.778,
+      "audit_id": 25
+    },
+    {
+      "img_idx": 182,
+      "filename": "agri_0_4811.jpeg",
+      "image_label": "weed",
+      "prop_idx": 2,
+      "box": [
+        226,
+        395,
+        345,
+        478
+      ],
+      "best_iou": 0.0833,
+      "area_pct": 3.768,
+      "audit_id": 26
+    },
+    {
+      "img_idx": 182,
+      "filename": "agri_0_4811.jpeg",
+      "image_label": "weed",
+      "prop_idx": 3,
+      "box": [
+        135,
+        182,
+        292,
+        245
+      ],
+      "best_iou": 0.0892,
+      "area_pct": 3.773,
+      "audit_id": 27
+    },
+    {
+      "img_idx": 185,
+      "filename": "agri_0_5169.jpeg",
+      "image_label": "weed",
+      "prop_idx": 2,
+      "box": [
+        30,
+        36,
+        162,
+        134
+      ],
+      "best_iou": 0.1628,
+      "area_pct": 4.935,
+      "audit_id": 28
+    },
+    {
+      "img_idx": 195,
+      "filename": "agri_0_6013.jpeg",
+      "image_label": "weed",
+      "prop_idx": 2,
+      "box": [
+        0,
+        174,
+        141,
+        259
+      ],
+      "best_iou": 0.0649,
+      "area_pct": 4.572,
+      "audit_id": 29
+    },
+    {
+      "img_idx": 197,
+      "filename": "agri_0_6094.jpeg",
+      "image_label": "weed",
+      "prop_idx": 2,
+      "box": [
+        245,
+        461,
+        297,
+        512
+      ],
+      "best_iou": 0.0,
+      "area_pct": 1.012,
+      "audit_id": 30
+    },
+    {
+      "img_idx": 199,
+      "filename": "agri_0_6468.jpeg",
+      "image_label": "weed",
+      "prop_idx": 1,
+      "box": [
+        68,
+        212,
+        137,
+        253
+      ],
+      "best_iou": 0.026,
+      "area_pct": 1.079,
+      "audit_id": 31
+    },
+    {
+      "img_idx": 200,
+      "filename": "agri_0_6713.jpeg",
+      "image_label": "weed",
+      "prop_idx": 6,
+      "box": [
+        0,
+        0,
+        95,
+        51
+      ],
+      "best_iou": 0.0,
+      "area_pct": 1.848,
+      "audit_id": 32
+    },
+    {
+      "img_idx": 200,
+      "filename": "agri_0_6713.jpeg",
+      "image_label": "weed",
+      "prop_idx": 9,
+      "box": [
+        270,
+        309,
+        330,
+        365
+      ],
+      "best_iou": 0.0367,
+      "area_pct": 1.282,
+      "audit_id": 33
+    },
+    {
+      "img_idx": 207,
+      "filename": "agri_0_7675.jpeg",
+      "image_label": "weed",
+      "prop_idx": 3,
+      "box": [
+        457,
+        135,
+        512,
+        185
+      ],
+      "best_iou": 0.0,
+      "area_pct": 1.049,
+      "audit_id": 34
+    },
+    {
+      "img_idx": 208,
+      "filename": "agri_0_7806.jpeg",
+      "image_label": "weed",
+      "prop_idx": 5,
+      "box": [
+        21,
+        0,
+        76,
+        73
+      ],
+      "best_iou": 0.0,
+      "area_pct": 1.532,
+      "audit_id": 35
+    },
+    {
+      "img_idx": 210,
+      "filename": "agri_0_7869.jpeg",
+      "image_label": "weed",
+      "prop_idx": 1,
+      "box": [
+        423,
+        100,
+        512,
+        135
+      ],
+      "best_iou": 0.0247,
+      "area_pct": 1.188,
+      "audit_id": 36
+    },
+    {
+      "img_idx": 211,
+      "filename": "agri_0_7942.jpeg",
+      "image_label": "weed",
+      "prop_idx": 2,
+      "box": [
+        404,
+        28,
+        512,
+        109
+      ],
+      "best_iou": 0.0,
+      "area_pct": 3.337,
+      "audit_id": 37
+    },
+    {
+      "img_idx": 214,
+      "filename": "agri_0_8168.jpeg",
+      "image_label": "weed",
+      "prop_idx": 4,
+      "box": [
+        337,
+        337,
+        426,
+        362
+      ],
+      "best_iou": 0.0,
+      "area_pct": 0.849,
+      "audit_id": 38
+    },
+    {
+      "img_idx": 215,
+      "filename": "agri_0_8269.jpeg",
+      "image_label": "weed",
+      "prop_idx": 2,
+      "box": [
+        452,
+        371,
+        512,
+        512
+      ],
+      "best_iou": 0.0,
+      "area_pct": 3.227,
+      "audit_id": 39
+    },
+    {
+      "img_idx": 221,
+      "filename": "agri_0_9260.jpeg",
+      "image_label": "weed",
+      "prop_idx": 3,
+      "box": [
+        311,
+        3,
+        382,
+        102
+      ],
+      "best_iou": 0.0,
+      "area_pct": 2.681,
+      "audit_id": 40
+    }
+  ],
+  "missed_samples": [
+    {
+      "img_idx": 6,
+      "filename": "agri_0_1332.jpeg",
+      "image_label": "crop",
+      "gt_idx": 2,
+      "gt_label": "crop",
+      "box": [
+        389,
+        157,
+        511,
+        277
+      ],
+      "best_iou": 0.2809,
+      "area_pct": 5.585,
+      "audit_id": 1
+    },
+    {
+      "img_idx": 15,
+      "filename": "agri_0_1852.jpeg",
+      "image_label": "crop",
+      "gt_idx": 5,
+      "gt_label": "crop",
+      "box": [
+        323,
+        142,
+        352,
+        185
+      ],
+      "best_iou": 0.0,
+      "area_pct": 0.476,
+      "audit_id": 2
+    },
+    {
+      "img_idx": 15,
+      "filename": "agri_0_1852.jpeg",
+      "image_label": "crop",
+      "gt_idx": 10,
+      "gt_label": "crop",
+      "box": [
+        78,
+        264,
+        123,
+        313
+      ],
+      "best_iou": 0.0,
+      "area_pct": 0.841,
+      "audit_id": 3
+    },
+    {
+      "img_idx": 34,
+      "filename": "agri_0_3439.jpeg",
+      "image_label": "crop",
+      "gt_idx": 3,
+      "gt_label": "crop",
+      "box": [
+        376,
+        239,
+        412,
+        279
+      ],
+      "best_iou": 0.0,
+      "area_pct": 0.549,
+      "audit_id": 4
+    },
+    {
+      "img_idx": 34,
+      "filename": "agri_0_3439.jpeg",
+      "image_label": "crop",
+      "gt_idx": 4,
+      "gt_label": "crop",
+      "box": [
+        359,
+        301,
+        403,
+        331
+      ],
+      "best_iou": 0.0,
+      "area_pct": 0.504,
+      "audit_id": 5
+    },
+    {
+      "img_idx": 34,
+      "filename": "agri_0_3439.jpeg",
+      "image_label": "crop",
+      "gt_idx": 10,
+      "gt_label": "crop",
+      "box": [
+        80,
+        370,
+        119,
+        404
+      ],
+      "best_iou": 0.0,
+      "area_pct": 0.506,
+      "audit_id": 6
+    },
+    {
+      "img_idx": 38,
+      "filename": "agri_0_3720.jpeg",
+      "image_label": "crop",
+      "gt_idx": 4,
+      "gt_label": "crop",
+      "box": [
+        111,
+        206,
+        169,
+        255
+      ],
+      "best_iou": 0.0,
+      "area_pct": 1.084,
+      "audit_id": 7
+    },
+    {
+      "img_idx": 40,
+      "filename": "agri_0_3964.jpeg",
+      "image_label": "crop",
+      "gt_idx": 1,
+      "gt_label": "crop",
+      "box": [
+        323,
+        80,
+        355,
+        115
+      ],
+      "best_iou": 0.0,
+      "area_pct": 0.427,
+      "audit_id": 8
+    },
+    {
+      "img_idx": 40,
+      "filename": "agri_0_3964.jpeg",
+      "image_label": "crop",
+      "gt_idx": 7,
+      "gt_label": "crop",
+      "box": [
+        406,
+        263,
+        439,
+        307
+      ],
+      "best_iou": 0.0,
+      "area_pct": 0.554,
+      "audit_id": 9
+    },
+    {
+      "img_idx": 40,
+      "filename": "agri_0_3964.jpeg",
+      "image_label": "crop",
+      "gt_idx": 9,
+      "gt_label": "crop",
+      "box": [
+        24,
+        250,
+        78,
+        292
+      ],
+      "best_iou": 0.0,
+      "area_pct": 0.865,
+      "audit_id": 10
+    },
+    {
+      "img_idx": 40,
+      "filename": "agri_0_3964.jpeg",
+      "image_label": "crop",
+      "gt_idx": 10,
+      "gt_label": "crop",
+      "box": [
+        37,
+        362,
+        77,
+        396
+      ],
+      "best_iou": 0.0,
+      "area_pct": 0.519,
+      "audit_id": 11
+    },
+    {
+      "img_idx": 72,
+      "filename": "agri_0_5370.jpeg",
+      "image_label": "crop",
+      "gt_idx": 2,
+      "gt_label": "crop",
+      "box": [
+        1,
+        77,
+        161,
+        380
+      ],
+      "best_iou": 0.2466,
+      "area_pct": 18.494,
+      "audit_id": 12
+    },
+    {
+      "img_idx": 73,
+      "filename": "agri_0_5401.jpeg",
+      "image_label": "crop",
+      "gt_idx": 3,
+      "gt_label": "crop",
+      "box": [
+        445,
+        116,
+        490,
+        179
+      ],
+      "best_iou": 0.0,
+      "area_pct": 1.081,
+      "audit_id": 13
+    },
+    {
+      "img_idx": 91,
+      "filename": "agri_0_6196.jpeg",
+      "image_label": "crop",
+      "gt_idx": 6,
+      "gt_label": "crop",
+      "box": [
+        330,
+        263,
+        369,
+        299
+      ],
+      "best_iou": 0.0,
+      "area_pct": 0.536,
+      "audit_id": 14
+    },
+    {
+      "img_idx": 97,
+      "filename": "agri_0_6440.jpeg",
+      "image_label": "crop",
+      "gt_idx": 1,
+      "gt_label": "crop",
+      "box": [
+        154,
+        293,
+        512,
+        500
+      ],
+      "best_iou": 0.2827,
+      "area_pct": 28.269,
+      "audit_id": 15
+    },
+    {
+      "img_idx": 98,
+      "filename": "agri_0_6461.jpeg",
+      "image_label": "crop",
+      "gt_idx": 5,
+      "gt_label": "crop",
+      "box": [
+        318,
+        24,
+        354,
+        129
+      ],
+      "best_iou": 0.0,
+      "area_pct": 1.442,
+      "audit_id": 16
+    },
+    {
+      "img_idx": 98,
+      "filename": "agri_0_6461.jpeg",
+      "image_label": "crop",
+      "gt_idx": 8,
+      "gt_label": "crop",
+      "box": [
+        39,
+        179,
+        85,
+        220
+      ],
+      "best_iou": 0.0,
+      "area_pct": 0.719,
+      "audit_id": 17
+    },
+    {
+      "img_idx": 100,
+      "filename": "agri_0_6572.jpeg",
+      "image_label": "crop",
+      "gt_idx": 1,
+      "gt_label": "crop",
+      "box": [
+        331,
+        112,
+        433,
+        194
+      ],
+      "best_iou": 0.0,
+      "area_pct": 3.191,
+      "audit_id": 18
+    },
+    {
+      "img_idx": 100,
+      "filename": "agri_0_6572.jpeg",
+      "image_label": "crop",
+      "gt_idx": 2,
+      "gt_label": "crop",
+      "box": [
+        256,
+        63,
+        291,
+        136
+      ],
+      "best_iou": 0.0,
+      "area_pct": 0.975,
+      "audit_id": 19
+    },
+    {
+      "img_idx": 100,
+      "filename": "agri_0_6572.jpeg",
+      "image_label": "crop",
+      "gt_idx": 4,
+      "gt_label": "crop",
+      "box": [
+        120,
+        327,
+        162,
+        366
+      ],
+      "best_iou": 0.0,
+      "area_pct": 0.625,
+      "audit_id": 20
+    },
+    {
+      "img_idx": 100,
+      "filename": "agri_0_6572.jpeg",
+      "image_label": "crop",
+      "gt_idx": 6,
+      "gt_label": "crop",
+      "box": [
+        310,
+        371,
+        371,
+        405
+      ],
+      "best_iou": 0.0,
+      "area_pct": 0.791,
+      "audit_id": 21
+    },
+    {
+      "img_idx": 114,
+      "filename": "agri_0_7668.jpeg",
+      "image_label": "crop",
+      "gt_idx": 0,
+      "gt_label": "crop",
+      "box": [
+        160,
+        123,
+        203,
+        162
+      ],
+      "best_iou": 0.0,
+      "area_pct": 0.64,
+      "audit_id": 22
+    },
+    {
+      "img_idx": 114,
+      "filename": "agri_0_7668.jpeg",
+      "image_label": "crop",
+      "gt_idx": 2,
+      "gt_label": "crop",
+      "box": [
+        119,
+        116,
+        152,
+        149
+      ],
+      "best_iou": 0.0,
+      "area_pct": 0.415,
+      "audit_id": 23
+    },
+    {
+      "img_idx": 114,
+      "filename": "agri_0_7668.jpeg",
+      "image_label": "crop",
+      "gt_idx": 3,
+      "gt_label": "crop",
+      "box": [
+        334,
+        90,
+        374,
+        128
+      ],
+      "best_iou": 0.0,
+      "area_pct": 0.58,
+      "audit_id": 24
+    },
+    {
+      "img_idx": 114,
+      "filename": "agri_0_7668.jpeg",
+      "image_label": "crop",
+      "gt_idx": 6,
+      "gt_label": "crop",
+      "box": [
+        128,
+        224,
+        164,
+        259
+      ],
+      "best_iou": 0.0,
+      "area_pct": 0.481,
+      "audit_id": 25
+    },
+    {
+      "img_idx": 114,
+      "filename": "agri_0_7668.jpeg",
+      "image_label": "crop",
+      "gt_idx": 7,
+      "gt_label": "crop",
+      "box": [
+        187,
+        252,
+        223,
+        287
+      ],
+      "best_iou": 0.0,
+      "area_pct": 0.481,
+      "audit_id": 26
+    },
+    {
+      "img_idx": 114,
+      "filename": "agri_0_7668.jpeg",
+      "image_label": "crop",
+      "gt_idx": 9,
+      "gt_label": "crop",
+      "box": [
+        287,
+        277,
+        319,
+        305
+      ],
+      "best_iou": 0.0,
+      "area_pct": 0.342,
+      "audit_id": 27
+    },
+    {
+      "img_idx": 114,
+      "filename": "agri_0_7668.jpeg",
+      "image_label": "crop",
+      "gt_idx": 11,
+      "gt_label": "crop",
+      "box": [
+        341,
+        427,
+        379,
+        469
+      ],
+      "best_iou": 0.0,
+      "area_pct": 0.609,
+      "audit_id": 28
+    },
+    {
+      "img_idx": 117,
+      "filename": "agri_0_7838.jpeg",
+      "image_label": "crop",
+      "gt_idx": 0,
+      "gt_label": "crop",
+      "box": [
+        239,
+        80,
+        293,
+        131
+      ],
+      "best_iou": 0.0,
+      "area_pct": 1.051,
+      "audit_id": 29
+    },
+    {
+      "img_idx": 117,
+      "filename": "agri_0_7838.jpeg",
+      "image_label": "crop",
+      "gt_idx": 1,
+      "gt_label": "crop",
+      "box": [
+        179,
+        120,
+        208,
+        142
+      ],
+      "best_iou": 0.0,
+      "area_pct": 0.243,
+      "audit_id": 30
+    },
+    {
+      "img_idx": 117,
+      "filename": "agri_0_7838.jpeg",
+      "image_label": "crop",
+      "gt_idx": 3,
+      "gt_label": "crop",
+      "box": [
+        182,
+        12,
+        220,
+        35
+      ],
+      "best_iou": 0.0,
+      "area_pct": 0.333,
+      "audit_id": 31
+    },
+    {
+      "img_idx": 117,
+      "filename": "agri_0_7838.jpeg",
+      "image_label": "crop",
+      "gt_idx": 4,
+      "gt_label": "crop",
+      "box": [
+        371,
+        22,
+        406,
+        55
+      ],
+      "best_iou": 0.0,
+      "area_pct": 0.441,
+      "audit_id": 32
+    },
+    {
+      "img_idx": 130,
+      "filename": "agri_0_838.jpeg",
+      "image_label": "crop",
+      "gt_idx": 1,
+      "gt_label": "crop",
+      "box": [
+        20,
+        94,
+        161,
+        211
+      ],
+      "best_iou": 0.069,
+      "area_pct": 6.293,
+      "audit_id": 33
+    },
+    {
+      "img_idx": 142,
+      "filename": "agri_0_8980.jpeg",
+      "image_label": "crop",
+      "gt_idx": 0,
+      "gt_label": "crop",
+      "box": [
+        66,
+        103,
+        112,
+        138
+      ],
+      "best_iou": 0.0,
+      "area_pct": 0.614,
+      "audit_id": 34
+    },
+    {
+      "img_idx": 142,
+      "filename": "agri_0_8980.jpeg",
+      "image_label": "crop",
+      "gt_idx": 1,
+      "gt_label": "crop",
+      "box": [
+        263,
+        33,
+        314,
+        119
+      ],
+      "best_iou": 0.0,
+      "area_pct": 1.673,
+      "audit_id": 35
+    },
+    {
+      "img_idx": 142,
+      "filename": "agri_0_8980.jpeg",
+      "image_label": "crop",
+      "gt_idx": 12,
+      "gt_label": "crop",
+      "box": [
+        5,
+        365,
+        41,
+        400
+      ],
+      "best_iou": 0.0,
+      "area_pct": 0.481,
+      "audit_id": 36
+    },
+    {
+      "img_idx": 142,
+      "filename": "agri_0_8980.jpeg",
+      "image_label": "crop",
+      "gt_idx": 13,
+      "gt_label": "crop",
+      "box": [
+        102,
+        75,
+        145,
+        99
+      ],
+      "best_iou": 0.0,
+      "area_pct": 0.394,
+      "audit_id": 37
+    },
+    {
+      "img_idx": 142,
+      "filename": "agri_0_8980.jpeg",
+      "image_label": "crop",
+      "gt_idx": 14,
+      "gt_label": "crop",
+      "box": [
+        145,
+        62,
+        182,
+        113
+      ],
+      "best_iou": 0.0,
+      "area_pct": 0.72,
+      "audit_id": 38
+    },
+    {
+      "img_idx": 162,
+      "filename": "agri_0_1192.jpeg",
+      "image_label": "weed",
+      "gt_idx": 1,
+      "gt_label": "weed",
+      "box": [
+        86,
+        33,
+        260,
+        245
+      ],
+      "best_iou": 0.0,
+      "area_pct": 14.072,
+      "audit_id": 39
+    },
+    {
+      "img_idx": 187,
+      "filename": "agri_0_5243.jpeg",
+      "image_label": "weed",
+      "gt_idx": 1,
+      "gt_label": "weed",
+      "box": [
+        29,
+        35,
+        357,
+        213
+      ],
+      "best_iou": 0.1727,
+      "area_pct": 22.272,
+      "audit_id": 40
+    }
+  ]
+}
