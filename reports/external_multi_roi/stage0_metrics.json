@@ -1,0 +1,842 @@
+{
+  "meta": {
+    "ACRE": {
+      "missing_files": 0,
+      "unexpected_cats": [],
+      "split_dictionary_batch_leakage": {
+        "train": {
+          "n_images": 700,
+          "n_batches": 10
+        },
+        "test_final": {
+          "n_images": 200,
+          "n_batches": 10
+        },
+        "test_dev": {
+          "n_images": 100,
+          "n_batches": 10
+        }
+      }
+    },
+    "Mendeley": {
+      "missing_labels": 0,
+      "bad_lines": 0,
+      "classes": [
+        "Blackbean",
+        "Canola",
+        "Corn",
+        "Field Pea",
+        "Flax",
+        "Horseweed",
+        "Kochia",
+        "Lentil",
+        "Ragweed",
+        "Redroot Pigweed",
+        "Soybean",
+        "Sugar beet",
+        "Waterhemp"
+      ]
+    },
+    "runtime_s": 141.82
+  },
+  "results": {
+    "datasets": {
+      "ACRE": {
+        "geometry": {
+          "n_images": 1000,
+          "median_res": "2046x1080",
+          "n_boxes": 56530,
+          "n_crop_boxes": 5995,
+          "n_weed_boxes": 50535,
+          "crop_box_pct": 10.6,
+          "weed_box_pct": 89.4,
+          "boxes_mean": 56.53,
+          "boxes_median": 46.0,
+          "boxes_p90": 113.1,
+          "boxes_max": 295,
+          "n_mixed_frames": 989,
+          "mixed_frame_pct": 98.9,
+          "n_crop_only_frames": 1,
+          "n_weed_only_frames": 8,
+          "n_empty_frames": 2,
+          "any_overlap_10_pct": 17.99,
+          "any_overlap_25_pct": 3.09,
+          "cross_touch_gt0_pct": 22.17,
+          "cross_overlap_10_pct": 2.33,
+          "crop_touched_by_weed_10_pct": 10.89,
+          "native_lt20_pct": 5.93,
+          "native_lt32_pct": 22.27,
+          "s640_lt20_pct": 68.7,
+          "s640_lt32_pct": 85.68,
+          "est_pi_ms_mean_gt": 4855.4,
+          "est_pi_ms_p90_gt": 9714.2,
+          "n_batches": 10,
+          "burst_info": {},
+          "top_crop_species": {
+            "haricot": 4119,
+            "mais": 1821,
+            "None": 26,
+            "feverole": 19,
+            "inconnu": 5
+          },
+          "top_weed_species": {
+            "chenopode": 46638,
+            "ray-grass": 1002,
+            "matricaire": 954,
+            "inconnu": 856,
+            "moutarde": 710
+          }
+        }
+      },
+      "Mendeley": {
+        "geometry": {
+          "n_images": 1120,
+          "median_res": "5105x4639",
+          "n_boxes": 17693,
+          "n_crop_boxes": 14019,
+          "n_weed_boxes": 3674,
+          "crop_box_pct": 79.23,
+          "weed_box_pct": 20.77,
+          "boxes_mean": 15.8,
+          "boxes_median": 14.0,
+          "boxes_p90": 28.0,
+          "boxes_max": 59,
+          "n_mixed_frames": 1087,
+          "mixed_frame_pct": 97.05,
+          "n_crop_only_frames": 33,
+          "n_weed_only_frames": 0,
+          "n_empty_frames": 0,
+          "any_overlap_10_pct": 9.22,
+          "any_overlap_25_pct": 0.88,
+          "cross_touch_gt0_pct": 1.8,
+          "cross_overlap_10_pct": 0.0,
+          "crop_touched_by_weed_10_pct": 0.0,
+          "native_lt20_pct": 0.0,
+          "native_lt32_pct": 0.0,
+          "s640_lt20_pct": 11.86,
+          "s640_lt32_pct": 26.69,
+          "est_pi_ms_mean_gt": 1356.8,
+          "est_pi_ms_p90_gt": 2404.9,
+          "n_batches": 8,
+          "burst_info": {
+            "n_timestamped": 1120,
+            "median_dt_s": 2.96,
+            "p90_dt_s": 44.58,
+            "sessions_gap_10s": 328,
+            "sessions_gap_30s": 169,
+            "sessions_gap_120s": 37,
+            "sessions_gap_600s": 7
+          },
+          "top_crop_species": {
+            "Soybean": 2877,
+            "Blackbean": 1970,
+            "Canola": 1804,
+            "Flax": 1745,
+            "Lentil": 1706
+          },
+          "top_weed_species": {
+            "Ragweed": 1086,
+            "Kochia": 851,
+            "Waterhemp": 695,
+            "Redroot Pigweed": 635,
+            "Horseweed": 407
+          }
+        }
+      }
+    },
+    "subsets": {
+      "ACRE/Bean": {
+        "geometry": {
+          "n_images": 500,
+          "median_res": "2046x1080",
+          "n_boxes": 35279,
+          "n_crop_boxes": 4160,
+          "n_weed_boxes": 31119,
+          "crop_box_pct": 11.79,
+          "weed_box_pct": 88.21,
+          "boxes_mean": 70.56,
+          "boxes_median": 62.0,
+          "boxes_p90": 126.1,
+          "boxes_max": 239,
+          "n_mixed_frames": 491,
+          "mixed_frame_pct": 98.2,
+          "n_crop_only_frames": 0,
+          "n_weed_only_frames": 7,
+          "n_empty_frames": 2,
+          "any_overlap_10_pct": 18.32,
+          "any_overlap_25_pct": 2.54,
+          "cross_touch_gt0_pct": 20.62,
+          "cross_overlap_10_pct": 3.25,
+          "crop_touched_by_weed_10_pct": 13.61,
+          "native_lt20_pct": 4.42,
+          "native_lt32_pct": 19.88,
+          "s640_lt20_pct": 65.74,
+          "s640_lt32_pct": 83.65,
+          "est_pi_ms_mean_gt": 6060.2,
+          "est_pi_ms_p90_gt": 10830.7,
+          "n_batches": 5,
+          "burst_info": {},
+          "top_crop_species": {
+            "haricot": 4104,
+            "None": 21,
+            "feverole": 16,
+            "mais": 12,
+            "pois": 4
+          },
+          "top_weed_species": {
+            "chenopode": 28850,
+            "ray-grass": 550,
+            "moutarde": 520,
+            "inconnu": 501,
+            "matricaire": 458
+          }
+        },
+        "pixel_sample": {
+          "n_pixel_sampled": 25,
+          "mean_green_ratio_pct": 10.1,
+          "total_green_comps": 207,
+          "unmatched_green_comp_pct": 0.0,
+          "non_green_gt_pct": 33.59,
+          "adj_pairs_checked": 60,
+          "adj_sim_median": 0.569,
+          "adj_sim_p90": 0.638,
+          "adj_sim_gt_050_pct": 80.0,
+          "soil_ring_hue_median_diff": 4.5,
+          "soil_ring_hue_auc": 0.5323
+        },
+        "verdict": "ELENİR",
+        "flags": [
+          "Pi 4B hız bütçesi aşımı (6060.2 ms > 1000 ms)",
+          "çok küçük kutu yoğunluğu @640px (65.74% <20px)",
+          "yeşil maske dışı GT (33.59%)"
+        ]
+      },
+      "ACRE/Maize": {
+        "geometry": {
+          "n_images": 500,
+          "median_res": "2046x1080",
+          "n_boxes": 21251,
+          "n_crop_boxes": 1835,
+          "n_weed_boxes": 19416,
+          "crop_box_pct": 8.63,
+          "weed_box_pct": 91.37,
+          "boxes_mean": 42.5,
+          "boxes_median": 28.0,
+          "boxes_p90": 92.1,
+          "boxes_max": 295,
+          "n_mixed_frames": 498,
+          "mixed_frame_pct": 99.6,
+          "n_crop_only_frames": 1,
+          "n_weed_only_frames": 1,
+          "n_empty_frames": 0,
+          "any_overlap_10_pct": 17.45,
+          "any_overlap_25_pct": 4.02,
+          "cross_touch_gt0_pct": 24.73,
+          "cross_overlap_10_pct": 0.81,
+          "crop_touched_by_weed_10_pct": 4.74,
+          "native_lt20_pct": 8.45,
+          "native_lt32_pct": 26.25,
+          "s640_lt20_pct": 73.62,
+          "s640_lt32_pct": 89.05,
+          "est_pi_ms_mean_gt": 3650.5,
+          "est_pi_ms_p90_gt": 7910.5,
+          "n_batches": 5,
+          "burst_info": {},
+          "top_crop_species": {
+            "mais": 1809,
+            "haricot": 15,
+            "None": 5,
+            "inconnu": 3,
+            "feverole": 3
+          },
+          "top_weed_species": {
+            "chenopode": 17788,
+            "matricaire": 496,
+            "ray-grass": 452,
+            "inconnu": 355,
+            "moutarde": 190
+          }
+        },
+        "pixel_sample": {
+          "n_pixel_sampled": 25,
+          "mean_green_ratio_pct": 7.6,
+          "total_green_comps": 92,
+          "unmatched_green_comp_pct": 1.09,
+          "non_green_gt_pct": 29.63,
+          "adj_pairs_checked": 60,
+          "adj_sim_median": 0.644,
+          "adj_sim_p90": 0.743,
+          "adj_sim_gt_050_pct": 86.7,
+          "soil_ring_hue_median_diff": 2.0,
+          "soil_ring_hue_auc": 0.5146
+        },
+        "verdict": "ELENİR",
+        "flags": [
+          "Pi 4B hız bütçesi aşımı (3650.5 ms > 1000 ms)",
+          "çok küçük kutu yoğunluğu @640px (73.62% <20px)",
+          "yeşil maske dışı GT (29.63%)"
+        ]
+      },
+      "Mendeley/Black bean": {
+        "geometry": {
+          "n_images": 140,
+          "median_res": "5043x4631",
+          "n_boxes": 2454,
+          "n_crop_boxes": 1986,
+          "n_weed_boxes": 468,
+          "crop_box_pct": 80.93,
+          "weed_box_pct": 19.07,
+          "boxes_mean": 17.53,
+          "boxes_median": 16.0,
+          "boxes_p90": 30.0,
+          "boxes_max": 41,
+          "n_mixed_frames": 130,
+          "mixed_frame_pct": 92.86,
+          "n_crop_only_frames": 10,
+          "n_weed_only_frames": 0,
+          "n_empty_frames": 0,
+          "any_overlap_10_pct": 12.27,
+          "any_overlap_25_pct": 0.65,
+          "cross_touch_gt0_pct": 1.3,
+          "cross_overlap_10_pct": 0.0,
+          "crop_touched_by_weed_10_pct": 0.0,
+          "native_lt20_pct": 0.0,
+          "native_lt32_pct": 0.0,
+          "s640_lt20_pct": 8.88,
+          "s640_lt32_pct": 26.53,
+          "est_pi_ms_mean_gt": 1505.5,
+          "est_pi_ms_p90_gt": 2576.7,
+          "n_batches": 1,
+          "burst_info": {
+            "n_timestamped": 140,
+            "median_dt_s": 4.07,
+            "p90_dt_s": 342.96,
+            "sessions_gap_10s": 47,
+            "sessions_gap_30s": 29,
+            "sessions_gap_120s": 21,
+            "sessions_gap_600s": 13
+          },
+          "top_crop_species": {
+            "Blackbean": 1961,
+            "Soybean": 21,
+            "Flax": 3,
+            "Lentil": 1
+          },
+          "top_weed_species": {
+            "Ragweed": 117,
+            "Waterhemp": 108,
+            "Kochia": 107,
+            "Redroot Pigweed": 84,
+            "Horseweed": 52
+          }
+        },
+        "pixel_sample": {
+          "n_pixel_sampled": 25,
+          "mean_green_ratio_pct": 13.69,
+          "total_green_comps": 235,
+          "unmatched_green_comp_pct": 9.36,
+          "non_green_gt_pct": 0.0,
+          "adj_pairs_checked": 60,
+          "adj_sim_median": 0.203,
+          "adj_sim_p90": 0.66,
+          "adj_sim_gt_050_pct": 16.7,
+          "soil_ring_hue_median_diff": 20.0,
+          "soil_ring_hue_auc": 0.5665
+        },
+        "verdict": "ELENİR",
+        "flags": [
+          "Pi 4B hız bütçesi aşımı (1505.5 ms > 1000 ms)"
+        ]
+      },
+      "Mendeley/Canola": {
+        "geometry": {
+          "n_images": 140,
+          "median_res": "5290x4639",
+          "n_boxes": 2240,
+          "n_crop_boxes": 1783,
+          "n_weed_boxes": 457,
+          "crop_box_pct": 79.6,
+          "weed_box_pct": 20.4,
+          "boxes_mean": 16.0,
+          "boxes_median": 13.0,
+          "boxes_p90": 26.0,
+          "boxes_max": 32,
+          "n_mixed_frames": 129,
+          "mixed_frame_pct": 92.14,
+          "n_crop_only_frames": 11,
+          "n_weed_only_frames": 0,
+          "n_empty_frames": 0,
+          "any_overlap_10_pct": 6.12,
+          "any_overlap_25_pct": 0.45,
+          "cross_touch_gt0_pct": 4.2,
+          "cross_overlap_10_pct": 0.0,
+          "crop_touched_by_weed_10_pct": 0.0,
+          "native_lt20_pct": 0.0,
+          "native_lt32_pct": 0.0,
+          "s640_lt20_pct": 7.86,
+          "s640_lt32_pct": 19.96,
+          "est_pi_ms_mean_gt": 1374.2,
+          "est_pi_ms_p90_gt": 2233.1,
+          "n_batches": 1,
+          "burst_info": {
+            "n_timestamped": 140,
+            "median_dt_s": 3.01,
+            "p90_dt_s": 316.64,
+            "sessions_gap_10s": 48,
+            "sessions_gap_30s": 34,
+            "sessions_gap_120s": 24,
+            "sessions_gap_600s": 12
+          },
+          "top_crop_species": {
+            "Canola": 1780,
+            "Blackbean": 3
+          },
+          "top_weed_species": {
+            "Ragweed": 150,
+            "Redroot Pigweed": 88,
+            "Kochia": 85,
+            "Waterhemp": 70,
+            "Horseweed": 64
+          }
+        },
+        "pixel_sample": {
+          "n_pixel_sampled": 25,
+          "mean_green_ratio_pct": 21.01,
+          "total_green_comps": 251,
+          "unmatched_green_comp_pct": 16.73,
+          "non_green_gt_pct": 0.0,
+          "adj_pairs_checked": 60,
+          "adj_sim_median": 0.179,
+          "adj_sim_p90": 0.767,
+          "adj_sim_gt_050_pct": 18.3,
+          "soil_ring_hue_median_diff": 15.0,
+          "soil_ring_hue_auc": 0.544
+        },
+        "verdict": "RİSKLİ",
+        "flags": [
+          "Pi 4B hız bütçesi aşımı (1374.2 ms > 1000 ms)"
+        ]
+      },
+      "Mendeley/Corn": {
+        "geometry": {
+          "n_images": 140,
+          "median_res": "6959x4640",
+          "n_boxes": 1894,
+          "n_crop_boxes": 1483,
+          "n_weed_boxes": 411,
+          "crop_box_pct": 78.3,
+          "weed_box_pct": 21.7,
+          "boxes_mean": 13.53,
+          "boxes_median": 12.0,
+          "boxes_p90": 24.0,
+          "boxes_max": 33,
+          "n_mixed_frames": 140,
+          "mixed_frame_pct": 100.0,
+          "n_crop_only_frames": 0,
+          "n_weed_only_frames": 0,
+          "n_empty_frames": 0,
+          "any_overlap_10_pct": 20.17,
+          "any_overlap_25_pct": 4.54,
+          "cross_touch_gt0_pct": 4.01,
+          "cross_overlap_10_pct": 0.0,
+          "crop_touched_by_weed_10_pct": 0.0,
+          "native_lt20_pct": 0.0,
+          "native_lt32_pct": 0.0,
+          "s640_lt20_pct": 2.01,
+          "s640_lt32_pct": 7.87,
+          "est_pi_ms_mean_gt": 1162.0,
+          "est_pi_ms_p90_gt": 2061.4,
+          "n_batches": 1,
+          "burst_info": {
+            "n_timestamped": 140,
+            "median_dt_s": 4.07,
+            "p90_dt_s": 449.32,
+            "sessions_gap_10s": 51,
+            "sessions_gap_30s": 37,
+            "sessions_gap_120s": 27,
+            "sessions_gap_600s": 12
+          },
+          "top_crop_species": {
+            "Corn": 1476,
+            "Field Pea": 7
+          },
+          "top_weed_species": {
+            "Ragweed": 102,
+            "Redroot Pigweed": 99,
+            "Waterhemp": 88,
+            "Kochia": 76,
+            "Horseweed": 46
+          }
+        },
+        "pixel_sample": {
+          "n_pixel_sampled": 25,
+          "mean_green_ratio_pct": 14.19,
+          "total_green_comps": 232,
+          "unmatched_green_comp_pct": 7.76,
+          "non_green_gt_pct": 0.0,
+          "adj_pairs_checked": 60,
+          "adj_sim_median": 0.181,
+          "adj_sim_p90": 0.84,
+          "adj_sim_gt_050_pct": 20.0,
+          "soil_ring_hue_median_diff": 15.5,
+          "soil_ring_hue_auc": 0.5583
+        },
+        "verdict": "RİSKLİ",
+        "flags": [
+          "Pi 4B hız bütçesi aşımı (1162.0 ms > 1000 ms)"
+        ]
+      },
+      "Mendeley/Field pea": {
+        "geometry": {
+          "n_images": 140,
+          "median_res": "5415x4639",
+          "n_boxes": 1808,
+          "n_crop_boxes": 1383,
+          "n_weed_boxes": 425,
+          "crop_box_pct": 76.49,
+          "weed_box_pct": 23.51,
+          "boxes_mean": 12.91,
+          "boxes_median": 11.0,
+          "boxes_p90": 21.0,
+          "boxes_max": 28,
+          "n_mixed_frames": 140,
+          "mixed_frame_pct": 100.0,
+          "n_crop_only_frames": 0,
+          "n_weed_only_frames": 0,
+          "n_empty_frames": 0,
+          "any_overlap_10_pct": 9.68,
+          "any_overlap_25_pct": 0.66,
+          "cross_touch_gt0_pct": 1.11,
+          "cross_overlap_10_pct": 0.0,
+          "crop_touched_by_weed_10_pct": 0.0,
+          "native_lt20_pct": 0.0,
+          "native_lt32_pct": 0.0,
+          "s640_lt20_pct": 2.99,
+          "s640_lt32_pct": 11.12,
+          "est_pi_ms_mean_gt": 1109.2,
+          "est_pi_ms_p90_gt": 1803.7,
+          "n_batches": 1,
+          "burst_info": {
+            "n_timestamped": 140,
+            "median_dt_s": 2.27,
+            "p90_dt_s": 296.7,
+            "sessions_gap_10s": 50,
+            "sessions_gap_30s": 32,
+            "sessions_gap_120s": 20,
+            "sessions_gap_600s": 10
+          },
+          "top_crop_species": {
+            "Field Pea": 1377,
+            "Soybean": 6
+          },
+          "top_weed_species": {
+            "Kochia": 106,
+            "Ragweed": 94,
+            "Redroot Pigweed": 92,
+            "Waterhemp": 86,
+            "Horseweed": 47
+          }
+        },
+        "pixel_sample": {
+          "n_pixel_sampled": 25,
+          "mean_green_ratio_pct": 14.56,
+          "total_green_comps": 231,
+          "unmatched_green_comp_pct": 5.19,
+          "non_green_gt_pct": 0.0,
+          "adj_pairs_checked": 60,
+          "adj_sim_median": 0.283,
+          "adj_sim_p90": 0.49,
+          "adj_sim_gt_050_pct": 10.0,
+          "soil_ring_hue_median_diff": 35.0,
+          "soil_ring_hue_auc": 0.5608
+        },
+        "verdict": "RİSKLİ",
+        "flags": [
+          "Pi 4B hız bütçesi aşımı (1109.2 ms > 1000 ms)"
+        ]
+      },
+      "Mendeley/Flax": {
+        "geometry": {
+          "n_images": 140,
+          "median_res": "4877x4639",
+          "n_boxes": 2200,
+          "n_crop_boxes": 1738,
+          "n_weed_boxes": 462,
+          "crop_box_pct": 79.0,
+          "weed_box_pct": 21.0,
+          "boxes_mean": 15.71,
+          "boxes_median": 14.0,
+          "boxes_p90": 24.0,
+          "boxes_max": 33,
+          "n_mixed_frames": 136,
+          "mixed_frame_pct": 97.14,
+          "n_crop_only_frames": 4,
+          "n_weed_only_frames": 0,
+          "n_empty_frames": 0,
+          "any_overlap_10_pct": 5.27,
+          "any_overlap_25_pct": 0.27,
+          "cross_touch_gt0_pct": 0.64,
+          "cross_overlap_10_pct": 0.0,
+          "crop_touched_by_weed_10_pct": 0.0,
+          "native_lt20_pct": 0.0,
+          "native_lt32_pct": 0.0,
+          "s640_lt20_pct": 22.32,
+          "s640_lt32_pct": 33.86,
+          "est_pi_ms_mean_gt": 1349.7,
+          "est_pi_ms_p90_gt": 2061.4,
+          "n_batches": 1,
+          "burst_info": {
+            "n_timestamped": 140,
+            "median_dt_s": 3.23,
+            "p90_dt_s": 150.77,
+            "sessions_gap_10s": 43,
+            "sessions_gap_30s": 23,
+            "sessions_gap_120s": 16,
+            "sessions_gap_600s": 7
+          },
+          "top_crop_species": {
+            "Flax": 1721,
+            "Canola": 9,
+            "Soybean": 8
+          },
+          "top_weed_species": {
+            "Kochia": 127,
+            "Ragweed": 121,
+            "Waterhemp": 99,
+            "Redroot Pigweed": 66,
+            "Horseweed": 49
+          }
+        },
+        "pixel_sample": {
+          "n_pixel_sampled": 25,
+          "mean_green_ratio_pct": 18.86,
+          "total_green_comps": 174,
+          "unmatched_green_comp_pct": 12.07,
+          "non_green_gt_pct": 1.08,
+          "adj_pairs_checked": 60,
+          "adj_sim_median": 0.293,
+          "adj_sim_p90": 0.523,
+          "adj_sim_gt_050_pct": 15.0,
+          "soil_ring_hue_median_diff": 0.0,
+          "soil_ring_hue_auc": 0.5352
+        },
+        "verdict": "RİSKLİ",
+        "flags": [
+          "Pi 4B hız bütçesi aşımı (1349.7 ms > 1000 ms)"
+        ]
+      },
+      "Mendeley/Lentil": {
+        "geometry": {
+          "n_images": 140,
+          "median_res": "4497x4639",
+          "n_boxes": 2164,
+          "n_crop_boxes": 1730,
+          "n_weed_boxes": 434,
+          "crop_box_pct": 79.94,
+          "weed_box_pct": 20.06,
+          "boxes_mean": 15.46,
+          "boxes_median": 15.0,
+          "boxes_p90": 21.1,
+          "boxes_max": 33,
+          "n_mixed_frames": 137,
+          "mixed_frame_pct": 97.86,
+          "n_crop_only_frames": 3,
+          "n_weed_only_frames": 0,
+          "n_empty_frames": 0,
+          "any_overlap_10_pct": 3.1,
+          "any_overlap_25_pct": 0.18,
+          "cross_touch_gt0_pct": 0.74,
+          "cross_overlap_10_pct": 0.0,
+          "crop_touched_by_weed_10_pct": 0.0,
+          "native_lt20_pct": 0.0,
+          "native_lt32_pct": 0.0,
+          "s640_lt20_pct": 16.31,
+          "s640_lt32_pct": 32.26,
+          "est_pi_ms_mean_gt": 1327.6,
+          "est_pi_ms_p90_gt": 1812.3,
+          "n_batches": 1,
+          "burst_info": {
+            "n_timestamped": 140,
+            "median_dt_s": 1.58,
+            "p90_dt_s": 187.64,
+            "sessions_gap_10s": 46,
+            "sessions_gap_30s": 32,
+            "sessions_gap_120s": 19,
+            "sessions_gap_600s": 11
+          },
+          "top_crop_species": {
+            "Lentil": 1697,
+            "Soybean": 17,
+            "Sugar beet": 9,
+            "Blackbean": 6,
+            "Canola": 1
+          },
+          "top_weed_species": {
+            "Ragweed": 127,
+            "Kochia": 120,
+            "Redroot Pigweed": 79,
+            "Waterhemp": 60,
+            "Horseweed": 48
+          }
+        },
+        "pixel_sample": {
+          "n_pixel_sampled": 25,
+          "mean_green_ratio_pct": 12.13,
+          "total_green_comps": 248,
+          "unmatched_green_comp_pct": 27.02,
+          "non_green_gt_pct": 0.0,
+          "adj_pairs_checked": 60,
+          "adj_sim_median": 0.252,
+          "adj_sim_p90": 0.424,
+          "adj_sim_gt_050_pct": 1.7,
+          "soil_ring_hue_median_diff": 0.0,
+          "soil_ring_hue_auc": 0.5213
+        },
+        "verdict": "RİSKLİ",
+        "flags": [
+          "Pi 4B hız bütçesi aşımı (1327.6 ms > 1000 ms)"
+        ]
+      },
+      "Mendeley/Soybean": {
+        "geometry": {
+          "n_images": 140,
+          "median_res": "5354x4639",
+          "n_boxes": 3357,
+          "n_crop_boxes": 2791,
+          "n_weed_boxes": 566,
+          "crop_box_pct": 83.14,
+          "weed_box_pct": 16.86,
+          "boxes_mean": 23.98,
+          "boxes_median": 18.5,
+          "boxes_p90": 44.1,
+          "boxes_max": 59,
+          "n_mixed_frames": 139,
+          "mixed_frame_pct": 99.29,
+          "n_crop_only_frames": 1,
+          "n_weed_only_frames": 0,
+          "n_empty_frames": 0,
+          "any_overlap_10_pct": 9.95,
+          "any_overlap_25_pct": 0.42,
+          "cross_touch_gt0_pct": 1.22,
+          "cross_overlap_10_pct": 0.0,
+          "crop_touched_by_weed_10_pct": 0.0,
+          "native_lt20_pct": 0.0,
+          "native_lt32_pct": 0.0,
+          "s640_lt20_pct": 20.23,
+          "s640_lt32_pct": 45.73,
+          "est_pi_ms_mean_gt": 2059.5,
+          "est_pi_ms_p90_gt": 3787.7,
+          "n_batches": 1,
+          "burst_info": {
+            "n_timestamped": 140,
+            "median_dt_s": 2.71,
+            "p90_dt_s": 314.43,
+            "sessions_gap_10s": 48,
+            "sessions_gap_30s": 29,
+            "sessions_gap_120s": 18,
+            "sessions_gap_600s": 12
+          },
+          "top_crop_species": {
+            "Soybean": 2791
+          },
+          "top_weed_species": {
+            "Ragweed": 207,
+            "Kochia": 110,
+            "Waterhemp": 98,
+            "Redroot Pigweed": 88,
+            "Horseweed": 63
+          }
+        },
+        "pixel_sample": {
+          "n_pixel_sampled": 25,
+          "mean_green_ratio_pct": 17.51,
+          "total_green_comps": 257,
+          "unmatched_green_comp_pct": 11.67,
+          "non_green_gt_pct": 0.0,
+          "adj_pairs_checked": 60,
+          "adj_sim_median": 0.252,
+          "adj_sim_p90": 0.575,
+          "adj_sim_gt_050_pct": 11.7,
+          "soil_ring_hue_median_diff": 1.0,
+          "soil_ring_hue_auc": 0.5196
+        },
+        "verdict": "ELENİR",
+        "flags": [
+          "Pi 4B hız bütçesi aşımı (2059.5 ms > 1000 ms)"
+        ]
+      },
+      "Mendeley/Sugar beet": {
+        "geometry": {
+          "n_images": 140,
+          "median_res": "4676x4120",
+          "n_boxes": 1576,
+          "n_crop_boxes": 1125,
+          "n_weed_boxes": 451,
+          "crop_box_pct": 71.38,
+          "weed_box_pct": 28.62,
+          "boxes_mean": 11.26,
+          "boxes_median": 9.0,
+          "boxes_p90": 19.0,
+          "boxes_max": 41,
+          "n_mixed_frames": 136,
+          "mixed_frame_pct": 97.14,
+          "n_crop_only_frames": 4,
+          "n_weed_only_frames": 0,
+          "n_empty_frames": 0,
+          "any_overlap_10_pct": 7.55,
+          "any_overlap_25_pct": 0.51,
+          "cross_touch_gt0_pct": 1.59,
+          "cross_overlap_10_pct": 0.0,
+          "crop_touched_by_weed_10_pct": 0.0,
+          "native_lt20_pct": 0.0,
+          "native_lt32_pct": 0.0,
+          "s640_lt20_pct": 5.71,
+          "s640_lt32_pct": 18.85,
+          "est_pi_ms_mean_gt": 966.9,
+          "est_pi_ms_p90_gt": 1631.9,
+          "n_batches": 1,
+          "burst_info": {
+            "n_timestamped": 140,
+            "median_dt_s": 3.67,
+            "p90_dt_s": 146.61,
+            "sessions_gap_10s": 45,
+            "sessions_gap_30s": 26,
+            "sessions_gap_120s": 16,
+            "sessions_gap_600s": 10
+          },
+          "top_crop_species": {
+            "Sugar beet": 1048,
+            "Soybean": 34,
+            "Flax": 21,
+            "Canola": 14,
+            "Lentil": 8
+          },
+          "top_weed_species": {
+            "Ragweed": 168,
+            "Kochia": 120,
+            "Waterhemp": 86,
+            "Redroot Pigweed": 39,
+            "Horseweed": 38
+          }
+        },
+        "pixel_sample": {
+          "n_pixel_sampled": 25,
+          "mean_green_ratio_pct": 7.79,
+          "total_green_comps": 283,
+          "unmatched_green_comp_pct": 19.43,
+          "non_green_gt_pct": 0.38,
+          "adj_pairs_checked": 60,
+          "adj_sim_median": 0.101,
+          "adj_sim_p90": 0.476,
+          "adj_sim_gt_050_pct": 10.0,
+          "soil_ring_hue_median_diff": 2.0,
+          "soil_ring_hue_auc": 0.555
+        },
+        "verdict": "UYGUN",
+        "flags": [
+          "yapısal kriterler temiz"
+        ]
+      }
+    }
+  }
+}
