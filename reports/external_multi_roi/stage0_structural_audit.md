@@ -70,6 +70,6 @@ Sayısal tablonun tek başına yakalayamadığı iki kritik gerçek, `stage0_vis
 
 ## 6. Aşama 0 Checkpoint Karar Özeti
 
-- **ACRE:** Gerçekçi ve eksiksiz etiketli; ancak klasik ML için **Aşama 0'da `ELENİR`** (yalnızca Faz 2 derin öğrenme / YOLO veya instance segmentation kıyaslaması için uygundur).
+- **ACRE:** Gerçekçi ve eksiksiz etiketli; ancak kare başına `42.5–70.6` bitki yoğunluğu, `<20px @640` mikro-fide baskınlığı (`%65.7–73.6`) ve yaprak altı örtüşme nedeniyle klasik bağlı-bileşen + Pi 4B `V1` boru hattı için **Aşama 0'da `ELENİR`**.
 - **Mendeley NDSU:** Sayısal metriklerde `Sugar beet` ilk bakışta uygun görünse de görsel denetimde **siyah plastik saksı + beyaz etiket karıştırıcısı** tespit edildiği için gerçek tarla çoklu-bitki kanıtı olarak **bilimsel açıdan geçersizdir (`ELENİR / RİSKLİ`)**.
-- **Önerilen Karar:** İki dış veri setinde de Aşama 1–2'ye geçmek yerine **Aşama 0'da dürüst `NO-GO` kapanışı** yapmak (veya kullanıcı yine de kontrollü bir teşhis isterse: ya saksısız/ayrık gerçek tarla verisi olarak kendi robot kameramızla çekilecek Aşama 3 saha setini beklemek, ya da Mendeley `Sugar beet`'te yalnızca saksı-kestirmesi kanıtı/kırpım teşhisi çalıştırmak).
+- **Sonraki Adım:** İki set de Aşama 0'da elendi; ek aday olarak `CropAndWeed` (WACV 2023) Aşama 0 taramasına alındı (`stage0_cropandweed_audit.md`).
