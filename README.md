@@ -107,3 +107,7 @@ python tools/compare_external_weed.py
 # 5. Regenerate all 300 DPI README figures in assets/
 python tools/generate_readme_figures.py
 ```
+
+## Contributors
+- **Ali Alperen Civil** ([@AliAlperenCivil](https://github.com/AliAlperenCivil)) — Feature engineering, model benchmarking, and experimental validation
+- **Emir Can Akköylü** ([@emir-Can-Ak](https://github.com/emir-Can-Ak)) — Project Researcher
